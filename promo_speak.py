@@ -16,6 +16,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 import grammar_reel as gr
+gr.JA_TEMPO = 1.6  # 紹介リールは少し速く(2026-11-29 ユーザー:離脱されるので)。解説系は 1.45 のまま
 _BLUE_BG = gr.background  # seidoku_reel を読み込むと背景が白い方眼に上書きされるので、先に取っておく
 import seidoku_reel as sr  # 声(Otani・日本語1.45倍)と tts・selbox
 
@@ -302,7 +303,8 @@ def build(theme, kind):
     scenes, sfx, acc = [], [], 0.0
     for key, minD, say in script:
         d = sr.dur("ja", say)
-        D = max(minD, 0.15 + d + 0.35)
+        D = max(minD, 0.12 + d + 0.15)  # 場面の間を詰める
+        if key == "cta": D = max(D, 4.6)  # 丸と指の動きを見せる時間は残す
         st = acc
         if key == "hook": sfx += [("whoosh", st), ("pop", st + 0.02), ("pop", st + 0.27)]
         elif key == "count": sfx += [("whoosh", st)] + [("tick", st + 0.3 + i * 0.07) for i in range(20)] + [("ding", st + 1.7)]
@@ -317,8 +319,12 @@ def build(theme, kind):
         fn = {"hook": s_hook, "count": s_count, "use": s_use, "bad": s_bad, "fit": s_fit, "cta": s_cta, "scta": s_story_cta}.get(key)
         if key == "change": fn = (lambda b, T, t, D, times=times: s_change(b, T, t, D, times))
         if key == "offer": fn = (lambda b, T, t, D: s_offer(b, T, t, D, deal_date))
-        scenes.append((st, D, fn, [(0.15, say, d)], say)); acc += D
+        scenes.append((st, D, fn, [(0.12, say, d)], say)); acc += D
     return T, scenes, sfx, acc
+
+
+# ストーリーの配置:中身は 0.72 倍で上に(およそ y 230〜1030)。y 1100〜1450(真ん中より少し下)はリンクスタンプ用にずっと空ける。字幕は y 1730
+STORY_SCALE, STORY_TOP = 0.72, -60
 
 
 def render(theme, kind):
@@ -331,7 +337,7 @@ def render(theme, kind):
     with wave.open(str(wav), "w") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR_); w.writeframes(y.tobytes())
     clips = []
     for st, D, fn, subs, say in scenes:
-        mp3, d = gr.tts("ja", say); clips.append((st + 0.15, mp3))
+        mp3, d = gr.tts("ja", say); clips.append((st + 0.12, mp3))
     tr = gr.TRACKS[1]
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-", "-i", str(wav),
            "-ss", f"{max(0, tr['drop'] - 0.3):.2f}", "-i", str(ROOT / "assets" / "bgm" / tr["file"])]
@@ -352,11 +358,19 @@ def render(theme, kind):
         ko = max(0.0, (t - (D - 0.22)) / 0.22)
         if ko > 0:  # 切り替え:ぼけて上へ
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); fn(lay, T, t, D)
+            if kind == "story":  # ストーリーは切り替え中も縮めて上に(リンクスタンプの場所にかからないように)
+                sm = lay.resize((int(W * STORY_SCALE), int(H * STORY_SCALE)), Image.LANCZOS)
+                lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); lay.alpha_composite(sm, (int((W - sm.width) / 2), max(0, STORY_TOP)))
             k = gr.ease(ko); lay = lay.filter(ImageFilter.GaussianBlur(10 * k)); lay.putalpha(lay.split()[3].point(lambda v: int(v * (1 - k))))
             fr.alpha_composite(lay.crop((0, int(60 * k), W, H)), (0, 0))
+        elif kind == "story":
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); fn(lay, T, t, D)
+            sm = lay.resize((int(W * STORY_SCALE), int(H * STORY_SCALE)), Image.LANCZOS)
+            fr.alpha_composite(sm, (int((W - sm.width) / 2), STORY_TOP))
+            subtitle(fr, T, t, subs, y=1730)
         else:
             fn(fr, T, t, D)
-            subtitle(fr, T, t, subs, y=1620 if kind == "reel" else 1720)
+            subtitle(fr, T, t, subs, y=1620)
         pr_tag(fr, T)
         fr.convert("RGB").save(p.stdin, "JPEG", quality=92)
     p.stdin.close(); p.wait(); wav.unlink()
