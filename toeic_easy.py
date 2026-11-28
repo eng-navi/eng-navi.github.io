@@ -374,21 +374,19 @@ def build(L):
                 return z
         return sizes[-1]
 
-    pz = fit(lambda bb, t, z: passage(bb, t, P, TOP, d=0.1, size=z), 1500, range(58, 33, -1))  # 本文だけを大きく、下まで使う
+    def prob_body(bb, t, z):
+        y = passage(bb, t, P, TOP, d=0.1, size=z)
+        y = question(bb, t, Q["q"], y - 14, d=0.2, size=z + 2)  # 設問はうすい青の別ブロック
+        return choices(bb, t, chs, y - 30, d=0.3, size=z)
+    pz = fit(prob_body, 1545, range(56, 29, -1))  # 本文+設問+選択肢を1画面に。全部が入る一番大きい字を回ごとに選ぶ
 
     def problem(bb, t):
-        header(bb, t, "TOEIC Part 7、", "*まずは本文*")
-        passage(bb, t, P, TOP, d=0.1, size=pz)
-    # 2026-11-29〜 本文を女性(Jessica)が1回読む:読む時間=問題を見る時間。字を大きくしたので待ち時間になりにくい(英検は読まない形と比べる)
+        header(bb, t, "TOEIC Part 7、", "*どっちが正解?*")
+        y = prob_body(bb, t, pz)
+        pause_tip(bb, t, y + 36, d=0.6)
+    # 2026-11-29:日本語の問いかけから始める(英語で始まると「ネイティブ向け」と思われて離脱)→ Jessica が本文と設問を1回読む
     body = " ".join(x for x, _ in P["body"][0])
-    sr.scene(S, problem, [("f", body)], ("00", "本文"))
-
-    def problem2(bb, t):
-        header(bb, t, "設問と選択肢、", "*どっちが正解?*")
-        y = question(bb, t, Q["q"], TOP + 40, d=0.1, size=54)
-        y = choices(bb, t, chs, y + 40, d=0.25, size=50)
-        pause_tip(bb, t, y + 70, d=0.6)
-    sr.scene(S, problem2, [("ja", "どっちが正解?解くなら、ここで止めてね。")], ("00", "設問"))
+    sr.scene(S, problem, [("ja", "どっちが正解?解くなら、ここで止めてね。"), ("gap", "0.3"), ("f", body), ("gap", "0.2"), ("f", Q["q"])], ("00", "問題"))
 
     def pj_body(bb, t, z, st):
         y = passage(bb, t, P, TOP - 10, hl=st["hl"], dim=st["dim"], size=z)
