@@ -65,7 +65,7 @@ def passage(base, t, P, y, d=0.0, hl=None, dim=None, size=36):
     """本文カード(左上に文書の種類)。hl={文番号: 語句} は青字+うすい青の地、dim の文は薄く"""
     hl, dim = hl or {}, dim or set()
     f, fn, fh = gr.serif(size, 600), gr.jp(size - 6), gr.serif(size - 8, 500)
-    maxw = sr.CARD_W - 130
+    maxw = sr.CARD_W - 175  # 右端に余白(はみ出さない)
     rows = [("h", x, 0, None) for x in P.get("head", [])]
     for text, n in P["body"][0]:
         ph = hl.get(n)
@@ -75,7 +75,7 @@ def passage(base, t, P, y, d=0.0, hl=None, dim=None, size=36):
             st = text.index(line, off); off = st + len(line)
             rng = (max(hs, st) - st, min(hs + len(ph), off) - st) if hs >= 0 and hs < off and hs + len(ph) > st else None
             rows.append(("s", line, n, rng, i == 0))
-    lh = int(size * 1.5)
+    lh = int(size * 1.62)  # 行間を少し広く(2026-11-29)
     hgt = 96 + sum(lh if r[0] == "s" else int(lh * 0.8) for r in rows) + 24
     lay, g = sr._card(sr.CARD_W, hgt, P["kind"])
     yy = 92
@@ -90,9 +90,10 @@ def passage(base, t, P, y, d=0.0, hl=None, dim=None, size=36):
         _, line, n, rng, first = r
         if prev is not None and n != prev: yy += 8
         col = (195, 195, 195) if n in dim else INK
+        tx = int(62 + fn.getlength("❶") + 18)  # 番号の幅に合わせて英文を右へ(大きい字でもくっつかない)
         if first:
             g.text((62, yy + 4), NUM[n - 1] if n else "", font=fn, fill=(BLUE if n not in dim else col) + (255,))
-        x = 110
+        x = tx
         if rng:
             x0, x1 = x + f.getlength(line[:rng[0]]), x + f.getlength(line[:rng[1]])
             g.rectangle([x0 - 4, yy + 4, x1 + 4, yy + lh - 6], fill=LIGHT + (255,))
@@ -110,9 +111,12 @@ def passage(base, t, P, y, d=0.0, hl=None, dim=None, size=36):
 def question(base, t, q, y, d=0.0, key=None, size=38):
     """設問カード。key の語は青字+下線"""
     f = gr.serif(size, 700)
-    lines = _wrap(q, f, sr.CARD_W - 110)
-    lh = int(size * 1.45)
-    lay, g = sr._card(sr.CARD_W, 92 + lh * len(lines) + 10, "設問")
+    lines = _wrap(q, f, sr.CARD_W - 140)
+    lh = int(size * 1.5)
+    hgt = 92 + lh * len(lines) + 10
+    lay, g = sr._card(sr.CARD_W, hgt, None, fill=(234, 241, 255), line=(196, 214, 250))  # 本文と別のブロックだと分かる色
+    g.rounded_rectangle([20, 20, 32, hgt + 20], 6, fill=BLUE + (255,))
+    g.text((64, 40), "設問", font=gr.jp(32), fill=BLUE + (255,))
     yy = 90
     for line in lines:
         x = 64
@@ -124,7 +128,7 @@ def question(base, t, q, y, d=0.0, key=None, size=38):
             x += f.getlength(part)
         yy += lh
     sr.appear(base, lay, sr.CARD_X - 20, y, t, d)
-    return y + 92 + lh * len(lines) + 10 + 40
+    return y + hgt + 40
 
 
 def choices(base, t, chs, y, d=0.0, mark=None, size=36):
@@ -370,24 +374,28 @@ def build(L):
                 return z
         return sizes[-1]
 
-    def prob_body(bb, t, z):
-        y = passage(bb, t, P, TOP, d=0.1, size=z)
-        y = question(bb, t, Q["q"], y - 20, d=0.2, size=z + 2)
-        return choices(bb, t, chs, y - 34, d=0.3, size=z + 2)
-    pz = fit(prob_body, 1400)  # 一時停止のピルが 1480 までに収まるように
+    pz = fit(lambda bb, t, z: passage(bb, t, P, TOP, d=0.1, size=z), 1500, range(58, 33, -1))  # 本文だけを大きく、下まで使う
 
     def problem(bb, t):
-        header(bb, t, "TOEIC Part 7、", "*解ける?*")
-        y = prob_body(bb, t, pz)
-        pause_tip(bb, t, y + 40, d=0.6)
-    # 本文は読み上げない(16秒の待ち時間で離脱されるため。解きたい人は一時停止する)。設問だけ英語で読んで、次の「設問のキーワード」へつなぐ
-    sr.scene(S, problem, [("ja", "どっちが正解?解くなら、ここで止めてね。")], ("00", "問題"))  # 英文の読み上げはしない(2026-11-28)
+        header(bb, t, "TOEIC Part 7、", "*まずは本文*")
+        passage(bb, t, P, TOP, d=0.1, size=pz)
+    # 2026-11-29〜 本文を女性(Jessica)が1回読む:読む時間=問題を見る時間。字を大きくしたので待ち時間になりにくい(英検は読まない形と比べる)
+    body = " ".join(x for x, _ in P["body"][0])
+    sr.scene(S, problem, [("f", body)], ("00", "本文"))
+
+    def problem2(bb, t):
+        header(bb, t, "設問と選択肢、", "*どっちが正解?*")
+        y = question(bb, t, Q["q"], TOP + 40, d=0.1, size=54)
+        y = choices(bb, t, chs, y + 40, d=0.25, size=50)
+        pause_tip(bb, t, y + 70, d=0.6)
+    sr.scene(S, problem2, [("ja", "どっちが正解?解くなら、ここで止めてね。")], ("00", "設問"))
+
     def pj_body(bb, t, z, st):
         y = passage(bb, t, P, TOP - 10, hl=st["hl"], dim=st["dim"], size=z)
-        return ja_card(bb, t, Q["ja"], y - 28, d=0.25, hl=st.get("hl_ja"), dim=st["dim"], size=max(26, z - 9))
+        return ja_card(bb, t, Q["ja"], y - 28, d=0.25, hl=st.get("hl_ja"), dim=st["dim"], size=max(28, z - 9))
     for st in sc["steps"]:
         if st["kind"] == "p":
-            st = dict(st, z=fit(lambda bb, t, z, st=st: pj_body(bb, t, z, st), 1480, range(38, 27, -1)))  # 字幕(1570)と重ならない
+            st = dict(st, z=fit(lambda bb, t, z, st=st: pj_body(bb, t, z, st), 1480, range(44, 27, -1)))  # 字幕(1570)と重ならない
 
         def content(bb, t, st=st):
             header(bb, t, st["l1"], st["l2"])
