@@ -104,6 +104,16 @@ jobs:
           QUIZIFY_IG_USER_ID: ${{ secrets.QUIZIFY_IG_USER_ID }}
           QUIZIFY_IG_ACCESS_TOKEN: ${{ secrets.QUIZIFY_IG_ACCESS_TOKEN }}
           SITE_URL: https://eng-navi.github.io
+      - name: 商材紹介リール(eng_navi・クイズファイ)
+        if: always()
+        run: |
+          git pull -q --rebase --autostash || true
+          python3 promo_post.py run
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          QUIZIFY_IG_USER_ID: ${{ secrets.QUIZIFY_IG_USER_ID }}
+          QUIZIFY_IG_ACCESS_TOKEN: ${{ secrets.QUIZIFY_IG_ACCESS_TOKEN }}
       - name: quizify の Threads(Instagram の30分後)
         if: always()
         run: |
