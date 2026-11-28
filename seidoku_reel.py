@@ -144,6 +144,7 @@ def sentence_card(base, t, lines, show, labels=None, y=650, d=0.1, title="英文
     括弧 ( ) [ ] はその tag が show に入ったときだけオレンジで出す(最初の画面は問題文と同じく括弧なし)。
     tag "M" は括弧だけ(青字・札なし)。"""
     labels = {**LABEL, **(labels or {})}
+    if len(lines) >= 5: size = min(size, 46)  # 5行以上は字幕とかぶらないよう少し小さく
 
     def vis(s, tag):
         return s if tag in show else "".join(c for c in s if c not in BRACKETS)

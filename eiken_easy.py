@@ -243,6 +243,9 @@ def ja_card(base, t, ja, y, d=0.0, hl=None, dim=None, size=34):
 def choices(base, t, chs, y, d=0.0, mark=None):
     """選択肢 1 / 2。mark={番号: "o" or "x"}"""
     f, fn = gr.serif(40, 600), gr.font("Anton-Regular.ttf", 56)
+    z = 40
+    while max(f.getlength(en) for en, _ in chs) > 920 - 120 and z > 28:  # 長い選択肢は文字を小さく
+        z -= 2; f = gr.serif(z, 600)
     lay = Image.new("RGBA", (920, 200), (0, 0, 0, 0))
     g = ImageDraw.Draw(lay)
     for i, (en, _) in enumerate(chs):
@@ -250,9 +253,9 @@ def choices(base, t, chs, y, d=0.0, mark=None):
         on = (mark or {}).get(i + 1)
         g.rounded_rectangle([0, yy, 919, yy + 84], 16, fill=(GREEN if on == "o" else (236, 230, 214)) + (255,))
         g.text((26, yy + 6), str(i + 1), font=fn, fill=(20, 20, 20, 255))
-        g.text((90, yy + 16), en, font=f, fill=(20, 20, 20, 255) if on != "x" else (150, 150, 150, 255))
+        g.text((90, yy + 42), en, font=f, anchor="lm", fill=(20, 20, 20, 255) if on != "x" else (150, 150, 150, 255))
         if on == "x":
-            g.line([(84, yy + 42), (90 + f.getlength(en) + 6, yy + 42)], fill=(207, 62, 34, 255), width=6)
+            g.line([(84, yy + 44), (90 + f.getlength(en) + 6, yy + 44)], fill=(207, 62, 34, 255), width=6)
     appear(base, lay, (W - 920) / 2, y, t, d)
 
 
