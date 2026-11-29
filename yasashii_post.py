@@ -44,6 +44,53 @@ What surprised me was that the shop was closed.
 私を驚かせたことは、その店が閉まっていたということだった。"""),
 }
 
+TEXTS.update({
+    2: dict(
+        caption="""文頭の Reading、「読んでいる」と訳してない?📖
+文の頭の -ing は「〜すること」。主語のカタマリの中の V′・O′・M′ まで、2段の札でやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #動名詞 #中学英語 #英語やり直し #英文法
+
+Music: Jasmine / 92elm — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+Writing a short diary in English is good practice.
+英語で短い日記を書くことは、よい練習だ。
+
+━━ 解説 ━━
+① 文頭の Writing は動名詞「〜すること」。文の動詞は is なので、その手前までが S(Writing a short diary in English)。
+② カタマリの中:Writing が V′、a short diary が O′、in English が M′(英語で)。
+③ is good practice =「よい練習だ」(S = C の文)。
+
+✗ 2 は Writing を「書いている人」と読んだワナ。文頭の -ing のあとに動詞(is)が来たら、-ing のカタマリが主語。
+
+📝 動画の英文
+Reading short stories in English is a good way to start.
+英語で短い物語を読むことは、始めるのによい方法だ。"""),
+    3: dict(
+        caption="""この standing、文の動詞?🔍
+名詞のうしろの -ing は「〜している」と前の名詞を説明する M。文の動詞は is。主語がどこまでかを、やさしく見分けよう。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #分詞 #中学英語 #英文法 #大人の英語学習
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+The woman sitting next to Ken is his sister.
+ケンの隣に座っている女性は、彼の姉だ。
+
+━━ 解説 ━━
+① 動詞に見えるのは sitting と is。-ing の形だけでは文の動詞になれないので、文の V は is。
+② The woman のうしろの sitting next to Ken は「ケンの隣に座っている」と The woman を説明する M。主語は The woman。
+③ カタマリの中:sitting が V′、next to Ken が M′(場所)。
+
+✗ 2 は sitting を文の動詞(座った)と読んだワナ。名詞のうしろの -ing は「〜している+名詞」。
+
+📝 動画の英文
+The man standing by the door is my teacher.
+ドアのそばに立っている男の人は、私の先生です。"""),
+})
+
 
 def use():
     post.load_env()

@@ -52,7 +52,7 @@ def sentence_card(base, t, lines, show, labels=None, y=650, d=0.1, title="英文
         for si, (s, tag) in enumerate(segs):
             main, sub = parts(tag)
             s = vis(s, tag)
-            on = main in show and main != "M"
+            on = main in show  # M(修飾のカタマリ)も札を出す
             cx = x
             for ch in s:
                 br = ch in BR
@@ -105,6 +105,51 @@ LESSONS = [
                 answer=1)),
 ]
 sr.DISP.update({"サプライズド": "surprised", "ワズ": "was", "ワット": "What", "ミー": "me", "ザット": "that", "ザ・ショップ": "the shop"})
+
+LESSONS += [
+    dict(no=2, theme="動名詞の主語(-ing のカタマリ)",
+         hook=("文頭の -ing、", "訳せる?"),
+         en="Reading short stories in English is a good way to start.",
+         lines=[[("(Reading", "S|V'"), (" short stories", "S|O'"), (" in English)", "S|M'")],
+                [("is", "V"), (" a good way to start.", "C")]],
+         labels={"S": "S(〜すること)"},
+         steps=[
+             ("01", "-ing", "文頭の -ing は", "*〜すること*", {"S"},
+              "いちばん最初のリーディング。文の頭のイングは、*「すること」*。ここから、主語のカタマリです。"),
+             ("02", "動詞", "文の動詞は", "*is*", {"S", "V", "C"},
+              "文の動詞は、イズ。その手前までが*主語*です。主語イコール、*ア・グッド・ウェイ*、の文になります。"),
+             ("03", "中", "カタマリの中も", "*V′ O′ M′*", {"S", "V", "C", "in:S"},
+              "カタマリの中は、リーディングが*動詞の働き*。ショート・ストーリーズが目的語。イン・イングリッシュが、英語で、と説明しています。"),
+         ],
+         ja=["*英語で短い物語を読むこと*は、", "始めるのに*よい方法*だ。"],
+         ja_say="英語で短い物語を読むことは、始めるのに、よい方法だ。",
+         q=dict(en=["Writing a short diary in English", "is good practice."],
+                chs=[["英語で短い日記を書くことは、", "よい練習だ"],
+                     ["英語で短い日記を書いている人は、", "よい練習をしている"]],
+                answer=1)),
+    dict(no=3, theme="名詞のうしろの -ing(形容詞句)",
+         hook=("この -ing、", "文の動詞?"),
+         en="The man standing by the door is my teacher.",
+         lines=[[("The man", "S"), (" (standing", "M|V'"), (" by the door)", "M|M'")],
+                [("is", "V"), (" my teacher.", "C")]],
+         labels={"M": "M(名詞を説明)"},
+         steps=[
+             ("01", "動詞", "動詞は2つに見える。", "*is* が文の V", {"S", "V", "C"},
+              "スタンディングと、イズ。でも、イングの形だけでは、文の動詞になれません。文の動詞は、*イズ*です。"),
+             ("02", "-ing", "名詞のうしろの -ing は", "*名詞を説明*", {"S", "V", "C", "M"},
+              "ザ・マンのうしろの、スタンディング。名詞のうしろのイングは、*「している」*と、前の名詞を説明します。"),
+             ("03", "中", "カタマリの中も", "*V′ と M′*", {"S", "V", "C", "M", "in:M"},
+              "カタマリの中は、スタンディングが*動詞の働き*。バイ・ザ・ドアが、場所の説明。主語は、*ザ・マンだけ*です。"),
+         ],
+         ja=["*ドアのそばに立っている*男の人は、", "私の先生です。"],
+         ja_say="ドアのそばに立っている男の人は、わたしの先生です。",
+         q=dict(en=["The woman sitting next to Ken", "is his sister."],
+                chs=[["ケンの隣に座っている女性は、", "彼の姉だ"],
+                     ["その女性はケンの隣に座って、", "彼の姉になった"]],
+                answer=1)),
+]
+sr.DISP.update({"リーディング": "Reading", "イズ": "is", "ショート・ストーリーズ": "short stories", "イン・イングリッシュ": "in English",
+                "スタンディング": "standing", "ザ・マン": "the man", "バイ・ザ・ドア": "by the door", "イング": "-ing", "ア・グッド・ウェイ": "a good way"})
 
 
 def render(no):
