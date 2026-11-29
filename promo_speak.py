@@ -195,7 +195,7 @@ def s_offer(b, T, t, D, deal_date):
         W / 2, 1290, t, 0.8)
 
 
-def profile_mock(T, ring_k, tap_k):
+def profile_mock(T, ring_k, tap_k, label="180円おためし", cover_img=None, account="eng_navi"):
     """プロフィール画面の見本(ハイライトの場所を教える)。本物の画面ではなく見本の絵"""
     w, h = 900, 760
     lay = Image.new("RGBA", (w, h), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
@@ -204,17 +204,17 @@ def profile_mock(T, ring_k, tap_k):
     for i, (n, l) in enumerate([("1234", "投稿"), ("5000", "フォロワー"), ("100", "フォロー中")]):
         g.text((330 + i * 190, 105), n, font=gr.jp(40), fill=(24, 24, 24, 255), anchor="mm")
         g.text((330 + i * 190, 155), l, font=gr.jp(26, bold=False), fill=(110, 110, 110, 255), anchor="mm")
-    g.text((50, 250), "eng_navi", font=gr.jp(36), fill=(24, 24, 24, 255))
+    g.text((50, 250), account, font=gr.jp(36), fill=(24, 24, 24, 255))
     g.rounded_rectangle([50, 310, 600, 330], 10, fill=(225, 225, 225, 255)); g.rounded_rectangle([50, 350, 480, 370], 10, fill=(225, 225, 225, 255))
     # ハイライトの丸(1つ目がスピーク)
-    cover = Image.open(ROOT / "out" / "highlights" / "speak_A_白青.jpg").convert("RGB").crop((0, 420, 1080, 1500)).resize((130, 130))
+    cover = (cover_img or Image.open(ROOT / "out" / "highlights" / "speak_A_白青.jpg").convert("RGB").crop((0, 420, 1080, 1500))).resize((130, 130))
     m = Image.new("L", (130, 130), 0); ImageDraw.Draw(m).ellipse([0, 0, 129, 129], fill=255)
     xs = [130, 330, 530, 730]
     for i, x in enumerate(xs):
         g.ellipse([x - 75, 440, x + 75, 590], outline=(200, 200, 200, 255), width=3)
         if i == 0: lay.paste(cover, (x - 65, 450), m)
         else: g.ellipse([x - 65, 450, x + 65, 580], fill=(236, 236, 236, 255))
-        g.text((x, 625), "180円おためし" if i == 0 else ["英検", "TOEIC", "おすすめ"][i - 1], font=gr.jp(26 if i == 0 else 26, bold=i == 0),
+        g.text((x, 625), label if i == 0 else ["英検", "TOEIC", "おすすめ"][i - 1], font=gr.jp(26 if i == 0 else 26, bold=i == 0),
                fill=(24, 24, 24, 255) if i == 0 else (120, 120, 120, 255), anchor="mm")
     # 赤い丸(描かれていく)
     if ring_k > 0:

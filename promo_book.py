@@ -40,7 +40,7 @@ BOOKS = {
             ("use", [("ja", "私は*4周*して、全部で2〜3か月。わからない文は、AIに、*リー教の型*で解説して、と聞いています。")]),
             ("bad", [("ja", "正直、*好き嫌い*は分かれます。日本語の説明が、とても多い。細かいのが苦手だと、*眠くなる*かも。")]),
             ("after", [("ja", "でも、合う人には、ぐっと効きます。評論文なら、読めない文は、*ほぼゼロ*に。あとは、*単語力*の勝負です。")]),
-            ("cta", [("ja", "くわしいレビューは、*プロフィールのリンク*から。")]),
+            ("cta", [("ja", "くわしいレビューは、プロフィールの*ハイライト*、*英文が読める本*、にまとめています。")]),
         ],
     ),
 }
@@ -161,15 +161,36 @@ def s_after(b, t, S):
     pop(b, text_lay("単語力の勝負", gr.jp(120), RED), W / 2, 1150, t, S["at"][1], angle=-2, shake=14)
 
 
+HL = "英文が読める本"  # 各アカウントのハイライトの名前(2026-11-30 ユーザー)
+ACCOUNT = "seidoku.lab"
+
+
+def hl_badge(b):
+    """本の場面から最後まで、右上に小さく「ハイライト〜にまとめています」(しょっちゅう案内する)"""
+    g = ImageDraw.Draw(b); f = gr.jp(30); txt = f"ハイライト「{HL}」にまとめています"
+    w = f.getlength(txt) + 50
+    g.rounded_rectangle([W - 60 - w, 1470, W - 60, 1530], 30, fill=(255, 255, 255), outline=BLUE, width=3)
+    g.text((W - 60 - w / 2, 1500), txt, font=f, fill=BLUE, anchor="mm")
+
+
 def s_cta(b, t, S):
-    rise(b, S["cov"](300), W / 2, 620, t, 0.0)
-    pop(b, text_lay("くわしいレビューは", gr.jp(64), INK), W / 2, 980, t, 0.15)
-    lay = text_lay("プロフィールのリンクから", gr.jp(60), (255, 255, 255))
-    btn = Image.new("RGBA", (lay.width + 60, lay.height + 30), (0, 0, 0, 0))
-    ImageDraw.Draw(btn).rounded_rectangle([0, 0, btn.width - 1, btn.height - 1], btn.height // 2, fill=BLUE + (255,))
-    btn.alpha_composite(lay, (30, 15))
-    pop(b, btn, W / 2, 1110, t, 0.35, shake=8)
-    pop(b, text_lay("保存して、あとで見返してね", gr.jp(44, bold=False), GREY), W / 2, 1290, t, 0.8)
+    pop(b, text_lay("くわしいレビューは", gr.jp(62), INK), W / 2, 380, t, 0.0)
+    pop(b, text_lay(f"ハイライト「{HL}」へ", gr.jp(66), BLUE), W / 2, 480, t, 0.2, shake=8)
+    cov = Image.open(ROOT / "assets" / "books" / f"{S['key']}.png").convert("RGB")
+    cov = cov.crop((0, 0, cov.width, cov.width))  # 表紙の上の正方形(ハイライトの丸に入れる)
+    lay, (hx, hy) = ps.profile_mock(T, max(0, min(1, (t - 0.9) / 0.6)), 0, label=HL, cover_img=cov, account=ACCOUNT)
+    rise(b, lay, W / 2, 1000, t, 0.3)
+    if t > 1.6:  # 指でタップ(スピークの紹介リールと同じ)
+        g = ImageDraw.Draw(b)
+        ox, oy = W / 2 - 450 + hx, 1000 - 380 + hy
+        bob = 18 * math.sin((t - 1.6) * 8)
+        fx, fy = ox + 125, oy + 20 + bob  # 指は丸の右に(ハイライトの名前を隠さない)
+        g.ellipse([fx - 34, fy - 34, fx + 34, fy + 34], fill=(255, 220, 190), outline=(60, 60, 60), width=5)
+        g.rounded_rectangle([fx - 22, fy + 20, fx + 22, fy + 150], 20, fill=(255, 220, 190), outline=(60, 60, 60), width=5)
+        if (t - 1.6) % 0.8 < 0.25:
+            r = 60 + 200 * ((t - 1.6) % 0.8)
+            g.ellipse([ox - r, oy - r, ox + r, oy + r], outline=(222, 60, 48), width=6)
+    pop(b, text_lay("プロフィールのいちばん左の丸をタップ", gr.jp(44, bold=False), INK), W / 2, 1450, t, 1.2)
 
 
 FN = dict(hook=s_hook, read=s_read, verb=s_verb, cause=s_cause, book=s_book, use=s_use, bad=s_bad, after=s_after, cta=s_cta)
@@ -195,7 +216,7 @@ def build(key):
                 subs.append((x, text, d))
             x += d + (0.35 if kind != "ja" else 0.15)
         D = x + 0.1
-        S = dict(B=B, cov=lambda w, key=key: cover(key, w), at=[0.6, 1.4])
+        S = dict(key=key, B=B, cov=lambda w, key=key: cover(key, w), at=[0.6, 1.4])
         ja = [c for c in clips if c[0] == "ja"][0][1]
         dj = sr.dur("ja", ja)
         if name == "verb":
@@ -209,7 +230,7 @@ def build(key):
         if name == "hook":
             D = max(D, 2.2); sfx += [("whoosh", st), ("pop", st + 0.0), ("stamp", st + 0.3)]
         elif name == "cta":
-            D = max(D, 3.6); sfx += [("whoosh", st), ("pop", st + 0.35)]
+            D = max(D, 4.6); sfx += [("whoosh", st), ("pop", st + 0.2), ("ding", st + 1.6)]
         else:
             sfx.append(("whoosh", st))
         scenes.append(dict(st=st, D=D, fn=FN[name], S=S, subs=subs, seq=seq, name=name))
@@ -217,10 +238,12 @@ def build(key):
     return scenes, sfx, acc
 
 
-def render(key):
+def render(key, account=None):
+    global ACCOUNT
+    ACCOUNT = account or ACCOUNT
     scenes, sfx, total = build(key)
     OUT.mkdir(parents=True, exist_ok=True)
-    out = OUT / f"book_{key}.mp4"
+    out = OUT / f"book_{key}_{ACCOUNT.replace('.', '_')}.mp4"
     wav = OUT / f"_sfx_book_{key}.wav"
     import wave
     y = (np.clip(sfx_track(sfx, total), -1, 1) * 32767).astype(np.int16)
@@ -253,10 +276,12 @@ def render(key):
             fr.alpha_composite(lay.crop((0, int(60 * k), W, H)), (0, 0))
         else:
             sc["fn"](fr, t, sc["S"])
+            if sc["name"] in ("book", "use", "bad", "after"):
+                hl_badge(fr)
             subtitle(fr, T, t, sc["subs"], y=1620)
         pr_tag(fr, T)
         if fi == int(0.9 * FPS):
-            fr.convert("RGB").save(OUT / f"book_{key}_cover.png")
+            fr.convert("RGB").save(out.with_name(out.stem + "_cover.png"))
         fr.convert("RGB").save(p.stdin, "JPEG", quality=92)
     p.stdin.close(); p.wait(); wav.unlink()
     out.with_suffix(".voice.json").write_text(json.dumps(gr.MANIFEST, ensure_ascii=False, indent=1)); gr.MANIFEST.clear()
@@ -265,7 +290,9 @@ def render(key):
 
 
 if __name__ == "__main__":
-    out = render(sys.argv[1])
-    r = subprocess.run([str(ROOT / ".venv-tts/bin/python"), str(ROOT / "yomi_check.py"), str(out.with_suffix(".voice.json")), "--quiet"],
-                       capture_output=True, text=True).stdout.strip()
-    print(r)
+    # アカウントごとにプロフィールの見本の名前を変えて書き出す:promo_book.py reading_kyohon seidoku.lab yasashii.dokkai …
+    for acc in (sys.argv[2:] or [ACCOUNT]):
+        out = render(sys.argv[1], acc)
+        r = subprocess.run([str(ROOT / ".venv-tts/bin/python"), str(ROOT / "yomi_check.py"), str(out.with_suffix(".voice.json")), "--quiet"],
+                           capture_output=True, text=True).stdout.strip()
+        print(r)
