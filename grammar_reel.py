@@ -590,7 +590,7 @@ def render(no, lesson_no=None, out=None):
             mp3, d = tts(kind, text)
             if kind != "gap":  # gap = 無音の間(音声ファイルは混ぜない。雑音の原因になるため)
                 clips.append((t, mp3, kind))
-                if kind in ("m", "f"):
+                if kind != "ja":  # 英語の声(m / f / 各国の話者)のあいだは目印を出す
                     speak.append((t, t + d))
             t += d + 0.08
         dur = max(1.3, t - acc + 0.12) if parts else dur
