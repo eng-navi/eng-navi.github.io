@@ -1,4 +1,4 @@
-"""商材紹介リール(PROMO.md)の予約投稿。eng_navi(IG_*)とクイズファイ(QUIZIFY_IG_*)に出せる。CI で動くので PIL は使わない。
+"""商材紹介リール(PROMO.md)の予約投稿。eng_navi(IG_*)・クイズファイ(QUIZIFY_IG_*)・差がつく英文読解(GEO_IG_*)・やさしい英文読解(EASY_IG_*)・耳トレ(EAR_IG_*)に出せる。CI で動くので PIL は使わない。
 
     python3 promo_post.py run      # 時間になった予約を投稿(GitHub Actions)
     python3 promo_post.py list
@@ -16,7 +16,7 @@ import post
 
 ROOT = Path(__file__).parent
 SCHEDULE, LOG = ROOT / "promo_schedule.json", ROOT / "promo_reels_posted.json"  # promo_posted.json は10月の別スクリプトの記録なので使わない
-ENV = {"eng_navi": "", "quizify": "QUIZIFY_"}
+ENV = {"eng_navi": "", "quizify": "QUIZIFY_", "seidoku": "GEO_", "yasashii": "EASY_", "mimitore": "EAR_"}
 
 
 _BASE = {}
