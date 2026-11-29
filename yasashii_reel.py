@@ -35,12 +35,19 @@ def sentence_card(base, t, lines, show, labels=None, y=650, d=0.1, title="英文
     while max(gr.text_w(gr.serif(size, 600), "".join(vis(s, tg) for s, tg in segs)) for segs in lines) > sr.CARD_W - 90: size -= 2
     f, lf, sf = gr.serif(size, 600), gr.jp(28), gr.jp(24)
     top = int(size * 0.75)  # 上の札(S′ など)の場所
-    gap = int(size * 3.0)
+    gap = int(size * 3.4)  # 下の札と、次の行の上の札が重ならないように
     lay, g = sr._card(sr.CARD_W, 90 + gap * len(lines), title)
+    # 札を置く場所:そのタグのいちばん長い部分の下(隣の札と重ならないように)
+    spot = {}
+    for li, segs in enumerate(lines):
+        for si, (txt, tg) in enumerate(segs):
+            m = tg.partition("|")[0]
+            if m not in spot or len(txt.strip("()[] ")) > spot[m][2]:
+                spot[m] = (li, si, len(txt.strip("()[] ")))
     done, yy = set(), 96 + top
-    for segs in lines:
+    for li, segs in enumerate(lines):
         x = 64
-        for s, tag in segs:
+        for si, (s, tag) in enumerate(segs):
             main, sub = parts(tag)
             s = vis(s, tag)
             on = main in show and main != "M"
@@ -53,7 +60,7 @@ def sentence_card(base, t, lines, show, labels=None, y=650, d=0.1, title="英文
             lead = f.getlength(s[:len(s) - len(s.lstrip())])
             if on:
                 g.line([(x + lead, yy + size * 1.32), (x + w, yy + size * 1.32)], fill=GREEN + (255,), width=4)
-                if main not in done:
+                if main not in done and spot.get(main, (li, si))[:2] == (li, si):
                     done.add(main)
                     lab = labels.get(main, main)
                     lw, lh = gr.text_w(lf, lab) + 36, 46
