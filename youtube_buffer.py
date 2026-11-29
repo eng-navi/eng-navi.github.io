@@ -137,10 +137,12 @@ def tiktok_channel(key, name="quizify_english"):
     return next(c["id"] for c in chs if c["service"] == "tiktok" and c["name"] == name)
 
 
-def send_tiktok(video_url, caption, due=None, channel="quizify_english"):
-    key = os.environ.get("BUFFER_TIKTOK_API_KEY")  # TikTok は別の無料アカウント(YouTube だけ有料のアカウントに置いている)
+def send_tiktok(video_url, caption, due=None, channel="quizify_english", key_env="BUFFER_TIKTOK_API_KEY"):
+    # TikTok は別の無料アカウント(YouTube だけ有料のアカウントに置いている)。
+    # 無料は1アカウント3チャンネルまでなので、2つ目の Buffer は BUFFER_TIKTOK2_API_KEY(耳トレ用 engbites)
+    key = os.environ.get(key_env)
     if not key:
-        print("TikTok: BUFFER_TIKTOK_API_KEY がないので送りません")
+        print(f"TikTok: {key_env} がないので送りません")
         return None
     try:
         res = gql(MUTATION, {"input": {

@@ -110,6 +110,7 @@
 
 ## TikTok(Buffer の無料アカウント・BUFFER_TIKTOK_API_KEY)
 - チャンネルが複数(quizify_english=eng_navi の動画 / seidoku.lab)。**投稿先は必ず名前で選ぶ**(youtube_buffer.send_tiktok の channel=)。最初の1つを選ぶと投稿先を間違える(11/29 修正)。
+- **耳トレ → TikTok engbites(テスト・2026-11-29〜)**:2つ目の無料 Buffer(鍵 BUFFER_TIKTOK2_API_KEY)。`tiktok_mimitore.py`(インスタに出た順・1日3本・説明文に答えと解説)。記録 tiktok_mimitore_posted.json。やさしい英文読解の TikTok は再生0が続いたので、使っていなかった engbites でリスニングを試す。
 - seidoku.lab:`tiktok_seidoku.py`(インスタに出た回を番号順に、1日3本 08:00/18:30/21:00・2時間あける・説明文にキャプション+答えと解説)。記録 tiktok_seidoku_posted.json。
 
 ## @seidoku.lab「差がつく英文読解🇺🇸|難関大・英検準1級・TOEIC対策」(準備中・2026-11-28〜)
