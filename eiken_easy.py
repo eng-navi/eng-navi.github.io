@@ -166,7 +166,7 @@ def passage(base, t, sents, y=430, d=0.0, hl=None, dim=None, size=40):
     """本文カード。hl={文番号: ハイライトする語句}、dim=薄くする文番号の集合"""
     hl, dim = hl or {}, dim or set()
     f, fn = gr.serif(size, 600), gr.jp(size - 4)
-    maxw = 880 - 70
+    maxw = 920 - 125  # 右端に余白(はみ出さない)
     rows = []
     for text, n in sents:
         ph = hl.get(n)
@@ -178,7 +178,7 @@ def passage(base, t, sents, y=430, d=0.0, hl=None, dim=None, size=40):
             rows.append((NUM[n - 1] if i == 0 else "", line, n, rng))
         rows.append(None)
     rows = rows[:-1]
-    lh = int(size * 1.45)
+    lh = int(size * 1.6)  # 行間を少し広く(2026-11-29)
     hgt = 50 + sum(lh if r else 16 for r in rows) + 30
     lay = Image.new("RGBA", (940, hgt + 20), (0, 0, 0, 0))
     g = ImageDraw.Draw(lay)
@@ -191,7 +191,7 @@ def passage(base, t, sents, y=430, d=0.0, hl=None, dim=None, size=40):
         col = (185, 185, 185) if n in dim else (20, 20, 20)
         if mark:
             g.text((28, yy + 2), mark, font=fn, fill=gr.THEMES["blue"]["bg"] if n not in dim else col)
-        x = 80
+        x = int(28 + fn.getlength("❶") + 16)  # 番号の幅に合わせる(大きい字でもくっつかない)
         if rng:
             x0 = x + f.getlength(line[:rng[0]]); x1 = x + f.getlength(line[:rng[1]])
             g.rectangle([x0 - 3, yy + 6, x1 + 3, yy + lh - 8], fill=YEL + (255,))
@@ -240,10 +240,10 @@ def ja_card(base, t, ja, y, d=0.0, hl=None, dim=None, size=34):
     appear(base, lay, (W - 920) / 2, y, t, d)
 
 
-def choices(base, t, chs, y, d=0.0, mark=None):
+def choices(base, t, chs, y, d=0.0, mark=None, size=40):
     """選択肢 1 / 2。mark={番号: "o" or "x"}"""
-    f, fn = gr.serif(40, 600), gr.font("Anton-Regular.ttf", 56)
-    z = 40
+    f, fn = gr.serif(size, 600), gr.font("Anton-Regular.ttf", 56)
+    z = size
     while max(f.getlength(en) for en, _ in chs) > 920 - 120 and z > 28:  # 長い選択肢は文字を小さく
         z -= 2; f = gr.serif(z, 600)
     lay = Image.new("RGBA", (920, 200), (0, 0, 0, 0))
@@ -257,6 +257,11 @@ def choices(base, t, chs, y, d=0.0, mark=None):
         if on == "x":
             g.line([(84, yy + 44), (90 + f.getlength(en) + 6, yy + 44)], fill=(207, 62, 34, 255), width=6)
     appear(base, lay, (W - 920) / 2, y, t, d)
+
+
+def _choices_y(bb, t, chs, y, z):
+    choices(bb, t, chs, y, d=0.3, size=min(z + 4, 50))
+    return y + 182
 
 
 def label(base, t, s, y, d=0.0, size=54, color=None):
@@ -420,13 +425,19 @@ def build(L):
     chs, ans = Q["choices"], Q["answer"]
     S = []
     # 0〜約2.5秒:問題 → 「止めてね」→ すぐ解説へ
+    # 2026-11-29:TOEIC と同じく、本文と選択肢を大きく(全部が入る一番大きい字を自動で)、日本語の問いかけ → 英文を1回読む
+    scratch = Image.new("RGBA", (W, gr.H))
+
+    def body(bb, t, z):
+        return _choices_y(bb, t, chs, passage(bb, t, sents, y=430, d=0.15, size=z) + 26, z)
+    pz = next((z for z in range(56, 33, -1) if body(scratch, 10.0, z) <= 1370), 34)  # 一時停止と字幕(1510)にかからない範囲で最大
+    read = " ".join(re.sub(r"\(\s*①\s*\)", "...", x) for x, _ in Q["body"][0])  # 空所は少し間をあけて読む
     scene(S, lambda bb, t: (
-        label(bb, t, "英検 空所補充", 300, size=46, color=GREEN),
-        label(bb, t, "( ① ) に入るのは?", 370, d=0.1, size=64),
-        choices(bb, t, chs, passage(bb, t, sents, y=490, d=0.15) + 30, d=0.3),
-        zigzag(bb, t, 70, 330, d=0.4), zigzag(bb, t, 860, 330, d=0.5),
-        pause_tip(bb, t, d=0.6, y=1330)),
-        [("ja", "どっちが入る?解くなら、ここで止めてね。")])
+        label(bb, t, "英検 空所補充", 230, size=42, color=GREEN),
+        label(bb, t, "( ① ) に入るのは?", 296, d=0.1, size=60),
+        pause_tip(bb, t, d=0.6, y=body(bb, t, pz) + 60),
+        zigzag(bb, t, 70, 280, d=0.4), zigzag(bb, t, 860, 280, d=0.5)),
+        [("ja", "どっちが入る?解くなら、ここで止めてね。"), ("f", read)])
     sig, sig_ja = sc["signal"]
     scene(S, lambda bb, t: (
         step_tag(bb, t, "01", "合図の言葉"),
