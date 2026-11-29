@@ -274,6 +274,110 @@ Where には場所で答える → (A)。(B) は数、(C) は時間の答え。
 in charge of 〜の担当で / office supplies 事務用品 / handle 担当する、扱う / shelf 棚"""),
 })
 
+TEXTS.update({
+    8: dict(caption="""「仕事は私がやる」の本当の意味、わかる?🎧 英検リスニング
+依頼は Please がなくても、話し手の気持ちで読む。英検の会話でよく出る「依頼の気持ち」の問題を解説します。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#英検 #英検リスニング #英検2級 #英語耳 #リスニング練習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇺🇸 W: Are you still working, Tom? I thought you had a doctor's appointment.
+まだ働いてるの、トム?病院の予約があると思ってた。
+🇬🇧 M: I do, at four. But I haven't finished this report yet.
+あるよ、4時に。でもこの報告書がまだ終わってなくて。
+🇺🇸 W: I can finish it for you. Your health comes first.
+私が仕上げておくよ。体が一番だから。
+Q: What does the woman want the man to do?
+(A) Finish the report quickly 報告書を早く仕上げる
+(B) Go to his appointment 予約(病院)に行く
+(C) Call the doctor 医者に電話する
+(D) Work until four 4時まで働く
+
+━━ 解説 ━━
+「行って」とは言わないが、「仕事は私がやる」=予約に行ってほしい、という気持ち → (B)。
+(A) は report、(D) は four を使ったワナ。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇦🇺 M: You look tired. Did you sleep last night?
+🇬🇧 W: Not really. But I have a test this afternoon.
+🇦🇺 M: There's still an hour. The sofa in the break room is free.
+Q: What does the man suggest the woman do?
+(A) Study for the test (B) Take a short rest (C) Buy a new sofa (D) Leave work early
+「まだ1時間ある。休憩室のソファが空いてる」=少し休んだら、という提案 → (B)。
+
+📝 語句
+appointment 予約 / come first 一番大事 / break room 休憩室 / suggest 提案する"""),
+    9: dict(caption="""質問の形なのに「提案」?🎧 TOEIC Part 3
+「Did you try 〜?」は、試してみたら?の意味になることも。発言の意図を問う問題は、前後の発言がカギ。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#TOEIC #TOEICリスニング #Part3 #英語耳 #ビジネス英語
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇺🇸 M: The new copier on the second floor keeps jamming.
+2階の新しいコピー機、紙づまりばかりするんだ。
+🇬🇧 W: Did you try the one in the lobby?
+ロビーのは試した?
+🇺🇸 M: Good idea. I'll print the handouts there.
+いい考えだね。配布資料はそこで印刷するよ。
+Q: Why does the woman say, "Did you try the one in the lobby?"
+(A) To ask for a repair 修理を頼むため
+(B) To suggest another machine 別の機械をすすめるため
+(C) To report a delay 遅れを報告するため
+(D) To invite him to lunch 昼食に誘うため
+
+━━ 解説 ━━
+直前は「紙づまり」、直後は「いい考え。そこで印刷する」。質問の形だが、別の機械をすすめる提案 → (B)。
+(A) は紙づまりから想像したワナ。
+
+━━ 応用問題の答え ━━
+✅ (A)
+🇬🇧 M: The client meeting is at three, and I still need the price list.
+🇺🇸 W: Isn't it on the shared drive?
+Q: What does the woman imply?
+(A) The list may already be available. (B) The meeting has been canceled. (C) The drive is broken. (D) She will call the client.
+「共有ドライブにない?」=もうあるかもよ、という意味 → (A)。
+
+📝 語句
+copier コピー機 / jam 紙がつまる / handout 配布資料 / shared drive 共有ドライブ / imply ほのめかす"""),
+    10: dict(caption="""When で聞かれて、時計の時刻がない答えは?🎧 TOEIC Part 2
+When には「時」で答える。Right after lunch のような答え方と、場所・Yes のワナを解説。最後に応用問題も。
+答えはコメントで(A)(B)(C)👇
+
+#TOEIC #Part2 #TOEICリスニング #英語学習 #リスニング
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇦🇺 When does the training session start?
+研修はいつ始まりますか。
+(A) In the main conference room. 大会議室です。
+(B) Right after lunch. 昼食のすぐあとです。
+(C) Yes, it was very useful. はい、とても役に立ちました。
+
+━━ 解説 ━━
+When には時で答える。Right after lunch は時刻ではないが「いつか」を表す → (B)。
+(A) は場所(Where 向け)。(C) は Yes で答えて、しかも過去の話なので×。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇺🇸 Who will lead the workshop tomorrow?
+明日のワークショップは、だれが担当しますか。
+(A) At nine o'clock. 9時です。
+(B) Someone from the sales team. 営業チームのだれかです。
+(C) It was canceled last week. 先週中止になりました。
+Who には人で答える。名前でなく「営業チームのだれか」でもOK → (B)。
+
+📝 語句
+training session 研修 / right after 〜のすぐあと / lead 担当する、率いる / sales team 営業チーム"""),
+})
+
 
 def use():
     post.load_env()

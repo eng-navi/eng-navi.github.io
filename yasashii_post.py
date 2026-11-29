@@ -160,6 +160,72 @@ She has a lot of work to finish today.
 彼女には、今日終わらせるべき仕事がたくさんある。"""),
 })
 
+TEXTS.update({
+    7: dict(caption="""この how、「どうやって」で止まってない?📖
+how のカタマリは「どのように〜か」で、文の目的語に。中の S′・V′・O′ まで、2段の札でやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #名詞節 #中学英語 #英語やり直し #英文法
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+Do you know why the store is closed?
+その店がなぜ閉まっているか、知っていますか。
+
+━━ 解説 ━━
+① Do you know(知っていますか)のあとの why the store is closed が O。
+② 疑問詞のカタマリは「なぜ〜か」。中は the store が S′、is が V′、closed が C′。
+③ 語順が「疑問詞+S+V」になっているのがサイン(疑問文の語順ではない)。
+
+✗ 2 は文を2つに切ったワナ。疑問詞のあとが S+V の順なら、名詞のカタマリ。
+
+📝 動画の英文
+I don't know how she solved the problem.
+彼女がどのようにその問題を解いたのか、わからない。"""),
+    8: dict(caption="""文頭の Whether、「天気」じゃないよ☁️
+主語の Whether のカタマリは「〜かどうか」。文の動詞 is を見つければ、主語の終わりがわかる。やさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #名詞節 #英文法 #英語やり直し #中学英語
+
+Music: Jasmine / 92elm — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+Whether he comes or not doesn't matter.
+彼が来るかどうかは、問題ではない。
+
+━━ 解説 ━━
+① 文の動詞は doesn't matter(問題ではない)。その手前までが S。
+② S の Whether 〜 or not は「〜かどうか」。中は he が S′、comes が V′。
+③ matter は動詞で「重要である」。
+
+✗ 2 は Whether を「〜でも〜でなくても」と読んだワナ。Whether のカタマリが主語なら「〜かどうか」。
+
+📝 動画の英文
+Whether we win or lose is not important.
+勝つか負けるかは、大切ではない。"""),
+    9: dict(caption="""この if、「もし」と訳してない?🔍
+asked や wonder のうしろの if は「〜かどうか」。ask 人 if 〜 の形と、カタマリの中の S′・V′・O′ をやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #英文法 #中学英語 #英語やり直し #大人の英語学習
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+I wonder if it will rain tomorrow.
+明日、雨が降るかどうか気になる。
+
+━━ 解説 ━━
+① wonder(〜かなと思う)のうしろの if 〜 が O。
+② 動詞のうしろ(O の位置)の if は「〜かどうか」。中は it が S′、will rain が V′。
+③ 「もし〜なら」の if は、文の飾り(M)のとき。
+
+✗ 2 は if を「もし」と読んだワナ。動詞のすぐあとの if は「〜かどうか」。
+
+📝 動画の英文
+My sister asked me if I could help her.
+姉は私に、手伝ってくれるかどうかたずねた。"""),
+})
+
 
 def use():
     post.load_env()
