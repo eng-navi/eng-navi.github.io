@@ -232,21 +232,57 @@ def cta(base, t, deal=None):
     gg.polygon([(W / 2 - 40, 840 + bob), (W / 2 + 40, 840 + bob), (W / 2, 900 + bob)], fill=BLUE)
 
 
-def summary_card(base, t, rows, y=130):
-    """まとめ:時を表す言葉 → 時制 → 例"""
+def fit_columns(cols, total, gap=40):
+    """横に並べる文字(列ごとに [(文字, font を作る関数, 最初の大きさ)])が total に収まるまで小さくする。
+    戻り値:各列の x と font。どうしても収まらなければ止める(文字の重なり防止・2026-11-29 ユーザー:毎回確認)"""
+    sizes = [c[0][2] for c in cols]
+    for _ in range(60):
+        fonts = [c[0][1](sz) for c, sz in zip(cols, sizes)]
+        widths = [max(f.getlength(txt) for txt, _, _ in c) for c, f in zip(cols, fonts)]
+        if sum(widths) + gap * (len(cols) - 1) <= total:
+            xs, x = [], 0
+            for w in widths: xs.append(x); x += w + gap
+            return xs, fonts
+        sizes = [max(20, int(sz * 0.95)) for sz in sizes]
+    raise SystemExit(f"⚠ 文字が重なります(幅 {sum(widths):.0f} > {total})。列の文字を短くしてください")
+
+
+class Mixed:
+    """英字は serif、それ以外(・や日本語)は jp で描く(serif に無い字が □ になるのを防ぐ)"""
+    def __init__(self, size, w=700):
+        self.size, self.en, self.ja = size, gr.serif(size, w), gr.jp(int(size * 0.9))
+
+    def runs(self, s_):
+        import re
+        return [(m, self.en if ord(m[0]) < 0x2000 else self.ja) for m in re.findall(r"[\x00-\u1fff]+|[^\x00-\u1fff]+", s_)]
+
+    def getlength(self, s_):
+        return sum(f.getlength(m) for m, f in self.runs(s_))
+
+    def draw(self, g, xy, s_, fill):
+        x, y = xy
+        for m, f in self.runs(s_):
+            g.text((x, y), m, font=f, fill=fill, anchor="lm"); x += f.getlength(m)
+
+
+def summary_card(base, t, rows, y=130, title="まとめ"):
+    """まとめ:左(青)→ 真ん中(黒)→ 右の例(グレー)。幅は文字に合わせて自動で決め、重ならないようにする"""
     CW = 1500
     RH = 132 if len(rows) <= 4 else 118
-    lay, g = card(CW, 130 + RH * len(rows), "まとめ:時を表す言葉で、時制が決まる")
+    lay, g = card(CW, 130 + RH * len(rows), title)
+    arrow_w = 70
+    xs, (fw, ft, fe) = fit_columns([[(r[0], lambda s_: Mixed(s_, 700), 44) for r in rows],
+                                    [(r[1], lambda s_: gr.jp(s_), 46) for r in rows],
+                                    [(r[2], lambda s_: Mixed(s_, 500), 36) for r in rows]], CW - 160 - arrow_w - 40)
+    x_word, x_tense, x_ex = 100 + xs[0], 100 + xs[1] + arrow_w + 40, 100 + xs[2] + arrow_w + 40
     yy = 110
     for i, (words, tense, ex) in enumerate(rows):
         g.rounded_rectangle([60, yy, CW - 20, yy + RH - 14], 20, fill=(248, 250, 255, 255) if i % 2 == 0 else (255, 255, 255, 255))
         cy = yy + (RH - 14) / 2
-        fw = gr.serif(44, 700)
-        while fw.getlength(words) > 600: fw = gr.serif(fw.size - 2, 700)
-        g.text((100, cy), words, font=fw, fill=BLUE + (255,), anchor="lm")
-        g.text((740, cy), "→", font=gr.jp(44), fill=GRAY + (255,), anchor="mm")
-        g.text((800, cy), tense, font=gr.jp(46), fill=INK + (255,), anchor="lm")
-        g.text((1110, cy), ex, font=gr.serif(36, 500), fill=(120, 120, 120, 255), anchor="lm")
+        fw.draw(g, (x_word, cy), words, BLUE + (255,))
+        g.text((x_tense - arrow_w / 2 - 20, cy), "→", font=gr.jp(44), fill=GRAY + (255,), anchor="mm")
+        g.text((x_tense, cy), tense, font=ft, fill=INK + (255,), anchor="lm")
+        fe.draw(g, (x_ex, cy), ex, (120, 120, 120, 255))
         yy += RH
     appear(base, lay, (W - CW - 40) / 2, y, t, 0.1)
 
@@ -363,7 +399,7 @@ def build(key):
               right_card(b, t, "なぜ?", rows)), [("ja", q["say"])])
         if i == V.get("mid_after"):
             scene(lambda b, t, D: cta(b, t, None), [("ja", V["mid_say"])])
-    scene(lambda b, t, D: summary_card(b, t, V["summary"]), [("ja", V["summary_say"])], chap="まとめ")
+    scene(lambda b, t, D: summary_card(b, t, V["summary"], title=V.get("summary_title", "まとめ")), [("ja", V["summary_say"])], chap="まとめ")
     scene(lambda b, t, D: cta(b, t, deal_line), [("ja", V["end_say"] + ("いまスピークは、*お得なキャンペーン中*です。" if deal_line else ""))],
           chap="おすすめ教材(PR)")
     return S, chapters, V
