@@ -32,9 +32,10 @@ BOOKS = {
 MATSU = {"default": ["progrit", "liberty"], "toeic": ["liberty", "progrit"]}
 UME = {"default": ["speak", "torabit", "nativecamp", "sankei"], "toeic": ["studysapuri", "speak", "torabit"],
        "listening": ["audible", "torabit", "studysapuri"], "speaking": ["speak", "nativecamp", "torabit", "sankei"]}
-TAKE = {"grammar": ["shortcuts", "scramble", "eureka"], "toeic": ["kikufure", "setphrase"], "listening": ["kikufure"],
+TAKE = {"grammar": ["shortcuts", "scramble", "eureka", "toeic_bunpo_1000"], "toeic": ["kikufure", "toeic_official_13", "toeic_bunpo_1000", "toeic_seisen_r"],
+        "eiken_p1": ["eiken_p1_tanjukugo", "eiken_p1_kakomon", "eiken_p1_writing"], "eiken_2": ["eiken_2_kakomon", "eiken_2_writing"], "listening": ["kikufure", "toeic_seisen_l2", "toeic_official_13"],
         "idiom": ["idiomatic", "setphrase"], "vocab": ["oversight", "pinnacle"], "speaking": ["hanon", "hanon_phrase"],
-        "reading": ["reading", "horikoshi", "brushup", "crack10", "classic_basic", "realize"]}
+        "reading": ["reading", "horikoshi", "brushup", "crack10", "classic_basic", "realize", "yellow_reading", "hajime_dokkai", "yazawa_7h"]}
 LEAD = {"matsu": "期限までに最短で結果を出したい人", "take": "自分のペースで、問題をしっかり解きたい人", "ume": "スキマ時間に、続けやすい形で練習したい人"}
 
 
@@ -57,6 +58,14 @@ def items():
         out[k] = dict(name=name.group(1), note=note.group(1) if note else "", amazon=url, a8="A8(" in body,
                       a8url=f"https://px.a8.net/svt/ejp?a8mat={a8.group(1)}" if a8 else None)
     return out
+
+
+def books():
+    """books.json(本の要点)。items() と同じ形で返す"""
+    import json as _j
+    d = _j.load(open(__file__.replace("yt_cta.py", "books.json"), encoding="utf-8"))
+    return {k: dict(name=v["name"], note=v["note"], amazon=v["url"], a8=False, a8url=None)
+            for k, v in d.items() if not k.startswith("_") and v.get("url")}
 
 
 def deals():
@@ -86,7 +95,7 @@ def pick(pool, seed):
 def shochikubai(book="grammar", topic="この動画の内容", seed=None, area="default"):
     """説明欄のおすすめ(PR)。目的別に3つ。seed(動画名)ごとに候補から選び分ける。リンクに from=yt_<seed> をつけて比べる"""
     if seed:
-        it = items()
+        it = {**books(), **items()}  # recommend.js の ITEMS + books.json の本
         frm = f"https://eng-navi.github.io/osusume/?from={seed if seed.startswith('yt_') else 'yt_' + seed}"
         log = __import__("json")
         lp = __file__.replace("yt_cta.py", "yt_cta_log.json")
