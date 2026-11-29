@@ -165,6 +165,115 @@ A or B? の選択疑問文には Yes / No で答えない。(C) は×。
 would you like me to 〜 〜しましょうか / meeting notes 会議のメモ / helpful 助かる / at this hour この時間に"""),
 })
 
+TEXTS.update({
+    5: dict(
+        caption="""店員の「2択」、男性はどっちを選んだ?🎧 英検リスニング
+「待つか、返金か」を出されたら、相手の答えに集中。refund → money back の言いかえと、出てきた予定のワナを解説。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#英検 #英検リスニング #英検2級 #英語耳 #英会話
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇦🇺 M: Hi, I bought this jacket last week, but the zipper is already broken.
+先週このジャケットを買ったんですが、もうファスナーが壊れてしまって。
+🇬🇧 W: I'm sorry. We can repair it by Friday, or give you a full refund.
+申し訳ありません。金曜までに修理するか、全額返金できます。
+🇦🇺 M: I'm leaving for Canada on Wednesday, so I can't wait that long.
+水曜にカナダへ出発するので、そんなに待てません。
+🇬🇧 W: I understand. Then I'll process the refund now.
+承知しました。では、今すぐ返金の手続きをします。
+Q: What will the man most likely get?(男性はおそらく何を受け取りますか)
+(A) A repaired jacket on Friday 金曜に修理されたジャケット
+(B) His money back 返金
+(C) A new jacket in a different color 別の色の新しいジャケット
+(D) A discount on his next purchase 次回の買い物の割引
+
+━━ 解説 ━━
+店員が「修理か返金か」の2択を出し、男性は「待てない」→ 返金 (B)。refund を money back と言いかえ。
+(A) は会話の Friday を使ったワナ。
+
+━━ 応用問題の答え ━━
+✅ (A)
+🇺🇸 W: Do you want to see the movie tonight or tomorrow?
+🇬🇧 M: I have an early meeting tomorrow, so tonight works better.
+Q: What does the man suggest?
+(A) Watching the movie tonight 今夜映画を見る
+(B) Skipping the meeting 会議を休む
+(C) Going to the movie tomorrow 明日映画に行く
+(D) Meeting early in the morning 朝早く会う
+「明日は朝早く会議」→ tonight works better(今夜のほうがいい)。(D) は early / meeting を使ったワナ。
+
+📝 語句
+zipper ファスナー / repair 修理する / refund 返金 / process 手続きする / work better(都合が)いい"""),
+    6: dict(
+        caption="""アナウンスの「目的」はどこで言ってる?🎧 TOEIC Part 4
+目的はだいたい最初の1文。however のあとは「例外」。お店の閉店アナウンスで、Part 4 の聞き方を解説します。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#TOEIC #TOEICリスニング #Part4 #英語耳 #リスニング練習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇬🇧 Attention, shoppers. Our store will close one hour early today because of the holiday. The pharmacy counter, however, will stay open until nine p.m. as usual.
+お客様にお知らせします。本日は祝日のため、当店は1時間早く閉店いたします。ただし、薬局のカウンターは通常どおり午後9時まで営業します。
+Q: What is the purpose of the announcement?(このアナウンスの目的は何ですか)
+(A) To introduce a new pharmacy 新しい薬局を紹介すること
+(B) To announce a change in closing time 閉店時間の変更を知らせること
+(C) To advertise a holiday sale 祝日のセールを宣伝すること
+(D) To ask shoppers to leave now 客に今すぐ出るよう頼むこと
+
+━━ 解説 ━━
+目的は最初の1文 Our store will close one hour early today → 閉店時間の変更 (B)。
+(A) 薬局は however のあとの例外の話。(C) は holiday につられたワナ。
+
+━━ 応用問題の答え ━━
+✅ (A)
+🇺🇸 Good morning, everyone. Before we start today's tour, please turn off your phones. Photos are not allowed inside the gallery.
+Q: Who most likely is the speaker?
+(A) A tour guide ツアーガイド
+(B) A photographer 写真家
+(C) A phone salesperson 携帯電話の販売員
+(D) A museum visitor 美術館の来館者
+start today's tour → ツアーの案内役 (A)。(B)(C) は photos / phones につられたワナ。
+
+📝 語句
+attention, shoppers お客様にお知らせします / pharmacy 薬局 / however ただし / as usual いつもどおり / allowed 許可されている"""),
+    7: dict(
+        caption="""Who で聞かれたら、何で答える?🎧 TOEIC Part 2
+Who には「人」で答えるのが基本。場所の答え・Yes で答えるワナを解説します。最後に応用問題も。
+答えはコメントで(A)(B)(C)👇
+
+#TOEIC #Part2 #TOEICリスニング #英語学習 #リスニング
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇺🇸 Who's in charge of ordering office supplies?
+事務用品の注文は、だれの担当ですか。
+(A) On the second shelf. 2番目の棚です。
+(B) Maria handles that now. 今はマリアが担当しています。
+(C) Yes, I ordered them. はい、私が注文しました。
+
+━━ 解説 ━━
+Who には人で答える → 名前で答えた (B)。
+(A) は場所の答え(Where 向け)。(C) Who の質問に Yes / No では答えない。
+
+━━ 応用問題の答え ━━
+✅ (A)
+🇺🇸 Where should I put these boxes?
+この箱、どこに置けばいいですか。
+(A) Just leave them by the door. ドアのそばに置いておいてください。
+(B) About ten boxes. 10箱くらいです。
+(C) Tomorrow morning. 明日の朝です。
+Where には場所で答える → (A)。(B) は数、(C) は時間の答え。
+
+📝 語句
+in charge of 〜の担当で / office supplies 事務用品 / handle 担当する、扱う / shelf 棚"""),
+})
+
 
 def use():
     post.load_env()

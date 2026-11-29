@@ -105,6 +105,60 @@ QS.update({
                      opts=["The flight leaves at noon.", "The train is faster at this hour.", "Yes, I'll take it."], ans=1)),
 })
 
+QS.update({
+    5: dict(type="dialog", color="green", part="英検リスニング|行動を聞く問題",
+            intro="会話を聞いて、男性がもらうものを、えらんでね。",
+            dialog=[("au_m", "男性", "Hi, I bought this jacket last week, but the zipper is already broken."),
+                    ("uk_f", "店員", "I'm sorry. We can repair it by Friday, or give you a full refund."),
+                    ("au_m", "男性", "I'm leaving for Canada on Wednesday, so I can't wait that long."),
+                    ("uk_f", "店員", "I understand. Then I'll process the refund now.")],
+            qv="us_f2", question="What will the man most likely get?",
+            opts=["A repaired jacket on Friday", "His money back", "A new jacket in a different color", "A discount on his next purchase"],
+            ans=1, ans_say="お金を返してもらう、です。",
+            point_head=("2択を出されたら", "*どっちを選んだか*"), point_line=2,
+            point=[("ja", "店員は、修理か返金か、の*2択*を出しています。男性は、"), ("au_m", "I can't wait that long"),
+                   ("ja", "と、*待てない*。だから返金。選択肢では、返金を、"), ("us_f2", "his money back"), ("ja", "と*言いかえて*います。")],
+            trap_head=("出てきた予定の", "*ワナ*"),
+            trap=[("ja", "エーは、会話に出てきた"), ("uk_f", "Friday"), ("ja", "を使ったワナ。男性は、金曜までは*待てない*と言っています。")],
+            app=dict(dialog=[("f", "女性", "Do you want to see the movie tonight or tomorrow?"),
+                             ("uk_m", "男性", "I have an early meeting tomorrow, so tonight works better.")],
+                     qv="au_m", question="What does the man suggest?",
+                     opts=["Watching the movie tonight", "Skipping the meeting", "Going to the movie tomorrow", "Meeting early in the morning"], ans=0)),
+    6: dict(type="dialog", color="orange", part="TOEIC Part 4|アナウンス",
+            intro="アナウンスを聞いて、目的を、えらんでね。",
+            dialog=[("uk_m", "話し手", "Attention, shoppers. Our store will close one hour early today because of the holiday."),
+                    ("uk_m", "話し手", "The pharmacy counter, however, will stay open until nine p.m. as usual.")],
+            qv="us_f2", question="What is the purpose of the announcement?",
+            opts=["To introduce a new pharmacy", "To announce a change in closing time", "To advertise a holiday sale", "To ask shoppers to leave now"],
+            ans=1, ans_say="閉店時間の変更を知らせるため、です。",
+            point_head=("目的は", "*最初の1文*"), point_line=0,
+            point=[("ja", "アナウンスの目的は、だいたい*最初*に言います。"), ("uk_m", "Our store will close one hour early today"),
+                   ("ja", "。1時間早く閉まる、つまり、*閉店時間の変更*です。")],
+            trap_head=("however のあとは", "*例外*"),
+            trap=[("ja", "エーの薬局は、"), ("uk_m", "however"), ("ja", "のあとの*例外*の話。シーは、"), ("uk_m", "holiday"),
+                  ("ja", "の単語につられたワナです。セールとは言っていません。")],
+            app=dict(dialog=[("f", "話し手", "Good morning, everyone. Before we start today's tour, please turn off your phones."),
+                             ("f", "話し手", "Photos are not allowed inside the gallery.")],
+                     qv="au_m", question="Who most likely is the speaker?",
+                     opts=["A tour guide", "A photographer", "A phone salesperson", "A museum visitor"], ans=0)),
+    7: dict(part="TOEIC Part 2|Who の質問", color="blue",
+            q=("f", "Who's in charge of ordering office supplies?"),
+            opts=[("On the second shelf.", "2番目の棚です。"),
+                  ("Maria handles that now.", "今はマリアが担当しています。"),
+                  ("Yes, I ordered them.", "はい、私が注文しました。")],
+            ans=1, ov="uk_m",
+            q_ja_rows=["事務用品の注文は、", "だれの担当ですか。"],
+            ja_say="今は、マリアが担当しています。",
+            point=[("ja", "質問は、"), ("f", "Who"), ("ja", "。だれ、と聞かれたら、*人*で答えます。"),
+                   ("uk_m", "Maria handles that now."), ("ja", "と、*名前*で答えている、ビーが正解。")],
+            point_head=("Who には", "*人* で答える"),
+            trap=[("ja", "まず、エーの選択肢は、*場所*の答え。ウェアの質問なら合います。シーは、"), ("f", "Who"),
+                  ("ja", "の質問に、"), ("uk_m", "Yes"), ("ja", "で答えているので、ばつ。")],
+            trap_head=("(A)(C) は", "*ひっかけ*"),
+            app=dict(q=("m", "Where should I put these boxes?"), ov="uk_f",
+                     opts=["Just leave them by the door.", "About ten boxes.", "Tomorrow morning."], ans=0)),
+})
+
 
 def text_of(parts):
     """字幕用:日本語はそのまま、英語は英字で。英語はひとことずつ区切って出す(長いと切れるため)"""
@@ -278,7 +332,8 @@ def _wrapw(text, f, maxw):
 def dlg_card(base, t, lines, y, size=38, d=0.1, title="スクリプト", on=None):
     """会話のスクリプト。lines=[(話者の札, 英文)]。on=光らせる行の番号"""
     f, fl = gr.serif(size, 600), gr.jp(int(size * 0.62))
-    maxw = sr.CARD_W - 170
+    tx = max(140, 56 + max(int(fl.getlength(lab)) + 26 for lab, _ in lines) + 16)  # 札の幅に合わせて英文を右へ
+    maxw = sr.CARD_W - tx - 30
     rows = [(lab, _wrapw(txt, f, maxw)) for lab, txt in lines]
     lh = int(size * 1.45)
     h = 96 + sum(lh * len(r) + 14 for _, r in rows) + 10
@@ -290,7 +345,7 @@ def dlg_card(base, t, lines, y, size=38, d=0.1, title="スクリプト", on=None
         g.rounded_rectangle([56, yy + 6, 56 + pw, yy + 6 + int(size * 0.95)], 14, fill=(BLUE if hot or on is None else (200, 200, 205)) + (255,))
         g.text((56 + pw / 2, yy + 6 + size * 0.47), lab, font=fl, fill=(255, 255, 255, 255), anchor="mm")
         for j, ln in enumerate(ls):
-            g.text((140, yy + lh * j), ln, font=f, fill=(INK if on is None or hot else (175, 175, 180)) + (255,))
+            g.text((tx, yy + lh * j), ln, font=f, fill=(INK if on is None or hot else (175, 175, 180)) + (255,))
         yy += lh * len(ls) + 14
     sr.appear(base, lay, sr.CARD_X - 20, y, t, d)
     return y + h + 40
