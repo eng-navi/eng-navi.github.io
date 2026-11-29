@@ -128,22 +128,23 @@ def tiktok_text(caption):
     return text[: 2150 - len(note)] + note
 
 
-def tiktok_channel(key):
-    """TikTok 用の Buffer アカウント(無料)から、TikTok のチャンネル ID を探す。"""
+def tiktok_channel(key, name="quizify_english"):
+    """TikTok 用の Buffer アカウント(無料)から、名前で TikTok のチャンネル ID を探す。
+    TikTok が複数つながっているので、必ず名前で選ぶ(2026-11-29 seidoku.lab を追加。最初の1つを選ぶと投稿先を間違える)。"""
     q = "{ account { organizations { id } } }"
     org = gql(q, {}, key)["data"]["account"]["organizations"][0]["id"]
-    chs = gql("query($o: OrganizationId!) { channels(input:{organizationId:$o}) { id service } }", {"o": org}, key)["data"]["channels"]
-    return next(c["id"] for c in chs if c["service"] == "tiktok")
+    chs = gql("query($o: OrganizationId!) { channels(input:{organizationId:$o}) { id service name } }", {"o": org}, key)["data"]["channels"]
+    return next(c["id"] for c in chs if c["service"] == "tiktok" and c["name"] == name)
 
 
-def send_tiktok(video_url, caption, due=None):
+def send_tiktok(video_url, caption, due=None, channel="quizify_english"):
     key = os.environ.get("BUFFER_TIKTOK_API_KEY")  # TikTok は別の無料アカウント(YouTube だけ有料のアカウントに置いている)
     if not key:
         print("TikTok: BUFFER_TIKTOK_API_KEY がないので送りません")
         return None
     try:
         res = gql(MUTATION, {"input": {
-            "channelId": tiktok_channel(key), "text": tiktok_text(caption), "schedulingType": "automatic",
+            "channelId": tiktok_channel(key, channel), "text": tiktok_text(caption), "schedulingType": "automatic",
             **({"mode": "customScheduled", "dueAt": due} if due else {"mode": "shareNow"}),
             "assets": [{"video": {"url": video_url}}],
         }}, key)
