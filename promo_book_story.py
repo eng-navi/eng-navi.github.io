@@ -319,7 +319,186 @@ def idea_E(key, B, t=0.0):
     return im
 
 
-IDEAS = {"A": idea_A, "B": idea_B, "C": idea_C, "D": idea_D, "E": idea_E}
+# ---------- F(方眼)/G(黄色):手書き感・手作り感(マーカーの字・丸い線・マスキングテープ・シール風の白い縁) ----------
+YUSEI = lambda s: ImageFont_truetype(ROOT / "assets" / "fonts" / "YuseiMagic-Regular.ttf", s)
+CAV = lambda s: _font("Caveat.ttf", s)
+NAVY, HL_Y, HL_P, HL_B = (38, 46, 84), (255, 214, 64), (255, 150, 180), (120, 170, 255)
+
+
+def ImageFont_truetype(path, size):
+    from PIL import ImageFont
+    return ImageFont.truetype(str(path), size)
+
+
+def paper(kind, t=0.0):
+    import numpy as np
+    if kind == "yellow":
+        c, line = (255, 230, 112), (246, 214, 84)
+    else:
+        c, line = (250, 247, 240), (222, 228, 238)
+    im = Image.new("RGBA", (W, H), c + (255,)); d = ImageDraw.Draw(im)
+    for x in range(0, W, 60): d.line([(x, 0), (x, H)], fill=line, width=2)
+    for y in range(0, H, 60): d.line([(0, y), (W, y)], fill=line, width=2)
+    n = Image.effect_noise((W, H), 40).convert("RGBA"); n.putalpha(14)  # 紙のざらつき
+    im.alpha_composite(n)
+    return im
+
+
+def smooth(pts, n=12):
+    """Catmull-Rom で点をなめらかにつなぐ"""
+    out = []
+    P = [pts[0]] + list(pts) + [pts[-1]]
+    for i in range(1, len(P) - 2):
+        p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+        for k in range(n):
+            u = k / n
+            out.append(tuple(0.5 * ((2 * p1[j]) + (-p0[j] + p2[j]) * u + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * u * u
+                                    + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * u ** 3) for j in range(2)))
+    out.append(pts[-1])
+    return out
+
+
+def pen(d, pts, col=NAVY, w=5):
+    """丸いペン先で描く(つなぎ目も丸く)"""
+    pts = smooth(pts)
+    d.line(pts, fill=col, width=w, joint="curve")
+    for x, y in (pts[0], pts[-1]):
+        d.ellipse([x - w / 2, y - w / 2, x + w / 2, y + w / 2], fill=col)
+
+
+def doodle_arrow(d, pts, col=NAVY, w=5):
+    pen(d, pts, col, w)
+    sp = smooth(pts); (x1, y1), (x0, y0) = sp[-1], sp[-6]
+    a = math.atan2(y1 - y0, x1 - x0)
+    for s_ in (-0.55, 0.55):
+        q = (x1 - 30 * math.cos(a + s_), y1 - 30 * math.sin(a + s_))
+        pen(d, [q, ((q[0] + x1) / 2 + 3, (q[1] + y1) / 2 - 3), (x1, y1)], col, w)
+
+
+def doodle_heart(d, cx, cy, r, col=HL_P, fill=False, w=4):
+    pts = [(cx + r * 16 * math.sin(u) ** 3 / 16, cy - r * (13 * math.cos(u) - 5 * math.cos(2 * u) - 2 * math.cos(3 * u) - math.cos(4 * u)) / 16)
+           for u in [i * 2 * math.pi / 40 for i in range(41)]]
+    if fill: d.polygon(pts, fill=col)
+    d.line(pts, fill=col, width=w, joint="curve")
+
+
+def sparkle(d, cx, cy, r, col=NAVY):
+    pts = [(cx + r * math.copysign(abs(math.cos(u)) ** 3, math.cos(u)), cy + r * math.copysign(abs(math.sin(u)) ** 3, math.sin(u)))
+           for u in [i * 2 * math.pi / 48 for i in range(48)]]
+    d.polygon(pts, fill=col)
+
+
+def note(im, x, y, lines, size=40, col=NAVY, angle=0.0, hl=None, hl_col=HL_Y, lh=1.32, font=None):
+    """手書きのメモ(少し傾けて貼る)。hl の語には蛍光ペン"""
+    f = (font or YUSEI)(size)
+    wmax = max(f.getlength(l) for l in lines)
+    lay = Image.new("RGBA", (int(wmax + 60), int(size * lh * len(lines) + 50)), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+    for i, ln in enumerate(lines):
+        yy = 20 + i * size * lh
+        if hl and hl in ln:
+            x0 = 30 + f.getlength(ln[:ln.index(hl)]); x1 = x0 + f.getlength(hl)
+            g.polygon([(x0 - 6, yy + size * 0.62), (x1 + 8, yy + size * 0.55), (x1 + 4, yy + size * 1.12), (x0 - 4, yy + size * 1.16)], fill=hl_col + (150,))
+        g.text((30, yy), ln, font=f, fill=col + (255,))
+    lay = lay.rotate(angle, resample=Image.BICUBIC, expand=True)
+    im.alpha_composite(lay, (int(x - lay.width / 2), int(y)))
+
+
+def tape(im, cx, cy, w, h, angle, col=(255, 182, 193)):
+    lay = Image.new("RGBA", (w, h), col + (170,)); g = ImageDraw.Draw(lay)
+    for x in range(0, w, 14): g.line([(x, 0), (x + 8, h)], fill=(255, 255, 255, 50), width=3)
+    m = Image.new("L", (w, h), 255); gm = ImageDraw.Draw(m)
+    for y in range(0, h, 8):  # 両はしをギザギザに
+        gm.polygon([(0, y), (5, y + 4), (0, y + 8)], fill=0); gm.polygon([(w, y), (w - 5, y + 4), (w, y + 8)], fill=0)
+    lay.putalpha(Image.fromarray(__import__("numpy").minimum(__import__("numpy").asarray(m), __import__("numpy").asarray(lay.split()[3]))))
+    lay = lay.rotate(angle, resample=Image.BICUBIC, expand=True)
+    im.alpha_composite(lay, (int(cx - lay.width / 2), int(cy - lay.height / 2)))
+
+
+def ipad_plain(key, sw=420, angle=-5):
+    """画面いっぱいに表紙だけ(文字は入れない)+シール風の白い縁+影"""
+    cov = Image.open(ROOT / "assets" / "books" / f"{key}.png").convert("RGBA")
+    ch = int(sw * cov.height / cov.width); bz = 22
+    dev = Image.new("RGBA", (sw + bz * 2, ch + bz * 2), (0, 0, 0, 0)); g = ImageDraw.Draw(dev)
+    g.rounded_rectangle([0, 0, dev.width - 1, dev.height - 1], 40, fill=(24, 24, 26, 255))
+    mk = Image.new("L", (sw, ch), 0); ImageDraw.Draw(mk).rounded_rectangle([0, 0, sw - 1, ch - 1], 14, fill=255)
+    dev.paste(cov.resize((sw, ch), Image.LANCZOS), (bz, bz), mk)
+    pad = 70
+    out = Image.new("RGBA", (dev.width + pad * 2, dev.height + pad * 2), (0, 0, 0, 0))
+    a = Image.new("L", out.size, 0); a.paste(dev.split()[3], (pad, pad))
+    sticker = a.filter(ImageFilter.MaxFilter(25))  # 白い縁(シール風)
+    sh = Image.new("RGBA", out.size, (60, 50, 40, 0)); sh.putalpha(sticker.point(lambda v: v * 70 // 255))
+    out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)), (14, 22))
+    wh = Image.new("RGBA", out.size, (255, 255, 255, 0)); wh.putalpha(sticker)
+    out.alpha_composite(wh)
+    out.alpha_composite(dev, (pad, pad))
+    return out.rotate(angle, resample=Image.BICUBIC, expand=True)
+
+
+def link_tag(im, d, t, col_fill, col_line):
+    """リンクの場所:手書きの丸い枠+中をパステルで塗る+角にマスキングテープ(ここにスタンプを置く)"""
+    x0, y0, x1, y1 = LINK_BOX
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+    g.rounded_rectangle([x0, y0, x1, y1], 46, fill=col_fill + (235,))
+    im.alpha_composite(lay)
+    r = 46
+    for k, off in enumerate([(0, 0), (4, -3)]):  # 2回なぞった手書きの線
+        ox, oy = off
+        pts = [(x0 + r + ox, y0 + oy), (x1 - r + ox, y0 + 2 + oy), (x1 + ox, y0 + r + oy), (x1 - 2 + ox, y1 - r + oy), (x1 - r + ox, y1 + oy),
+               (x0 + r + ox, y1 - 2 + oy), (x0 + ox, y1 - r + oy), (x0 + 2 + ox, y0 + r + oy), (x0 + r + 10 + ox, y0 + oy)]
+        pen(d, pts, col_line, 4 if k == 0 else 3)
+    tape(im, x0 + 30, y0 + 6, 130, 40, 30)
+    tape(im, x1 - 30, y1 - 6, 130, 40, 30, col=(170, 205, 255))
+
+
+def idea_F(key, B, t=0.0, kind="grid"):
+    D = B["D"]
+    im = paper(kind); d = ImageDraw.Draw(im)
+    # タイトル(手書き+蛍光ペン)
+    note(im, W / 2, 228, [B["title"]], 76, NAVY, angle=-2, hl=B["title"], hl_col=(HL_Y if kind != "yellow" else (255, 255, 255)))
+    note(im, W / 2 + 160, 335, ["by 薬袋善郎"], 34, (110, 110, 130), angle=-2)
+    dev = ipad_plain(key, 400, -5)
+    bob = 5 * math.sin(t * 1.6)
+    im.alpha_composite(dev, (int(W / 2 - dev.width / 2 + 10), int(850 - dev.height / 2 + bob)))
+    d = ImageDraw.Draw(im)
+    note(im, 165, 430, D["tl"], 34, angle=4, hl="読めない", hl_col=HL_P)
+    doodle_arrow(d, [(230, 540), (270, 585), (318, 600)])
+    # 吹き出し「4周した!」
+    d.ellipse([800, 410, 1040, 540], fill=(255, 255, 255), outline=NAVY, width=4)
+    pen(d, [(850, 528), (828, 575), (880, 535)], NAVY, 4)
+    note(im, 905, 436, ["4周した!"], 40, NAVY, angle=-6)
+    doodle_heart(d, 1030, 410, 18, HL_P, fill=True)
+    note(im, 950, 640, D["rm"], 34, angle=-5, hl="型", hl_col=HL_B)
+    doodle_arrow(d, [(905, 760), (870, 800), (820, 805)])
+    note(im, 145, 700, D["lm"], 32, angle=3)
+    doodle_arrow(d, [(140, 860), (190, 905), (255, 900)])
+    note(im, 950, 920, D["rb"], 30, angle=4, hl="多め", hl_col=HL_Y)
+    # the vibe:マスキングテープで貼ったメモ
+    v0, v1 = D["vibe"]
+    card = Image.new("RGBA", (260, 190), (255, 255, 255, 255)); gc = ImageDraw.Draw(card)
+    for y in range(40, 190, 34): gc.line([(14, y), (246, y)], fill=(225, 232, 245), width=2)
+    gc.text((18, 4), v0, font=CAV(42), fill=HL_P[:3] + (255,))
+    gc.text((18, 64), v1[:3], font=YUSEI(32), fill=NAVY + (255,))
+    gc.text((18, 110), v1[3:], font=YUSEI(32), fill=NAVY + (255,))
+    card = card.rotate(-4, resample=Image.BICUBIC, expand=True)
+    sh = Image.new("RGBA", card.size, (0, 0, 0, 0)); sh.putalpha(card.split()[3].point(lambda v: v // 5))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)), (32, 1012)); im.alpha_composite(card, (24, 1000))
+    tape(im, 150, 1004, 120, 36, -8, col=(255, 214, 120))
+    d = ImageDraw.Draw(im)
+    for (x, y, r, c) in [(120, 640, 18, NAVY), (1010, 1110, 22, HL_B), (60, 400, 12, NAVY), (990, 330, 14, NAVY), (760, 1180, 12, HL_P)]:
+        sparkle(d, x, y, r, c)
+    doodle_heart(d, 300, 1180, 14, HL_P, w=4)
+    # リンクの場所
+    note(im, W / 2 - 20, 1196, ["くわしいレビューは ここ"], 40, NAVY, angle=-2, hl="ここ", hl_col=HL_Y if kind != "yellow" else (255, 255, 255))
+    doodle_arrow(d, [(W / 2 + 230, 1210), (W / 2 + 268, 1250), (W / 2 + 240, 1292)])
+    link_tag(im, ImageDraw.Draw(im), t, (255, 255, 255) if kind == "yellow" else (255, 243, 196), NAVY)
+    return im
+
+
+def idea_G(key, B, t=0.0):
+    return idea_F(key, B, t, kind="yellow")
+
+
+IDEAS = {"A": idea_A, "B": idea_B, "C": idea_C, "D": idea_D, "E": idea_E, "F": idea_F, "G": idea_G}
 
 
 def video(key, which, sec=10):
