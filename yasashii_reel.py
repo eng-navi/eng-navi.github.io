@@ -2,7 +2,8 @@
 
     python3 yasashii_reel.py 1     # → out/yasashii/yasashii_001.mp4
 
-二重の札:文全体の S・V・O・C は文字の下に緑の札、カタマリの中の S′・V′・O′・C′ は文字の上にオレンジの小さな札(解説が進んでから)。
+二重の札(表記はこれで統一):文全体の要素は S・V・O・C・M を文字の下に青い札、カタマリの中の要素は S′・V′・O′・C′・M′ を文字の上にオレンジの小さな札(解説が進んでから)。
+修飾するカタマリ(前置詞句・副詞節など)は文全体では M。カタマリの中で名詞を修飾する部分は M′。
 lines の tag は "S" または "S|S'"(文全体は S、カタマリの中では S′)。show に "S" があれば文全体の札、"in:S" があればそのカタマリの中の札。
 英文はすべてオリジナル(本は「何を問うか」の参考だけ)。
 """
@@ -17,8 +18,9 @@ import seidoku_reel as sr
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "out" / "yasashii"
-GREEN, SUB = (30, 150, 90), (232, 120, 40)
-sr.BLUE, sr.ORANGE = GREEN, SUB  # 緑のアカウント色、括弧と中の札はオレンジ
+# 色は差がつく英文読解と同じ(2026-11-29 ユーザー:緑は目がチカチカする)。文全体の札=青、カタマリの中の札=オレンジ(白抜き)、括弧=ミント
+GREEN, SUB, MINT = (46, 98, 232), (232, 120, 40), (22, 163, 148)  # GREEN は「文全体の色」(名前は互換のため)
+sr.BLUE = GREEN
 
 
 def sentence_card(base, t, lines, show, labels=None, y=650, d=0.1, title="英文", size=56):
@@ -54,7 +56,7 @@ def sentence_card(base, t, lines, show, labels=None, y=650, d=0.1, title="英文
             cx = x
             for ch in s:
                 br = ch in BR
-                g.text((cx, yy), ch, font=f, fill=(SUB if br else GREEN if on else sr.INK) + (255,))
+                g.text((cx, yy), ch, font=f, fill=(MINT if br else GREEN if on else sr.INK) + (255,))
                 cx += f.getlength(ch)
             w = cx - x
             lead = f.getlength(s[:len(s) - len(s.lstrip())])
