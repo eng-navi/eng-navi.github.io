@@ -19,7 +19,30 @@ ROOT = Path(__file__).parent
 SITE = os.environ.get("SITE_URL", "https://eng-navi.github.io")
 SCHEDULE, LOG = ROOT / "yasashii_schedule.json", ROOT / "yasashii_posted.json"  # listening_* はクイズファイ側と紛らわしいので使わない
 
-TEXTS = {}  # 回ごとにキャプションとコメント(正解・和訳・解説)を書き下ろす
+TEXTS = {  # 回ごとにキャプションとコメント(正解・和訳・解説)を書き下ろす
+    1: dict(
+        caption="""この文の主語、どこまでかわかる?🔍
+What は「〜こと」、that は「〜ということ」。文全体の S・V・C と、カタマリの中の S′・V′・O′ を2段で見れば、英文はやさしく読める。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #英文法 #中学英語 #英語やり直し #大人の英語学習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+What she told me was that the train was late.
+彼女が私に言ったのは、電車が遅れているということだった。
+
+━━ 解説 ━━
+① 動詞は told と was の2つ。文の動詞は2つ目の was。その手前までが S(What she told me)。
+② S のカタマリの中:What が O′、she が S′、told が V′。What は「〜こと」。
+③ was のあとの that は「〜ということ」。中は the train(S′)was(V′)late(C′)の完全な文。
+
+✗ 2 は What を「何?」と疑問文のように読んだワナ。2つ目の動詞の前で切れていたら、What は「〜こと」。
+
+📝 動画の英文
+What surprised me was that the shop was closed.
+私を驚かせたことは、その店が閉まっていたということだった。"""),
+}
 
 
 def use():
@@ -41,7 +64,7 @@ def add(no, at):
                   "comment": TEXTS[no]["comment"], "thumb_ms": int((starts[1] + 1.2) * 1000)})  # カバー=「聞き取れる?」の画面  # カバー=問題の画面(「この英文、訳せる?」)
     items.sort(key=lambda s: s["at"])
     SCHEDULE.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n")
-    print("追加:", key, at, "→ docs/mimitore と yasashii_schedule.json を push してから投稿")
+    print("追加:", key, at, "→ docs/yasashii と yasashii_schedule.json を push してから投稿")
 
 
 def publish(s):

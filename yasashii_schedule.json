@@ -1,0 +1,10 @@
+[
+ {
+  "key": "yasashii_001",
+  "at": "2026-11-29 00:00",
+  "video": "https://eng-navi.github.io/yasashii/yasashii_001.mp4",
+  "caption": "この文の主語、どこまでかわかる?🔍\nWhat は「〜こと」、that は「〜ということ」。文全体の S・V・C と、カタマリの中の S′・V′・O′ を2段で見れば、英文はやさしく読める。\n正しい訳は 1 か 2 か、コメントで👇\n\n#英文読解 #英文法 #中学英語 #英語やり直し #大人の英語学習\n\nMusic: Days Off / Matrika — Music from #Uppbeat (free for Creators!)",
+  "comment": "✅ 正解は 1\nWhat she told me was that the train was late.\n彼女が私に言ったのは、電車が遅れているということだった。\n\n━━ 解説 ━━\n① 動詞は told と was の2つ。文の動詞は2つ目の was。その手前までが S(What she told me)。\n② S のカタマリの中:What が O′、she が S′、told が V′。What は「〜こと」。\n③ was のあとの that は「〜ということ」。中は the train(S′)was(V′)late(C′)の完全な文。\n\n✗ 2 は What を「何?」と疑問文のように読んだワナ。2つ目の動詞の前で切れていたら、What は「〜こと」。\n\n📝 動画の英文\nWhat surprised me was that the shop was closed.\n私を驚かせたことは、その店が閉まっていたということだった。",
+  "thumb_ms": 2500
+ }
+]
