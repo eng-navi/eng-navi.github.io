@@ -113,6 +113,15 @@ jobs:
           EAR_IG_USER_ID: ${{ secrets.EAR_IG_USER_ID }}
           EAR_IG_ACCESS_TOKEN: ${{ secrets.EAR_IG_ACCESS_TOKEN }}
           SITE_URL: https://eng-navi.github.io
+      - name: やさしい英文読解(@yasashii.dokkai)
+        if: always()
+        run: |
+          git pull -q --rebase --autostash || true
+          python3 yasashii_post.py run
+        env:
+          EASY_IG_USER_ID: ${{ secrets.EASY_IG_USER_ID }}
+          EASY_IG_ACCESS_TOKEN: ${{ secrets.EASY_IG_ACCESS_TOKEN }}
+          SITE_URL: https://eng-navi.github.io
       - name: 商材紹介リール(eng_navi・クイズファイ)
         if: always()
         run: |

@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        name: [IG, MANGA_IG, QUIZIFY_IG, IVY_IG, SCI_IG, SEA_IG, GEO_IG, VOX_IG, EAR_IG]
+        name: [IG, MANGA_IG, QUIZIFY_IG, IVY_IG, SCI_IG, SEA_IG, GEO_IG, VOX_IG, EAR_IG, EASY_IG]
     steps:
       - uses: actions/checkout@v4
       - run: python3 post.py --refresh-token
