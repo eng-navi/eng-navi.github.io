@@ -3933,5 +3933,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 206,
+    "category": "受動態",
+    "question": "Each guest ( ) a small gift at the door.",
+    "options": [
+      "gave",
+      "was given"
+    ],
+    "answer": 2,
+    "translation": "お客さん一人ひとりが、入口で小さな贈り物をもらった。",
+    "explanation": "give O1 O2(O1にO2を与える)の O1 を主語にした受動態は、be given O2 の形です。\nお客さんは「与えられる」側なので、受け身にします。\n\nしたがって、②was given が正解。",
+    "audio": "audio/q206.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
