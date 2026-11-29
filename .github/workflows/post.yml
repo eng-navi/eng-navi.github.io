@@ -40,6 +40,14 @@ jobs:
         env:
           BUFFER_TIKTOK_API_KEY: ${{ secrets.BUFFER_TIKTOK_API_KEY }}
           SITE_URL: https://eng-navi.github.io
+      - name: TikTok(差がつく英文読解 @seidoku.lab)
+        if: always()
+        run: |
+          git pull -q --rebase --autostash || true
+          python3 tiktok_seidoku.py run
+        env:
+          BUFFER_TIKTOK_API_KEY: ${{ secrets.BUFFER_TIKTOK_API_KEY }}
+          SITE_URL: https://eng-navi.github.io
       - name: 4コマ(@yonkoma_eigo)
         if: always()
         run: python3 manga_post.py run
