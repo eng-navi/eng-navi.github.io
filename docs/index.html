@@ -338,6 +338,12 @@
 
   /* ---- トップページ:余白を広めに、すっきり ---- */
   .homepage { display: flex; flex-direction: column; flex: 1; }
+  .rv { margin: 6px 0 10px; padding: 4px 14px 10px; border: 1px solid #e6e6e6; border-radius: 12px; background: #fff; font-size: 13px; }
+  .rv summary { cursor: pointer; color: #2e62e8; font-weight: 700; padding: 6px 0; list-style: none; }
+  .rv summary::-webkit-details-marker { display: none; }
+  .rv .rv-h { margin: 8px 0 0; font-size: 12px; color: #888; font-weight: 700; }
+  .rv ul { margin: 2px 0; padding-left: 1.1em; line-height: 1.7; }
+  .rv .rv-go { display: block; margin-top: 10px; padding: 10px; border-radius: 10px; background: #2e62e8; color: #fff; text-align: center; text-decoration: none; font-weight: 700; }
   .homepage .num { margin-top: 28px; }
   .homepage .title { margin-top: 18px; font-size: 30px; letter-spacing: .08em; line-height: 1.4; }
   .homepage .lead { margin-top: 18px; font-size: 14px; line-height: 2; color: var(--sub); letter-spacing: .02em; }
@@ -988,6 +994,19 @@
     return `<a class="slim" data-place="explanation_speak" href="${esc(sp.url)}" target="_blank" rel="noopener sponsored nofollow"><small>PR</small><span>話す練習もするなら${pr && pr.hot ? `<em class="hot-badge">${nb(pr.text)}</em>` : ""}<b>${nb(sp.name)}</b></span><i>›</i></a>${pix(sp)}`;
   }
 
+  // 正直レビュー(開いたら読める)。おすすめのリンクは今まで通りワンタップで飛べる(2026-11-29)
+  function reviewBlock(item) {
+    const k = window.REVIEWS && Object.keys(ITEMS).find((x) => ITEMS[x] === item);
+    const r = k && window.REVIEWS[k];
+    if (!r) return "";
+    const li = (a) => a.map((x) => `<li>${esc(x)}</li>`).join("");
+    return `<details class="rv"><summary>正直レビューを読む ▾</summary>
+      <p class="rv-h">よいところ</p><ul>${li(r.good)}</ul>
+      <p class="rv-h">気になるところ</p><ul>${li(r.bad)}</ul>
+      <p class="rv-h">こんな人に</p><ul><li>${esc(r.who)}</li></ul>
+      <a class="rv-go" data-place="explanation_review" href="${esc(item.url)}" target="_blank" rel="noopener sponsored nofollow">くわしく見る →</a></details>`;
+  }
+
   function explanationBlock(q, open) {
     const show = sinceNudge >= 3 || (open && sinceNudge >= 2);
     sinceNudge = show ? 0 : sinceNudge + 1;
@@ -996,7 +1015,7 @@
       ? `<a class="slim" data-place="explanation_slim" href="${esc(p.item.url)}" target="_blank" rel="noopener sponsored nofollow"><small>PR</small><span>この分野の参考書${(promo(p.item) || {}).hot ? `<em class="hot-badge">${nb(promo(p.item).text)}</em>` : ""}<b>${nb(p.item.name)}</b></span><i>›</i></a>${pix(p.item)}`
       : `<a class="nudge" href="${esc(p.item.url)}" target="_blank" rel="noopener sponsored nofollow">
           <small>PR</small><em>${nb(p.hook)}</em><b>${nb(p.item.name)}</b>${p.item.note ? `<span>${esc(p.item.note)}</span>` : ""}
-          <span class="cta-row">${promoTip(p.item)}<i>${/amazon|amzn/.test(p.item.url) ? (promo(p.item) || {}).hot ? "セール価格を見る" : "Amazonで中身を見る" : "無料で試してみる"} →</i></span></a>${pix(p.item)}${p.item.review ? `<a class="review-link" href="${esc(p.item.review)}" target="_blank" rel="noopener">▶ ${esc(p.item.reviewText || "使った感想")}</a>` : ""}${speakLine(p.item)}`;
+          <span class="cta-row">${promoTip(p.item)}<i>${/amazon|amzn/.test(p.item.url) ? (promo(p.item) || {}).hot ? "セール価格を見る" : "Amazonで中身を見る" : "無料で試してみる"} →</i></span></a>${pix(p.item)}${reviewBlock(p.item)}${p.item.review ? `<a class="review-link" href="${esc(p.item.review)}" target="_blank" rel="noopener">▶ ${esc(p.item.reviewText || "使った感想")}</a>` : ""}${speakLine(p.item)}`;
     const V = window.VIEW || {};
     return `<div data-block="exp">
       <details ${open || V.open === "always" ? "open" : ""}>

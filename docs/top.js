@@ -110,6 +110,8 @@
 
   function featHTML(f) {
     const it = window.ITEMS[f.key];
+    const R = (window.REVIEWS || {})[f.key];
+    if (R) f = Object.assign({}, f, { good: R.good, bad: R.bad, who: R.who });
     const sale = (window.SALES || {})[f.key];
     const perk = ((window.PERKS || {})[f.key] || [])[0];
     let badge = "";
