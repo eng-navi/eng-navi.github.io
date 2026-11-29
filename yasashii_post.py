@@ -91,6 +91,75 @@ The man standing by the door is my teacher.
 ドアのそばに立っている男の人は、私の先生です。"""),
 })
 
+TEXTS.update({
+    4: dict(
+        caption="""文頭の To、「〜へ」と訳してない?📖
+文の頭の To + 動詞は「〜すること」で、主語のカタマリに。中の V′・O′・M′ まで、2段の札でやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #不定詞 #中学英語 #英語やり直し #英文法
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+To learn a new language takes time.
+新しい言語を学ぶことは、時間がかかる。
+
+━━ 解説 ━━
+① 文頭の To learn は「学ぶこと」(不定詞の名詞的用法)。文の動詞は takes なので、その手前までが S。
+② カタマリの中:to learn が V′、a new language が O′。
+③ takes time =「時間がかかる」。
+
+✗ 2 は To を「〜するために」と読んだワナ。To 〜 のあとに文の動詞(takes)が来たら、To のカタマリが主語。
+
+📝 動画の英文
+To keep a diary every day is not easy.
+毎日日記をつけることは、簡単ではない。"""),
+    5: dict(
+        caption="""what to say、訳せる?🗣
+疑問詞 + to + 動詞は「何を〜すべきか」。I don't know のうしろのカタマリ(O)と、中の O′・V′・M′ をやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #不定詞 #英語やり直し #中学英語 #英会話
+
+Music: Jasmine / 92elm — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+Please tell me where to put this box.
+この箱を、どこに置けばいいか教えてください。
+
+━━ 解説 ━━
+① tell me のあとの where to put this box が O(何を教えてほしいか)。
+② 疑問詞 + to 不定詞は「〜すべきか」:where to put =「どこに置くべきか」。
+③ 中:to put が V′、this box が O′。
+
+✗ 2 は where を「〜した場所」と読んだワナ。where のあとが to + 動詞なら「どこに〜すべきか」。
+
+📝 動画の英文
+I don't know what to say to her.
+彼女に何を言うべきか、わからない。"""),
+    6: dict(
+        caption="""この to、何を説明してる?🔍
+名詞のうしろの to + 動詞は「〜するべき+名詞」。文はいったん She has a lot of work で完成。うしろの M のカタマリをやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #不定詞 #中学英語 #英文法 #大人の英語学習
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+I have no time to watch TV this week.
+今週は、テレビを見る時間がない。
+
+━━ 解説 ━━
+① I have no time で文はいったん完成(S・V・O)。
+② time のうしろの to watch TV this week は「テレビを見る(ための)」と time を説明する M(形容詞的用法)。
+③ 中:to watch が V′、TV が O′、this week が M′。
+
+✗ 2 は to を「〜するために」(目的)と読んだワナ。名詞のすぐうしろの to は、まずその名詞を説明していないか考える。
+
+📝 動画の英文
+She has a lot of work to finish today.
+彼女には、今日終わらせるべき仕事がたくさんある。"""),
+})
+
 
 def use():
     post.load_env()
