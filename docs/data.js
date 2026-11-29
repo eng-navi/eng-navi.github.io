@@ -3990,5 +3990,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 209,
+    "category": "受動態",
+    "question": "The tourist was robbed ( ) her bag on the train.",
+    "options": [
+      "from",
+      "of"
+    ],
+    "answer": 2,
+    "translation": "その旅行者は電車でバッグを盗まれた。",
+    "explanation": "rob A of B で「AからBを奪う」。受け身にすると A is robbed of B になります。\nfrom を使うのは steal B from A(AからBを盗む)のときです。\n\nしたがって、②of が正解。",
+    "audio": "audio/q209.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
