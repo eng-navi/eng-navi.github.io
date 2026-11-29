@@ -29,6 +29,14 @@ BOOKS = {
         B=("あとは", "単語力の勝負", "と思えた1冊"),
         C=[("フィーリング読み", "読めない理由が わからない"), ("型で読む", "つまずいた場所が わかる")],
         tap="くわしいレビューはここ",
+        D=dict(  # ブックスタグラム風(本人のインタビューから・正直に)
+            tl=["単語はわかるのに", "英文が読めない人へ"], tl_u="読めない",
+            tr=["4周した", "1冊"],
+            rm=["読む「型」が", "身につく"],
+            lm=["長い主語でも", "動詞を", "見失わない"],
+            rb=["正直:", "日本語の説明", "かなり多め"],
+            vibe=("the vibe:", "あとは単語力の勝負"),
+        ),
     ),
 }
 
@@ -114,7 +122,129 @@ def idea_C(key, B, t=0.0):
     return im
 
 
-IDEAS = {"A": idea_A, "B": idea_B, "C": idea_C}
+# ---------- D:ブックスタグラム風(暗い部屋に差しこむ光+iPad で Kindle 風+手書きのメモ) ----------
+from grammar_reel import font as _font
+HW_JP = lambda s: _font("KleeOne-SemiBold.ttf", s)
+HW_EN = lambda s: _font("Kalam-Bold.ttf", s)
+CREAM, YEL, PINK = (246, 236, 220), (250, 206, 92), (240, 168, 188)
+
+
+def room(t=0.0):
+    import numpy as np
+    y = np.linspace(0, 1, H)[:, None]; x = np.linspace(0, 1, W)[None, :]
+    base = np.stack([34 + 26 * y + 8 * x, 26 + 18 * y + 4 * x, 24 + 12 * y + 0 * x], -1).repeat(1, 0)
+    im = Image.fromarray(np.broadcast_to(base, (H, W, 3)).astype("uint8")).convert("RGBA")
+    m = Image.new("L", (W, H), 0); g = ImageDraw.Draw(m)
+    sh = 30 * math.sin(t * 0.6)  # 光がゆっくり動く
+    for x0, w in [(-200, 260), (260, 120), (520, 300)]:
+        g.polygon([(x0 + sh, 0), (x0 + w + sh, 0), (x0 + w + 700 + sh, H), (x0 + 700 + sh, H)], fill=95)
+    light = Image.new("RGBA", (W, H), (255, 196, 140, 255)); light.putalpha(m.filter(ImageFilter.GaussianBlur(28)))
+    im.alpha_composite(light)
+    noise = Image.effect_noise((W, H), 28).convert("RGBA"); noise.putalpha(18)
+    im.alpha_composite(noise)
+    return im, m
+
+
+def ipad(key, sw=470):
+    cov = Image.open(ROOT / "assets" / "books" / f"{key}.png").convert("RGBA")
+    ch = int(sw * cov.height / cov.width)
+    top, bot, bz = 54, 54, 28
+    scr = Image.new("RGBA", (sw + 60, ch + top + bot), (250, 248, 243, 255)); g = ImageDraw.Draw(scr)
+    g.text((scr.width / 2, top / 2), "英語リーディング教本", font=jp(20, bold=False), fill=(120, 120, 120), anchor="mm")
+    scr.alpha_composite(cov.resize((sw, ch), Image.LANCZOS), (30, top))
+    g.text((30, scr.height - bot / 2), "Kindle", font=HW_EN(22), fill=(150, 150, 150), anchor="lm")
+    g.text((scr.width - 30, scr.height - bot / 2), "100%", font=jp(20, bold=False), fill=(150, 150, 150), anchor="rm")
+    dev = Image.new("RGBA", (scr.width + bz * 2, scr.height + bz * 2), (0, 0, 0, 0)); gd = ImageDraw.Draw(dev)
+    gd.rounded_rectangle([0, 0, dev.width - 1, dev.height - 1], 54, fill=(26, 26, 28, 255), outline=(70, 70, 74, 255), width=3)
+    mk = Image.new("L", scr.size, 0); ImageDraw.Draw(mk).rounded_rectangle([0, 0, scr.width - 1, scr.height - 1], 18, fill=255)
+    dev.paste(scr, (bz, bz), mk)
+    out = Image.new("RGBA", (dev.width + 120, dev.height + 120), (0, 0, 0, 0))
+    shd = Image.new("RGBA", dev.size, (0, 0, 0, 150))
+    shm = Image.new("L", dev.size, 0); ImageDraw.Draw(shm).rounded_rectangle([0, 0, dev.width - 1, dev.height - 1], 54, fill=255)
+    out.paste(shd, (80, 90), shm); out = out.filter(ImageFilter.GaussianBlur(22))
+    out.alpha_composite(dev, (60, 60))
+    return out.rotate(-4, resample=Image.BICUBIC, expand=True)
+
+
+def hw(d, x, y, lines, size=40, col=CREAM, anchor="la", under=None, lh=1.35):
+    f = HW_JP(size)
+    for i, ln in enumerate(lines):
+        yy = y + i * size * lh
+        d.text((x, yy), ln, font=f, fill=col, anchor=anchor)
+        if under and under in ln:
+            w0 = f.getlength(ln[:ln.index(under)]); w1 = f.getlength(under)
+            lx = x - (f.getlength(ln) / 2 if anchor[0] == "m" else 0)
+            d.line([(lx + w0, yy + size * 1.3), (lx + w0 + w1, yy + size * 1.26)], fill=YEL, width=6)
+
+
+def curly(d, a, b, col=CREAM, loop=True):
+    """手書き風の矢印(途中にくるっと1回転)"""
+    (x0, y0), (x1, y1) = a, b
+    pts = []
+    for i in range(41):
+        k = i / 40
+        x = x0 + (x1 - x0) * k; y = y0 + (y1 - y0) * k
+        if loop and 0.35 < k < 0.65:
+            ang = (k - 0.35) / 0.3 * 2 * math.pi
+            x += 26 * math.sin(ang); y -= 26 * (1 - math.cos(ang))
+        pts.append((x, y))
+    d.line(pts, fill=col, width=4, joint="curve")
+    ang = math.atan2(y1 - pts[-4][1], x1 - pts[-4][0])
+    for s_ in (-0.5, 0.5):
+        d.line([(x1, y1), (x1 - 26 * math.cos(ang + s_), y1 - 26 * math.sin(ang + s_))], fill=col, width=4)
+
+
+def star(d, cx, cy, r, col=YEL, fill=False):
+    pts = []
+    for i in range(10):
+        rr = r if i % 2 == 0 else r * 0.45; a = -math.pi / 2 + i * math.pi / 5
+        pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    d.polygon(pts, outline=col, fill=col if fill else None, width=3)
+
+
+def heart(d, cx, cy, r, col=PINK):
+    d.line([(cx, cy + r), (cx - r, cy - r * 0.1)], fill=col, width=3)
+    d.line([(cx, cy + r), (cx + r, cy - r * 0.1)], fill=col, width=3)
+    d.arc([cx - r, cy - r * 0.9, cx, cy + r * 0.2], 160, 360, fill=col, width=3)
+    d.arc([cx, cy - r * 0.9, cx + r, cy + r * 0.2], 180, 20, fill=col, width=3)
+
+
+def idea_D(key, B, t=0.0):
+    D = B["D"]
+    im, beam = room(t)
+    dev = ipad(key, sw=380)
+    bob = 4 * math.sin(t * 1.5)
+    im.alpha_composite(dev, (int(W / 2 - dev.width / 2 + 20), int(790 - dev.height / 2 + bob)))
+    over = Image.new("RGBA", (W, H), (255, 214, 170, 255)); over.putalpha(beam.filter(ImageFilter.GaussianBlur(30)).point(lambda v: v // 5))
+    im.alpha_composite(over)
+    d = ImageDraw.Draw(im)
+    hw(d, 60, 250, D["tl"], 42, under=D["tl_u"])
+    curly(d, (330, 370), (380, 455))
+    d.ellipse([770, 270, 1020, 400], outline=PINK, width=4)
+    hw(d, 895, 290, D["tr"], 40, anchor="ma")
+    heart(d, 1010, 275, 16)
+    hw(d, 835, 560, D["rm"], 36)
+    curly(d, (880, 660), (820, 730), loop=False)
+    hw(d, 36, 560, D["lm"], 34)
+    curly(d, (120, 730), (250, 800), loop=False)
+    hw(d, 845, 900, D["rb"], 32)
+    d.line([(845, 942), (920, 940)], fill=YEL, width=5)
+    star(d, 990, 470, 16, fill=True); star(d, 70, 470, 14); star(d, 1000, 1110, 14)
+    # the vibe(点線の枠)
+    v0, v1 = D["vibe"]
+    x0, y0, x1, y1 = 30, 900, 262, 1080
+    for x in range(x0, x1, 22): d.line([(x, y0), (x + 11, y0)], fill=PINK, width=3); d.line([(x, y1), (x + 11, y1)], fill=PINK, width=3)
+    for y in range(y0, y1, 22): d.line([(x0, y), (x0, y + 11)], fill=PINK, width=3); d.line([(x1, y), (x1, y + 11)], fill=PINK, width=3)
+    d.text((x0 + 18, y0 + 12), v0, font=HW_EN(32), fill=PINK)
+    a_, b_ = v1.split("単語力")[0], "単語力" + v1.split("単語力")[1]
+    d.text((x0 + 18, y0 + 62), a_, font=HW_JP(32), fill=CREAM)
+    d.text((x0 + 18, y0 + 108), b_, font=HW_JP(32), fill=CREAM)
+    # リンクの場所(LINK_BOX は空ける)
+    hw(d, W / 2, 1232, ["↓ くわしいレビューはここ ↓"], 38, col=YEL, anchor="ma")
+    return im
+
+
+IDEAS = {"A": idea_A, "B": idea_B, "C": idea_C, "D": idea_D}
 
 
 def video(key, which, sec=10):
