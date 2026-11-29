@@ -104,6 +104,15 @@ jobs:
           QUIZIFY_IG_USER_ID: ${{ secrets.QUIZIFY_IG_USER_ID }}
           QUIZIFY_IG_ACCESS_TOKEN: ${{ secrets.QUIZIFY_IG_ACCESS_TOKEN }}
           SITE_URL: https://eng-navi.github.io
+      - name: 聞き取れる英語耳トレ(@mimitore.english)
+        if: always()
+        run: |
+          git pull -q --rebase --autostash || true
+          python3 listening_post.py run
+        env:
+          EAR_IG_USER_ID: ${{ secrets.EAR_IG_USER_ID }}
+          EAR_IG_ACCESS_TOKEN: ${{ secrets.EAR_IG_ACCESS_TOKEN }}
+          SITE_URL: https://eng-navi.github.io
       - name: 商材紹介リール(eng_navi・クイズファイ)
         if: always()
         run: |

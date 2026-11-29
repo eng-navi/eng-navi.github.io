@@ -93,6 +93,11 @@
 ## サイト(eng-navi.github.io)
 - メニュー:4コマは外した。TOEIC読解(/reading/)と英語の勉強法(/study/)を追加。google-site-verification は消さない。
 
+## @mimitore.english「聞き取れる英語耳トレ」(リスニング専門・2026-11-29〜)
+- トークン EAR_IG_*(.env と Secrets 登録済み・毎週延長に追加)。動画 `listening_reel.py N`(差がつく英文読解の見た目・TOEIC Part 2 から)、投稿 `listening_post.py`(予約表 mimitore_schedule.json・記録 mimitore_posted.json・動画は docs/mimitore/。listening_* の名前はクイズファイと紛らわしいので使わない)。CI は post.yml の「聞き取れる英語耳トレ」。
+- 流れ:問いかけ → 音声だけ(チップが光る・読み上げ中の目印・ゲージ)→ 正解 → ポイント → ワナ → 応用問題(音声だけ・話者を変える・答えはコメント)。解説は日本語の声と英語のネイティブの声を切りかえる。3色(TOEIC Part 2=青/英検=緑/Part 3・4=オレンジ)を予定。
+- Secrets の登録は `bash set_secret.sh 名前1 名前2`(.env から読む。コマンドのコピーで " が全角になる事故を防ぐ)。
+
 ## @seidoku.lab「差がつく英文読解🇺🇸|難関大・英検準1級・TOEIC対策」(準備中・2026-11-28〜)
 - トークン GEO_IG_*(旧 地理クイズを着せ替え。地理の未投稿予約はなし)。CI の geo_post.py の枠を差し替える予定。
 - 形式(2026-11-28 決定):参考動画の雰囲気=白い方眼の背景、上にグレー+太字黒の見出し(キーワードは青の選択枠)、左に青の縦線と「01 主語」の札、白いカード。英文は黒字、ポイントは青字+下線+S/V札。(黒×白×黄色はやめた)
