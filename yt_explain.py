@@ -380,6 +380,7 @@ def write_txt(key, V, chapters, total):
             "ago・last・just・ever・since・for などの「時を表す言葉」に注目すると、英文法の時制の問題は迷わず解けます。"
             "英会話で時制を使い分けたい人、大人の英語の学び直しにも。\n"
             "1問ずつ「問題 → 考える時間 → 正解(英語の読み上げ)→ 解説」の順に進みます。\n\n"
+            f"{V.get('bridge_desc', '') + chr(10) + chr(10) if V.get('bridge_desc') else ''}"
             f"{yt_cta.shochikubai(V['book'], V['topic'], seed='yt_explain_' + key)}\n\n▼ チャプター\n{chap}\n\n"
             f"▼ 問題ごとのくわしい解説(サイト)\n{links}\n\n{gr.TRACKS[0]['credit']}\nPhoto: StockSnap (CC0)\n\n"
             "#英文法 #時制 #現在完了")
