@@ -5,6 +5,7 @@
 
 流れ:問題(本文+設問+(A)(B))→ 約2秒で「解くなら、ここで止めてね」→ 設問のキーワード → 根拠 → 正解(言いかえ)→ ワナ → 応用問題(答えはコメント)。
 """
+import math
 import re
 import subprocess
 import sys
@@ -22,6 +23,7 @@ W = gr.W
 BLUE, INK, GRAY = sr.BLUE, sr.INK, sr.GRAY
 LIGHT = (232, 239, 255)
 NUM = "❶❷❸❹"
+gr.SPEAK_Y, gr.GAUGE_SCENE = 300, 0  # 読み上げ中のピルは札と同じ高さの右、ゲージは問題の場面
 sr.PILL_Y = 300  # TOEIC は英文が多いので、見出しと札を上に寄せて真ん中の枠を広く(2026-11-28)
 TOP = 370        # カードの開始位置
 
@@ -131,7 +133,7 @@ def question(base, t, q, y, d=0.0, key=None, size=38):
     return y + hgt + 40
 
 
-def choices(base, t, chs, y, d=0.0, mark=None, size=36):
+def choices(base, t, chs, y, d=0.0, mark=None, size=36, glow=None):
     """(A)(B) の選択肢。mark={"A": "o"/"x"}"""
     f, fl = gr.serif(size, 600), gr.serif(size, 700)
     h = int(size * 2.3)
@@ -141,8 +143,10 @@ def choices(base, t, chs, y, d=0.0, mark=None, size=36):
         L = "AB"[i]
         on = (mark or {}).get(L)
         yy = 20 + i * (h + 16)
-        g.rounded_rectangle([20, yy, sr.CARD_W + 20, yy + h], 16, fill=(LIGHT if on == "o" else sr.CH_BG) + (255,),
-                            outline=(BLUE if on == "o" else sr.CH_LINE) + (255,), width=3 if on == "o" else 2)
+        gl = glow is not None and t >= glow  # 設問を読み始めたら選択肢を光らせる(ここから考えて、の合図)
+        pul = 0.5 + 0.5 * math.sin((t - glow) * 6) if gl else 0
+        g.rounded_rectangle([20, yy, sr.CARD_W + 20, yy + h], 16, fill=(LIGHT if on == "o" or gl else sr.CH_BG) + (255,),
+                            outline=(BLUE if on == "o" or gl else sr.CH_LINE) + (255,), width=3 + int(2 * pul) if gl else (3 if on == "o" else 2))
         g.text((48, yy + h / 2), f"({L})", font=fl, fill=BLUE + (255,), anchor="lm")
         col = (170, 170, 170) if on == "x" else INK
         tx = 48 + fl.getlength("(A)") + 22
@@ -374,19 +378,22 @@ def build(L):
                 return z
         return sizes[-1]
 
+    body = " ".join(x for x, _ in P["body"][0])
+    parts0 = [("ja", "どっちが正解?解くなら、ここで止めてね。"), ("gap", "0.3"), ("f", body), ("gap", "0.2"), ("f", Q["q"])]
+    tq = 0.08 + sum(sr.dur(k, x) + 0.08 for k, x in parts0[:-1])  # 設問を読み始める時刻
+
     def prob_body(bb, t, z):
         y = passage(bb, t, P, TOP, d=0.1, size=z)
         y = question(bb, t, Q["q"], y - 14, d=0.2, size=z + 2)  # 設問はうすい青の別ブロック
-        return choices(bb, t, chs, y - 30, d=0.3, size=z)
+        return choices(bb, t, chs, y - 30, d=0.3, size=z, glow=tq)
     pz = fit(prob_body, 1545, range(56, 29, -1))  # 本文+設問+選択肢を1画面に。全部が入る一番大きい字を回ごとに選ぶ
 
     def problem(bb, t):
-        header(bb, t, "TOEIC Part 7、", "*どっちが正解?*")
+        header(bb, t, f"TOEIC Part 7|{Q['type']}", "*どっちが正解?*")  # 何の問題か分かるように
         y = prob_body(bb, t, pz)
         pause_tip(bb, t, y + 36, d=0.6)
     # 2026-11-29:日本語の問いかけから始める(英語で始まると「ネイティブ向け」と思われて離脱)→ Jessica が本文と設問を1回読む
-    body = " ".join(x for x, _ in P["body"][0])
-    sr.scene(S, problem, [("ja", "どっちが正解?解くなら、ここで止めてね。"), ("gap", "0.3"), ("f", body), ("gap", "0.2"), ("f", Q["q"])], ("00", "問題"))
+    sr.scene(S, problem, parts0, ("00", "問題"))
 
     def pj_body(bb, t, z, st):
         y = passage(bb, t, P, TOP - 10, hl=st["hl"], dim=st["dim"], size=z)
@@ -412,7 +419,10 @@ def build(L):
         y = question(bb, t, ap["q"], y - 20, d=0.2, size=42)
         y = choices(bb, t, ap["chs"], y - 34, d=0.3, size=42)
         sr.cta(bb, t, d=0.8, y=y + 60)
-    sr.scene(S, app, [("ja", "最後に*応用問題*。同じ発想で、*解けるかな?*")], ("Q", "応用問題"))
+    # 応用問題も英文を読む(本文の Jessica と入れ替えて Liam)→ 考える気になってもらう
+    app_read = " ".join(x for x, _ in ap["P"]["body"][0]) + " " + ap["q"]
+    sr.scene(S, app, [("ja", "最後に*応用問題*。同じ発想で、*解けるかな?*"), ("gap", "0.3"), ("m", app_read), ("gap", "0.2"),
+                      ("ja", "エーとビー、どっち?答えと解説は、コメント欄にあるよ。")], ("Q", "応用問題"))
     return "seidoku", S
 
 

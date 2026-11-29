@@ -29,6 +29,7 @@ gr.VOICE.update({"ja": "3JDquces8E8bkmvbh6Bc", "m": "TX3LPaxmHKxFdv7VOQHJ", "f":
 gr.SPEED.update({"m": 0.92, "f": 0.92})
 
 LINE_X, PILL_Y = 96, 560
+gr.SPEAK_Y, gr.GAUGE_SCENE = PILL_Y, 1  # 読み上げ中のピルは札と同じ高さの右、ゲージは「この英文、訳せる?」の場面
 
 
 def background(theme):

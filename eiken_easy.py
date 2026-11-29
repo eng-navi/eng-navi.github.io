@@ -21,6 +21,7 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "out" / "eiken_easy"
 W, H = gr.W, gr.H
 T = gr.THEMES["blue"]
+gr.SPEAK_Y, gr.GAUGE_SCENE = 165, 0  # 読み上げ中のピル(見出しの上の右)、ゲージは問題の場面
 CREAM, GREEN, YEL = T["big"], T["accent"], (255, 232, 92)
 
 
@@ -240,7 +241,7 @@ def ja_card(base, t, ja, y, d=0.0, hl=None, dim=None, size=34):
     appear(base, lay, (W - 920) / 2, y, t, d)
 
 
-def choices(base, t, chs, y, d=0.0, mark=None, size=40):
+def choices(base, t, chs, y, d=0.0, mark=None, size=40, glow=None):
     """選択肢 1 / 2。mark={番号: "o" or "x"}"""
     f, fn = gr.serif(size, 600), gr.font("Anton-Regular.ttf", 56)
     z = size
@@ -251,7 +252,9 @@ def choices(base, t, chs, y, d=0.0, mark=None, size=40):
     for i, (en, _) in enumerate(chs):
         yy = i * 98
         on = (mark or {}).get(i + 1)
-        g.rounded_rectangle([0, yy, 919, yy + 84], 16, fill=(GREEN if on == "o" else (236, 230, 214)) + (255,))
+        gl = glow is not None and t >= glow and on is None  # 英文を読み終わったら選択肢を光らせる
+        g.rounded_rectangle([0, yy, 919, yy + 84], 16, fill=(GREEN if on == "o" else (236, 230, 214)) + (255,),
+                            outline=(GREEN + (255,)) if gl else None, width=6 if gl else 0)
         g.text((26, yy + 6), str(i + 1), font=fn, fill=(20, 20, 20, 255))
         g.text((90, yy + 42), en, font=f, anchor="lm", fill=(20, 20, 20, 255) if on != "x" else (150, 150, 150, 255))
         if on == "x":
@@ -259,8 +262,8 @@ def choices(base, t, chs, y, d=0.0, mark=None, size=40):
     appear(base, lay, (W - 920) / 2, y, t, d)
 
 
-def _choices_y(bb, t, chs, y, z):
-    choices(bb, t, chs, y, d=0.3, size=min(z + 4, 50))
+def _choices_y(bb, t, chs, y, z, glow=None):
+    choices(bb, t, chs, y, d=0.3, size=min(z + 4, 50), glow=glow)
     return y + 182
 
 
@@ -428,16 +431,18 @@ def build(L):
     # 2026-11-29:TOEIC と同じく、本文と選択肢を大きく(全部が入る一番大きい字を自動で)、日本語の問いかけ → 英文を1回読む
     scratch = Image.new("RGBA", (W, gr.H))
 
-    def body(bb, t, z):
-        return _choices_y(bb, t, chs, passage(bb, t, sents, y=430, d=0.15, size=z) + 26, z)
-    pz = next((z for z in range(56, 33, -1) if body(scratch, 10.0, z) <= 1370), 34)  # 一時停止と字幕(1510)にかからない範囲で最大
     read = " ".join(re.sub(r"\(\s*①\s*\)", "...", x) for x, _ in Q["body"][0])  # 空所は少し間をあけて読む
+    parts0 = [("ja", "どっちが入る?解くなら、ここで止めてね。"), ("f", read)]
+    t_end = 0.08 + sum(dur(k, x) + 0.08 for k, x in parts0)  # 読み終わり → 選択肢を光らせる
+    def body(bb, t, z):
+        return _choices_y(bb, t, chs, passage(bb, t, sents, y=430, d=0.15, size=z) + 26, z, glow=t_end)
+    pz = next((z for z in range(56, 33, -1) if body(scratch, 10.0, z) <= 1370), 34)  # 一時停止と字幕(1510)にかからない範囲で最大
     scene(S, lambda bb, t: (
         label(bb, t, "英検 空所補充", 230, size=42, color=GREEN),
         label(bb, t, "( ① ) に入るのは?", 296, d=0.1, size=60),
         pause_tip(bb, t, d=0.6, y=body(bb, t, pz) + 60),
         zigzag(bb, t, 70, 280, d=0.4), zigzag(bb, t, 860, 280, d=0.5)),
-        [("ja", "どっちが入る?解くなら、ここで止めてね。"), ("f", read)])
+        parts0)
     sig, sig_ja = sc["signal"]
     scene(S, lambda bb, t: (
         step_tag(bb, t, "01", "合図の言葉"),
@@ -474,7 +479,9 @@ def build(L):
         step_tag(bb, t, f"{n0 + 2:02d}", "応用問題"),
         label(bb, t, "同じ発想で、解ける?", 330, size=60, color=GREEN),
         app_body(bb, t, ap)),
-        [("ja", "最後に*応用問題*。同じ発想で、*解けるかな?*")])  # リーディングなので英文は読まない。ここでサクッと終える
+        [("ja", "最後に*応用問題*。同じ発想で、*解けるかな?*"),
+         ("m", " ".join(re.sub(r"\(\s*①\s*\)", "...", x) for x, _ in ap["sents"])),  # 本文(女性)と入れ替えて男性が読む
+         ("ja", "1と2、どっち?答えと解説は、コメント欄にあるよ。")])  # リーディングなので英文は読まない。ここでサクッと終える
     return "blue", S
 
 

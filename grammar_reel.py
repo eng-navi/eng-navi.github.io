@@ -531,6 +531,45 @@ def tts(kind, text):
     return mp3, d
 
 
+# ---------- 英語の読み上げ中の目印・解説までのゲージ(全リール共通・2026-11-29) ----------
+SPEAK_Y = 150          # 「🔊 英語で読み上げ中」のピルの高さ(各スクリプトがレイアウトに合わせて変える)
+GAUGE_SCENE = None     # 解説までのゲージを出す場面の番号(問題の場面)。None なら出さない
+
+
+def speaking_pill(base, T, theme, t):
+    """小さなピル「英語で読み上げ中」+音の波(棒が上下に動く)。右寄せ"""
+    dark = theme in ("blue",)
+    bgc = T["accent"] if dark else (46, 98, 232)
+    fg = (20, 20, 20) if dark else (255, 255, 255)
+    f = jp(30)
+    s = "英語で読み上げ中"
+    w = int(f.getlength(s)) + 150
+    lay = Image.new("RGBA", (w, 64), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+    g.rounded_rectangle([0, 0, w - 1, 63], 32, fill=bgc + (245,))
+    # スピーカー
+    g.polygon([(22, 24), (32, 24), (44, 14), (44, 50), (32, 40), (22, 40)], fill=fg + (255,))
+    g.text((60, 32), s, font=f, fill=fg + (255,), anchor="lm")
+    # 音の波(5本の棒)
+    x0 = 60 + int(f.getlength(s)) + 18
+    for i in range(5):
+        h = 8 + 18 * abs(math.sin(t * 9 + i * 1.3))
+        g.rounded_rectangle([x0 + i * 13, 32 - h, x0 + i * 13 + 7, 32 + h], 3, fill=fg + (255,))
+    base.alpha_composite(lay, (int(W - 50 - w), int(SPEAK_Y - 32)))
+
+
+def gauge(base, T, theme, prog, left):
+    """画面のいちばん上の細いゲージ(解説まで)。最後の3秒は数字"""
+    g = ImageDraw.Draw(base)
+    col = T["accent"] if theme == "blue" else (46, 98, 232)
+    g.rounded_rectangle([40, 22, W - 40, 32], 5, fill=(255, 255, 255, 110) if theme == "blue" else (220, 222, 230))
+    g.rounded_rectangle([40, 22, 40 + (W - 80) * max(0.0, min(1.0, prog)), 32], 5, fill=col)
+    if 0 < left <= 3:  # 最後の3秒は、ゲージの先に小さな数字
+        n = str(math.ceil(left)); hx = 40 + (W - 80) * max(0.0, min(1.0, prog))
+        hx = min(max(hx, 70), W - 70)
+        g.ellipse([hx - 28, -1, hx + 28, 55], fill=col)
+        g.text((hx, 27), n, font=font("Anton-Regular.ttf", 38), fill=(20, 20, 20) if theme == "blue" else (255, 255, 255), anchor="mm")
+
+
 def render(no, lesson_no=None, out=None):
     if lesson_no:
         from grammar_lessons import LESSONS
@@ -541,6 +580,7 @@ def render(no, lesson_no=None, out=None):
     bg = background(theme).convert("RGBA")
     OUT.mkdir(parents=True, exist_ok=True)
     clips = []  # (開始秒, mp3)
+    speak = []  # 英語を読んでいる時間(開始, 終わり)
     S2, acc = [], 0.0
     for s in S:
         dur, sub, fn = s[:3]
@@ -550,6 +590,8 @@ def render(no, lesson_no=None, out=None):
             mp3, d = tts(kind, text)
             if kind != "gap":  # gap = 無音の間(音声ファイルは混ぜない。雑音の原因になるため)
                 clips.append((t, mp3, kind))
+                if kind in ("m", "f"):
+                    speak.append((t, t + d))
             t += d + 0.08
         dur = max(1.3, t - acc + 0.12) if parts else dur
         S2.append((dur, sub, fn)); acc += dur
@@ -588,6 +630,10 @@ def render(no, lesson_no=None, out=None):
             timeline(frame, T, min(1, tg / total))
         fn(frame, T, t)
         subtitle(frame, T, sub)
+        if GAUGE_SCENE is not None and k == GAUGE_SCENE:
+            gauge(frame, T, theme, t / dur, dur - t)
+        if any(a <= tg < b for a, b in speak):
+            speaking_pill(frame, T, theme, tg)
         frame.convert("RGB").save(p.stdin, "JPEG", quality=92)
     p.stdin.close(); p.wait()
     wav.unlink()
