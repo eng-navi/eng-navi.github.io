@@ -418,6 +418,7 @@
 </script>
 <script src="data.js"></script>
 <script src="recommend.js"></script>
+<script src="top.js"></script>
 <script>
   // アクセス解析(GA4)。recommend.js に測定IDがあるときだけ読み込む
   if (window.ANALYTICS_ID) {
@@ -861,9 +862,8 @@
 
     app.innerHTML = `<div class="homepage">
       <div class="top"><span></span>${toggles()}</div>
-      <p class="num">${sorted.length}</p>
-      <h1 class="title">eng_navi<br>英語クイズ</h1>
-      <p class="lead">リールで出している問題の続き。<br>過去の問題もすべて無料・登録不要、音声つき。</p>
+      <div id="landing"></div>
+      <p class="h" id="goals">英文法クイズ(${sorted.length}問・無料・音声つき)</p>
       <div class="cta">
         <button class="primary" id="latest">最新の問題をとく</button>
         <button class="ghost strong" id="all">${loadAllIdx() > 0 && loadAllIdx() < sorted.length ? `全問チャレンジの続きから(${loadAllIdx() + 1}問目〜)` : `全問チャレンジ(${sorted.length}問を1番から)`}</button>
@@ -907,6 +907,10 @@
       ${footer()}</div>`;
     bindSound();
     window.scrollTo({ top: 0 });
+    if (window.renderLanding) {  // トップの上半分(top.js):今日の1問・入口のカード・今月のおすすめ
+      const today = [...quizzes].reverse().find((q) => q.options);
+      renderLanding(document.getElementById("landing"), { quiz: today, start: () => begin(sorted.slice(-10), { mode: "today" }) });
+    }
 
     document.getElementById("latest").onclick = () => begin(sorted.slice(-10), { mode: "latest" });
     document.getElementById("all").onclick = beginAll;
