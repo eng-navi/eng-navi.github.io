@@ -15,16 +15,21 @@ import manga_post as mp
 import post
 
 ROOT = Path(__file__).parent
-SCHEDULE, LOG = ROOT / "promo_schedule.json", ROOT / "promo_posted.json"
+SCHEDULE, LOG = ROOT / "promo_schedule.json", ROOT / "promo_reels_posted.json"  # promo_posted.json は10月の別スクリプトの記録なので使わない
 ENV = {"eng_navi": "", "quizify": "QUIZIFY_"}
 
 
+_BASE = {}
+
+
 def use(account):
+    """毎回、投稿先を入れ直す(前のアカウントのまま残らないように)"""
     post.load_env()
+    if not _BASE:
+        _BASE.update(IG_USER_ID=os.environ["IG_USER_ID"], IG_ACCESS_TOKEN=os.environ["IG_ACCESS_TOKEN"])
     p = ENV[account]
-    if p:
-        os.environ["IG_USER_ID"] = os.environ[f"{p}IG_USER_ID"]
-        os.environ["IG_ACCESS_TOKEN"] = os.environ[f"{p}IG_ACCESS_TOKEN"]
+    os.environ["IG_USER_ID"] = os.environ[f"{p}IG_USER_ID"] if p else _BASE["IG_USER_ID"]
+    os.environ["IG_ACCESS_TOKEN"] = os.environ[f"{p}IG_ACCESS_TOKEN"] if p else _BASE["IG_ACCESS_TOKEN"]
 
 
 def publish(s):
@@ -36,6 +41,7 @@ def publish(s):
     mid = post.api("POST", f"{user}/media_publish", creation_id=c)["id"]
     link = post.api("GET", mid, fields="permalink").get("permalink", "")
     log = mp.load(LOG, {})
+    assert isinstance(log, dict), "記録ファイルの形がおかしい(重複投稿を防ぐため止める)"
     log[s["key"]] = {"media_id": mid, "permalink": link, "posted_at": datetime.now(post.JST).isoformat(timespec="seconds")}
     LOG.write_text(json.dumps(log, ensure_ascii=False, indent=2) + "\n")
     print(f"✓ {s['key']} {link}")
@@ -46,16 +52,16 @@ def run():
         post.git("config", "user.name", "github-actions[bot]")
         post.git("config", "user.email", "41898299+github-actions[bot]@users.noreply.github.com")
     done = mp.load(LOG, {})
+    if not isinstance(done, dict):
+        print("記録ファイルの形がおかしいので止めます(重複投稿の防止)"); return
     now = datetime.now(post.JST)
     due = [s for s in mp.load(SCHEDULE, []) if s["key"] not in done
            and datetime.strptime(s["at"], "%Y-%m-%d %H:%M").replace(tzinfo=post.JST) <= now]
     if not due:
         print("時間になった紹介リールはありません"); return
     for s in sorted(due, key=lambda s: s["at"]):
-        try:
-            publish(s)
-        except Exception as e:  # 1つ失敗しても、ほかのアカウントの分は続ける
-            print("×", s["key"], e)
+        publish(s)  # 失敗したら止める(記録できないまま次の実行で出し直さないように)
+        break       # 1回の実行で1本だけ
     mp.push([str(LOG)], "紹介リールを投稿")
 
 
