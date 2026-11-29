@@ -172,7 +172,7 @@ QS.update({
             point=[("ja", "女性は、行って、とは言っていません。でも、"), ("f", "I can finish it for you."),
                    ("ja", "と、*仕事を代わる*と言っています。つまり、*予約に行ってほしい*、という気持ちです。")],
             trap_head=("出てきた言葉の", "*ワナ*"),
-            trap=[("ja", "エーは、会話に出てきた"), ("uk_m", "report"), ("ja", "を使ったワナ。ディーの4時は、*予約の時間*です。")],
+            trap=[("ja", "エーは、会話に出てきた"), ("uk_m", "report"), ("ja", "という単語を使ったワナ。ディーの4時は、*予約の時間*です。")],
             app=dict(dialog=[("au_m", "男性", "You look tired. Did you sleep last night?"), ("uk_f", "女性", "Not really. But I have a test this afternoon."),
                              ("au_m", "男性", "There's still an hour. The sofa in the break room is free.")],
                      qv="us_f2", question="What does the man suggest the woman do?",

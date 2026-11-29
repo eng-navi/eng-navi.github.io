@@ -625,7 +625,7 @@ def render(no, lesson_no=None, out=None):
     out = Path(out) if out else OUT / f"grammar_{no}.mp4"
     starts, acc = [], 0.0
     for s in S: starts.append(acc); acc += s[0]
-    wav = OUT / f"sfx_{no}.wav"
+    wav = OUT / f"sfx_{out.stem}.wav"  # 同時に作っても重ならないよう、動画ごとの名前に
     sfx(wav, [x + 0.05 for x in starts], total)
     if lesson_no:
         tr = track_for(lesson_no)
