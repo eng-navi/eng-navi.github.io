@@ -55,6 +55,116 @@ When に「いつ」で答えず「まだ分からない」と返す形。(A) �
 install 設置する / technician 技術者 / shipment 荷物、発送品 / supplier 仕入れ先 / confirm 確認する"""),
 }
 
+TEXTS.update({
+    2: dict(
+        caption="""男性が「言いたいこと」、聞き取れる?🎧 英検リスニング
+はっきり言わない会話の「行間」を読む問題。会話に出てきた単語をそのまま使った選択肢がワナになる理由も解説します。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#英検 #英検リスニング #英検準1級 #英語耳 #リスニング練習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (C)
+
+🇬🇧 W: I was planning to go hiking this weekend, but look at this forecast.
+今週末はハイキングに行くつもりだったけど、この天気予報を見てよ。
+🇺🇸 M: Well, the new art museum downtown just opened.
+そうだね、街の新しい美術館がちょうど開いたよ。
+Q: What does the man imply?(男性は何をほのめかしていますか)
+(A) They should go hiking anyway. とにかくハイキングに行くべきだ。
+(B) The forecast is often wrong. 天気予報はよく外れる。
+(C) They could visit the museum instead. 代わりに美術館に行けばいい。
+(D) The museum is closed this weekend. 美術館は今週末は閉まっている。
+
+━━ 解説 ━━
+男性は「やめよう」とは言わず、代わりの行き先を出している → (C)。imply(ほのめかす)の問題は、言葉の裏の「つまり?」を読む。
+(D) は会話の museum をそのまま使ったワナ。聞こえた単語が入っている選択肢ほど疑う。
+
+━━ 応用問題の答え ━━
+✅ (A)
+🇺🇸 M: Do you want to try the new sushi place tonight?
+🇬🇧 W: I had sushi for lunch.
+Q: What does the woman imply?
+(A) She wants to eat something else. 別のものが食べたい。
+(B) She loves sushi. お寿司が大好きだ。
+(C) She already ate dinner. もう夕食を食べた。
+(D) The restaurant is new. その店は新しい。
+「お昼にお寿司を食べた」=今夜は別のものがいい、という行間。(D) は会話の new を使ったワナ。
+
+📝 語句
+forecast 天気予報 / downtown 街の中心部 / imply ほのめかす / instead 代わりに"""),
+    3: dict(
+        caption="""3人の会話、誰が何を言った?🎧 TOEIC Part 3
+設問に名前があったら「3人目」に集中。申し出の合図 I can 〜 と、聞こえた単語のワナを解説します。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#TOEIC #TOEICリスニング #Part3 #英語耳 #ビジネス英語
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇬🇧 W: Ken, Tom, the client now wants the brochure by Thursday instead of Friday.
+ケン、トム、クライアントがパンフレットを金曜ではなく木曜までにほしいって。
+🇺🇸 Ken: That's a day earlier. The photos haven't been edited yet.
+1日早いね。写真がまだ編集できていないよ。
+🇬🇧 Tom: I can edit them this afternoon if someone covers my phone calls.
+誰かが電話対応を代わってくれるなら、今日の午後に編集できるよ。
+Q: What does Tom offer to do?(トムは何をすると申し出ていますか)
+(A) Call the client クライアントに電話する
+(B) Edit some photos 写真を編集する
+(C) Print the brochure パンフレットを印刷する
+(D) Change the deadline 締め切りを変える
+
+━━ 解説 ━━
+設問に名前(Tom)があるときは3人の会話。Tom の I can edit them 〜 が申し出 → (B)。
+(A) は phone calls につられたワナ。(D) 締め切りを変えたのはクライアント。
+
+━━ 応用問題の答え ━━
+✅ (A)
+🇦🇺 M: The printer on the third floor is jammed again.
+🇺🇸 W: I'll call the repair company right away.
+Q: What will the woman most likely do next?
+(A) Contact a repair service 修理業者に連絡する
+(B) Go to the third floor 3階に行く
+(C) Buy a new printer 新しいプリンターを買う
+(D) Print a report 報告書を印刷する
+「次に何をする?」は I'll 〜 を聞く。call the repair company → contact a repair service と言いかえ。
+
+📝 語句
+brochure パンフレット / instead of 〜の代わりに / edit 編集する / cover 代わりを務める / jammed (紙が)詰まった"""),
+    4: dict(
+        caption="""「送りましょうか?」に何て返す?🎧 TOEIC Part 2
+Would you like me to 〜? は申し出。同じ単語・似た音のワナを避けて、自然な応答を選ぶコツを解説。最後に応用問題も。
+答えはコメントで(A)(B)(C)👇
+
+#TOEIC #TOEICリスニング #Part2 #リスニング練習 #英会話
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇬🇧 Would you like me to send you the meeting notes?
+会議のメモをお送りしましょうか。
+(A) The meeting room is on the second floor. 会議室は2階です。
+(B) Yes, that would be helpful. はい、助かります。
+(C) I sent it yesterday. 昨日送りました。
+
+━━ 解説 ━━
+Would you like me to 〜? は「〜しましょうか」という申し出。Yes, that would be helpful. と受け入れる (B) が自然。
+(A) は meeting の同じ単語のワナ、(C) は send → sent の似た音のワナ。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇺🇸 Should we take a taxi or the train to the airport?
+空港までタクシーと電車、どっちにする?
+(A) The flight leaves at noon. 飛行機は正午に出ます。
+(B) The train is faster at this hour. この時間なら電車のほうが速いよ。
+(C) Yes, I'll take it. はい、それにします。
+A or B? の選択疑問文には Yes / No で答えない。(C) は×。
+
+📝 語句
+would you like me to 〜 〜しましょうか / meeting notes 会議のメモ / helpful 助かる / at this hour この時間に"""),
+})
+
 
 def use():
     post.load_env()

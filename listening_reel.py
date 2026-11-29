@@ -23,9 +23,10 @@ W = gr.W
 BLUE, INK, GRAY, LIGHT = sr.BLUE, sr.INK, sr.GRAY, (232, 239, 255)
 
 # 話者(国・男女を回す)。m = Liam(US)、uk_f = Alice(UK)
-gr.VOICE.update({"uk_f": "Xb7hH8MSUJpSbSDYk0k2", "uk_m": "onwK4e9ZLuTAKqWW03F9", "au_m": "IKne3meq5aSn9XLyUdCD"})
-gr.SPEED.update({"uk_f": 0.95, "uk_m": 0.95, "au_m": 0.95})
-gr.MODEL.update({"uk_f": "eleven_multilingual_v2", "uk_m": "eleven_multilingual_v2", "au_m": "eleven_multilingual_v2"})
+gr.VOICE.update({"uk_f": "Xb7hH8MSUJpSbSDYk0k2", "uk_m": "onwK4e9ZLuTAKqWW03F9", "au_m": "IKne3meq5aSn9XLyUdCD",
+                 "us_f2": "XrExE9yKIg1WjnnlVkGX", "us_m2": "bIHbv24MWmeRgasZH58o"})  # Matilda / Will(米)
+gr.SPEED.update({"uk_f": 0.95, "uk_m": 0.95, "au_m": 0.95, "us_f2": 0.95, "us_m2": 0.95})
+gr.MODEL.update({k: "eleven_multilingual_v2" for k in ("uk_f", "uk_m", "au_m", "us_f2", "us_m2")})
 gr.SPEAK_Y, gr.GAUGE_SCENE = sr.PILL_Y, 1
 gr.DUCK_EN = True  # 英語の音声のあいだは BGM を下げる(リスニングに集中できるように)
 
@@ -52,6 +53,57 @@ QS = {
                  opts=["It was shipped by air.", "The supplier hasn't confirmed yet.", "Yes, it arrived safely."], ans=1),
     ),
 }
+
+QS.update({
+    2: dict(type="dialog", color="green", part="英検リスニング|会話の行間を読む",
+            intro="会話を聞いて、男性が言いたいことを、えらんでね。",
+            dialog=[("uk_f", "女性", "I was planning to go hiking this weekend, but look at this forecast."),
+                    ("m", "男性", "Well, the new art museum downtown just opened.")],
+            qv="us_f2", question="What does the man imply?",
+            opts=["They should go hiking anyway.", "The forecast is often wrong.", "They could visit the museum instead.", "The museum is closed this weekend."],
+            ans=2, ans_say="美術館に行けばいい、と、代わりの案を出しています。",
+            point_head=("言いたいことは", "*行間* にある"), point_line=1,
+            point=[("ja", "男性は、ハイキングをやめよう、とは言っていません。でも、"), ("m", "the new art museum just opened"),
+                   ("ja", "と、*代わりの行き先*を出しています。天気が悪いなら、美術館へ、という*行間*を読みます。")],
+            trap_head=("会話の単語を使った", "*選択肢はワナ*"),
+            trap=[("ja", "ディーは、会話に出てきた"), ("m", "museum"), ("ja", "をそのまま使ったワナ。閉まっているとは言っていません。"),
+                  ("ja", "聞こえた単語が入っている選択肢ほど、*疑ってかかる*。")],
+            app=dict(dialog=[("us_m2", "男性", "Do you want to try the new sushi place tonight?"), ("uk_f", "女性", "I had sushi for lunch.")],
+                     qv="au_m", question="What does the woman imply?",
+                     opts=["She wants to eat something else.", "She loves sushi.", "She already ate dinner.", "The restaurant is new."], ans=0)),
+    3: dict(type="dialog", color="orange", part="TOEIC Part 3|3人の会話",
+            intro="3人の会話を聞いて、答えてね。",
+            dialog=[("uk_f", "女性", "Ken, Tom, the client now wants the brochure by Thursday instead of Friday."),
+                    ("m", "Ken", "That's a day earlier. The photos haven't been edited yet."),
+                    ("uk_m", "Tom", "I can edit them this afternoon if someone covers my phone calls.")],
+            qv="us_f2", question="What does Tom offer to do?",
+            opts=["Call the client", "Edit some photos", "Print the brochure", "Change the deadline"],
+            ans=1, ans_say="写真を編集する、と申し出ています。",
+            point_head=("申し出は", "*I can 〜* を聞く"), point_line=2,
+            point=[("ja", "設問に名前があるので、*3人目*の、トムの発言に集中。トムは、"), ("uk_m", "I can edit them this afternoon"),
+                   ("ja", "と言っています。*アイ・キャン*は、*申し出*の合図です。")],
+            trap_head=("聞こえた単語の", "*ワナ*"),
+            trap=[("ja", "エーは、トムの"), ("uk_m", "phone calls"), ("ja", "につられたワナ。ディーの締め切りを変えたのは、*クライアント*です。")],
+            app=dict(dialog=[("au_m", "男性", "The printer on the third floor is jammed again."), ("f", "女性", "I'll call the repair company right away.")],
+                     qv="uk_m", question="What will the woman most likely do next?",
+                     opts=["Contact a repair service", "Go to the third floor", "Buy a new printer", "Print a report"], ans=0)),
+    4: dict(part="TOEIC Part 2|申し出への応答", color="blue",
+            q=("uk_m", "Would you like me to send you the meeting notes?"),
+            opts=[("The meeting room is on the second floor.", "会議室は2階です。"),
+                  ("Yes, that would be helpful.", "はい、助かります。"),
+                  ("I sent it yesterday.", "昨日送りました。")],
+            ans=1, ov="f",
+            q_ja_rows=["会議のメモを、", "お送りしましょうか。"],
+            ja_say="はい、助かります。",
+            point=[("ja", "質問の"), ("uk_m", "Would you like me to"), ("ja", "は、*申し出*。だから、"),
+                   ("f", "Yes, that would be helpful."), ("ja", "と、*受け入れる*答えが自然です。")],
+            point_head=("Would you like me to は", "*申し出*"),
+            trap=[("ja", "まず、エーの選択肢。"), ("uk_m", "meeting"), ("ja", "と同じ単語を使った*ワナ*。シーは、"), ("uk_m", "send"),
+                  ("ja", "と、"), ("f", "sent"), ("ja", "の、*似た音*のワナ。")],
+            trap_head=("(A)(C) は", "*ひっかけ*"),
+            app=dict(q=("f", "Should we take a taxi or the train to the airport?"), ov="au_m",
+                     opts=["The flight leaves at noon.", "The train is faster at this hour.", "Yes, I'll take it."], ans=1)),
+})
 
 
 def text_of(parts):
@@ -139,6 +191,9 @@ def script_card(base, t, Q, y=620, d=0.1, show_ans=True, hl=None):
 
 def build(L):
     Q = QS[L["no"]]
+    if Q.get("type") == "dialog":
+        return build_dialog(Q)
+    set_color(Q.get("color", "blue"))
     S = []
     sr.scene(S, lambda bb, t: (sr.hook(bb, t, "1回で、", "聞き取れる?")), [], default=gr.HOOK)
     # 1:問いかけ(日本語)→ 音声だけ
@@ -193,6 +248,175 @@ def build(L):
             phrase_sub(bb, t, "最後に*応用問題*。同じ発想で、聞き取れるかな?", sr.dur("ja", pa[0][1]))
         elif t >= end_t:
             phrase_sub(bb, t - end_t, "(A)、(B)、(C)、どれ?*答えと解説は、コメント欄にあるよ。*", sr.dur("ja", pa[-1][1]))
+    sr.scene(S, app, pa, ("Q", "応用問題"))
+    return "seidoku", S
+
+
+# ---------- 会話型(英検・TOEIC Part 3/4)。2026-11-29 ----------
+COLORS = {"blue": (46, 98, 232), "green": (30, 150, 90), "orange": (226, 116, 28)}
+
+
+def set_color(name):
+    """3色(青=Part 2/緑=英検/オレンジ=Part 3・4)。見出しの枠・札・正解の色が変わる"""
+    global BLUE, LIGHT
+    c = COLORS[name]
+    BLUE = c
+    LIGHT = tuple(int(255 - (255 - v) * 0.12) for v in c)
+    sr.BLUE = c
+
+
+def _wrapw(text, f, maxw):
+    out, cur = [], ""
+    for w in text.split(" "):
+        if f.getlength((cur + " " + w).strip()) > maxw and cur:
+            out.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    return out + [cur]
+
+
+def dlg_card(base, t, lines, y, size=38, d=0.1, title="スクリプト", on=None):
+    """会話のスクリプト。lines=[(話者の札, 英文)]。on=光らせる行の番号"""
+    f, fl = gr.serif(size, 600), gr.jp(int(size * 0.62))
+    maxw = sr.CARD_W - 170
+    rows = [(lab, _wrapw(txt, f, maxw)) for lab, txt in lines]
+    lh = int(size * 1.45)
+    h = 96 + sum(lh * len(r) + 14 for _, r in rows) + 10
+    lay, g = sr._card(sr.CARD_W, h, title)
+    yy = 92
+    for i, (lab, ls) in enumerate(rows):
+        hot = on is not None and i == on
+        pw = int(fl.getlength(lab)) + 26
+        g.rounded_rectangle([56, yy + 6, 56 + pw, yy + 6 + int(size * 0.95)], 14, fill=(BLUE if hot or on is None else (200, 200, 205)) + (255,))
+        g.text((56 + pw / 2, yy + 6 + size * 0.47), lab, font=fl, fill=(255, 255, 255, 255), anchor="mm")
+        for j, ln in enumerate(ls):
+            g.text((140, yy + lh * j), ln, font=f, fill=(INK if on is None or hot else (175, 175, 180)) + (255,))
+        yy += lh * len(ls) + 14
+    sr.appear(base, lay, sr.CARD_X - 20, y, t, d)
+    return y + h + 40
+
+
+def opt_card(base, t, question, opts, y, size=36, d=0.2, ans=None, glow=None):
+    """設問+選択肢(本番の問題用紙のように画面に出す)。ans を渡すと正解が色つき"""
+    fq, fo = gr.serif(size + 2, 700), gr.serif(size, 600)
+    maxw = sr.CARD_W - 150
+    ql = _wrapw(question, fq, maxw)
+    ol = [_wrapw(o, fo, maxw - 70) for o in opts]
+    lh = int(size * 1.42)
+    h = 92 + lh * len(ql) + 18 + sum(lh * len(o) + 22 for o in ol) + 6
+    lay, g = sr._card(sr.CARD_W, h, None, fill=(234, 241, 255), line=(200, 214, 245))
+    g.rounded_rectangle([20, 20, 32, h + 20], 6, fill=BLUE + (255,))
+    g.text((64, 40), "設問と選択肢", font=gr.jp(30), fill=BLUE + (255,))
+    yy = 88
+    for ln in ql:
+        g.text((64, yy), ln, font=fq, fill=INK + (255,)); yy += lh
+    yy += 18
+    gl = glow is not None and t >= glow
+    for i, ls in enumerate(ol):
+        ok = ans is not None and i == ans
+        bh = lh * len(ls) + 10
+        g.rounded_rectangle([50, yy - 4, sr.CARD_W - 10, yy + bh], 14, fill=(LIGHT if ok else (255, 255, 255)) + (255,),
+                            outline=(BLUE if ok or gl else (222, 226, 236)) + (255,), width=3 if ok or gl else 2)
+        g.text((70, yy + 2), f"({'ABCD'[i]})", font=gr.serif(size, 700), fill=BLUE + (255,))
+        col = (165, 165, 170) if ans is not None and not ok else INK
+        for j, ln in enumerate(ls):
+            g.text((140, yy + 2 + lh * j), ln, font=fo, fill=col + (255,))
+        yy += bh + 12
+    sr.appear(base, lay, sr.CARD_X - 20, y, t, d)
+    return y + h + 40
+
+
+def speakers_card(base, t, labels, active, y=640, d=0.1):
+    """音声だけの画面(会話):ヘッドホン+話者の札。話している人が光る"""
+    lay, g = sr._card(sr.CARD_W, 330, None)
+    headphones(g, sr.CARD_W / 2 + 20, 120, 62, BLUE + (255,))
+    n = len(labels)
+    for i, lab in enumerate(labels):
+        cx = sr.CARD_W / 2 + 20 + (i - (n - 1) / 2) * 230
+        on = active == i
+        g.rounded_rectangle([cx - 95, 215, cx + 95, 300], 42, fill=(BLUE if on else (244, 244, 247)) + (255,),
+                            outline=(BLUE if on else (225, 225, 230)) + (255,), width=3)
+        g.text((cx, 257), lab, font=gr.jp(40), fill=((255, 255, 255) if on else (165, 165, 170)) + (255,), anchor="mm")
+    sr.appear(base, lay, sr.CARD_X - 20, y, t, d)
+    return y + 370
+
+
+def fit_size(fn, bottom, sizes):
+    scratch = Image.new("RGBA", (W, gr.H))
+    for z in sizes:
+        if fn(scratch, 10.0, z) <= bottom:
+            return z
+    return sizes[-1]
+
+
+def build_dialog(Q):
+    set_color(Q["color"])
+    S = []
+    sr.scene(S, lambda bb, t: sr.hook(bb, t, "1回で、", "聞き取れる?"), [], default=gr.HOOK)
+    labels = []
+    for _, lab, _ in Q["dialog"]:
+        if lab not in labels: labels.append(lab)
+    parts = [("ja", Q.get("intro", "会話を聞いて、答えてね。")), ("gap", "0.4")]
+    marks = []
+    for v, lab, txt in Q["dialog"]:
+        marks.append((0.08 + say_dur(parts), labels.index(lab), sr.dur(v, txt)))
+        parts += [(v, txt), ("gap", "0.25")]
+    tq = 0.08 + say_dur(parts)
+    parts += [("gap", "0.3"), (Q["qv"], Q["question"]), ("gap", "0.4"), ("ja", "どれが正解?解くなら、ここで止めてね。")]
+    oz = fit_size(lambda bb, t, z: opt_card(bb, t, Q["question"], Q["opts"], 1040, size=z), 1500, range(40, 27, -1))
+
+    def listen(bb, t):
+        sr.headline(bb, t, Q["part"], "*聞き取れる?*")
+        act = next((i for s0, i, d in marks if s0 <= t < s0 + d + 0.25), None)
+        speakers_card(bb, t, labels, act)
+        opt_card(bb, t, Q["question"], Q["opts"], 1040, size=oz, d=0.3, glow=tq)
+        phrase_sub(bb, t, Q.get("intro", "会話を聞いて、答えてね。"), sr.dur("ja", parts[0][1]), y=1590)
+    sr.scene(S, listen, parts, ("00", "音声"))
+    # 正解:スクリプト+正解の選択肢
+    lines = [(lab, txt) for _, lab, txt in Q["dialog"]]
+    a = Q["ans"]
+    dz = fit_size(lambda bb, t, z: opt_card(bb, t, Q["question"], Q["opts"], dlg_card(bb, t, lines, 620, size=z) - 20, size=z - 2, ans=a),
+                  1530, range(38, 25, -1))
+    p2 = [("ja", f"正解は、{['エー', 'ビー', 'シー', 'ディー'][a]}。"), (Q["qv"], Q["opts"][a]), ("ja", Q["ans_say"])]
+
+    def answer(bb, t):
+        sr.headline(bb, t, "正解は", f"*({'ABCD'[a]})*")
+        opt_card(bb, t, Q["question"], Q["opts"], dlg_card(bb, t, lines, 620, size=dz) - 20, size=dz - 2, ans=a, d=0.25)
+    sr.scene(S, answer, p2, ("01", "正解"))
+    for no, (l1, l2), ps, hi in [("02", Q["point_head"], Q["point"], Q.get("point_line")), ("03", Q["trap_head"], Q["trap"], None)]:
+        tot = say_dur(ps)
+
+        def content(bb, t, l1=l1, l2=l2, ps=ps, tot=tot, hi=hi):
+            sr.headline(bb, t, l1, l2)
+            y = dlg_card(bb, t, lines, 620, size=dz, on=hi)
+            opt_card(bb, t, Q["question"], Q["opts"], y - 20, size=dz - 2, ans=a, d=0.2)
+            phrase_sub(bb, t, text_of(ps), tot, y=1610)
+        sr.scene(S, content, ps, (no, "ポイント" if no == "02" else "ワナ"))
+    # 応用問題(音声だけ・答えはコメント)
+    ap = Q["app"]
+    alabels = []
+    for _, lab, _ in ap["dialog"]:
+        if lab not in alabels: alabels.append(lab)
+    pa = [("ja", "最後に*応用問題*。同じ発想で、聞き取れるかな?"), ("gap", "0.4")]
+    am = []
+    for v, lab, txt in ap["dialog"]:
+        am.append((0.08 + say_dur(pa), alabels.index(lab), sr.dur(v, txt)))
+        pa += [(v, txt), ("gap", "0.25")]
+    pa += [("gap", "0.3"), (ap["qv"], ap["question"])]
+    end_t = 0.08 + say_dur(pa)
+    pa += [("gap", "0.3"), ("ja", "どれが正解?答えと解説は、コメント欄にあるよ。")]
+    az = fit_size(lambda bb, t, z: opt_card(bb, t, ap["question"], ap["opts"], 1040, size=z), 1380, range(40, 27, -1))
+
+    def app(bb, t):
+        sr.headline(bb, t, "同じ発想で、", "*聞き取れる?*")
+        act = next((i for s0, i, d in am if s0 <= t < s0 + d + 0.25), None)
+        speakers_card(bb, t, alabels, act)
+        y = opt_card(bb, t, ap["question"], ap["opts"], 1040, size=az, d=0.3)
+        if t >= end_t:
+            sr.cta(bb, t, d=end_t + 0.2, y=min(y + 30, 1500))
+            phrase_sub(bb, t - end_t, "どれが正解?*答えと解説は、コメント欄にあるよ。*", sr.dur("ja", pa[-1][1]), y=1640)
+        elif t < am[0][0]:
+            phrase_sub(bb, t, "最後に*応用問題*。同じ発想で、聞き取れるかな?", sr.dur("ja", pa[0][1]), y=1640)
     sr.scene(S, app, pa, ("Q", "応用問題"))
     return "seidoku", S
 
