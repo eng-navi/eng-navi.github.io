@@ -93,6 +93,13 @@
 - 計測画像: https://www19.a8.net/0.gif?a8mat=3BDQJ0+CTF05E+3AQG+C6QR6
 - 要点: TOEIC全パート対応、スマホで完結、1回数分から。中学文法の学び直しから対応。7日間無料体験。
 
+### QQ English(カランメソッド)
+- リンク: https://px.a8.net/svt/ejp?a8mat=3BDOYJ+662QYQ+4HHM+614CY
+- note 用: https://px.a8.net/svt/ejp?a8mat=3BDOYJ+662QYQ+4HHM+614CY&a8sns=note(note では必ずこちら)
+- 計測画像: https://www12.a8.net/0.gif?a8mat=3BDOYJ+662QYQ+4HHM+614CY
+- 要点: カランメソッドの正式認定校のオンライン英会話。本人が12ステージ修了(話す・聞くが伸びた、読む力は別に補った)。
+- サイト(recommend.js)にはまだ載せていない(2026-11-29)。
+
 ### PROGRIT(プログリット)
 - リンク: https://px.a8.net/svt/ejp?a8mat=3H5XC5+AUKF5U+3NP4+60OXE
 - 計測画像: https://www19.a8.net/0.gif?a8mat=3H5XC5+AUKF5U+3NP4+60OXE
