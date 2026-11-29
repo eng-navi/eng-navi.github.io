@@ -531,6 +531,30 @@ def tts(kind, text):
     return mp3, d
 
 
+# ---------- 音量(全リール共通・2026-11-29) ----------
+TARGET_LUFS = -18.0   # すべての声をこの大きさにそろえる(話者が変わっても急に大きい・小さいがないように)
+DUCK_EN = False       # True:英語の声が流れている間は BGM を下げる(リスニングで集中できるように)
+DUCK_GAIN = 0.25      # 下げるときの倍率
+
+
+def voice_gain(mp3):
+    """声の大きさを測って、TARGET_LUFS にそろえる倍率(dB)を返す。測った値は cache/loudness.json に保存"""
+    import json as _j, re as _re
+    cache = ROOT / "cache" / "loudness.json"
+    d = _j.loads(cache.read_text()) if cache.exists() else {}
+    k = str(mp3)
+    if k not in d:
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", k, "-af", "ebur128=peak=true", "-f", "null", "-"],
+                           capture_output=True, text=True).stderr
+        m = _re.findall(r"I:\s+(-?[0-9.]+) LUFS", r)
+        d[k] = float(m[-1]) if m else None
+        cache.parent.mkdir(parents=True, exist_ok=True); cache.write_text(_j.dumps(d))
+    i = d[k]
+    if i is None or i < -60:  # 短すぎて測れないとき
+        return 0.0
+    return max(-12.0, min(12.0, TARGET_LUFS - i))
+
+
 # ---------- 英語の読み上げ中の目印・解説までのゲージ(全リール共通・2026-11-29) ----------
 SPEAK_Y = 150          # 「🔊 英語で読み上げ中」のピルの高さ(各スクリプトがレイアウトに合わせて変える)
 GAUGE_SCENE = None     # 解説までのゲージを出す場面の番号(問題の場面)。None なら出さない
@@ -609,11 +633,16 @@ def render(no, lesson_no=None, out=None):
         bgm, ss, vol = ROOT / "assets" / "bgm" / ("cycles.mp3" if no != 2 else "sailing.mp3"), 0.0, (0.10 if clips else 0.22)
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-",
            "-i", str(wav), "-stream_loop", "-1", "-ss", f"{ss:.2f}", "-i", str(bgm)]
-    fc = f"[2:a]volume={vol},afade=t=out:st={total-1}:d=1[m];"
+    duck = ""
+    if DUCK_EN and speak:  # 英語の声のあいだ(前後0.3秒も)は BGM を下げる
+        cond = "+".join(f"between(t,{max(0, a - 0.3):.2f},{b + 0.3:.2f})" for a, b in speak)
+        duck = f",volume='if({cond},{DUCK_GAIN},1)':eval=frame"
+    fc = f"[2:a]volume={vol}{duck},afade=t=out:st={total-1}:d=1[m];"
     mix = "[1:a][m]"
     for i, (t0, mp3, kind) in enumerate(clips):
         cmd += ["-i", str(mp3)]
-        fc += f"[{3+i}:a]loudnorm=I=-19:TP=-3:LRA=7,aresample=44100,adelay={int(t0*1000)}:all=1[v{i}];"; mix += f"[v{i}]"  # 声の大きさをそろえる
+        g = voice_gain(mp3)  # 測ってからそろえる(話者ごとの差をなくす)
+        fc += f"[{3+i}:a]volume={g:.2f}dB,alimiter=limit=0.89,aresample=44100,adelay={int(t0*1000)}:all=1[v{i}];"; mix += f"[v{i}]"
     fc += f"{mix}amix=inputs={2+len(clips)}:normalize=0,alimiter=limit=0.9[a]"
     cmd += ["-filter_complex", fc,
            "-map", "0:v", "-map", "[a]", "-t", f"{total}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",

@@ -27,6 +27,7 @@ gr.VOICE.update({"uk_f": "Xb7hH8MSUJpSbSDYk0k2", "uk_m": "onwK4e9ZLuTAKqWW03F9",
 gr.SPEED.update({"uk_f": 0.95, "uk_m": 0.95, "au_m": 0.95})
 gr.MODEL.update({"uk_f": "eleven_multilingual_v2", "uk_m": "eleven_multilingual_v2", "au_m": "eleven_multilingual_v2"})
 gr.SPEAK_Y, gr.GAUGE_SCENE = sr.PILL_Y, 1
+gr.DUCK_EN = True  # 英語の音声のあいだは BGM を下げる(リスニングに集中できるように)
 
 FLAG = {"m": "🇺🇸", "f": "🇺🇸", "uk_f": "🇬🇧", "uk_m": "🇬🇧"}
 

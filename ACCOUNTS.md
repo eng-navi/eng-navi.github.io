@@ -29,6 +29,7 @@
 - ElevenLabs:クレジットが切れたら止めてユーザーに言う。勝手に別の声に替えない。声の大きさはそろえる(loudnorm/alimiter、歪ませない)。
 - 日本語ナレーションは eleven_v3、英文は eleven_multilingual_v2。**日本語の速さは全アカウント 1.45倍**(2026-11-28 ユーザー「この速さで」。grammar_reel.JA_TEMPO)。
 - 参考にした動画は `reference/`(git に入れない。公開リポジトリのため)。新しく参考動画をもらったら必ずここに入れ、ここに何の参考かを書く。grammar_style/ = 青コラージュ(やさしい英文法・英検の新形式)。seidoku・新しい英検リールの動きの参考は `reference/seidoku_style/`(白い方眼・ぼかしからふわっと・切り替えで上へ消える・縦線の丸が下りる)。**日本語は毎回 yomi_check.py で読みを確認**(CLAUDE.md「読みチェック」)。
+- **音量(全リール共通・2026-11-29):** 声は1本ずつ大きさを測って -18 LUFS にそろえる(grammar_reel.voice_gain。話者が変わっても急に大きい・小さいがない。測った値は cache/loudness.json)。**リスニングは英語の声のあいだ BGM を下げる**(DUCK_EN=True・0.25倍)。日本語の解説のときは下げない。
 - 中継・圧縮系のプラグイン(OmniRoute/Headroom など)は使わない(.env 漏れ・品質低下)。
 
 ## @toeic_read30「30秒TOEIC読解」(カルーセル・自動投稿・音楽なし)
