@@ -3971,5 +3971,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 208,
+    "category": "前置詞・接続詞",
+    "question": "You may leave early ( ) your work is finished.",
+    "options": [
+      "provided that",
+      "despite"
+    ],
+    "answer": 1,
+    "translation": "仕事が終わっていれば、早く帰ってもかまいません。",
+    "explanation": "空所の後ろは your work is finished という節です。\nprovided that は「〜という条件で、〜ならば」という接続詞。despite は前置詞なので、後ろに節は来ません。\n\nしたがって、①provided that が正解。",
+    "audio": "audio/q208.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
