@@ -34,7 +34,7 @@
 - トークンはチャットに貼らない(ユーザーがコピー → 私が .env に書く → ユーザーが `gh secret set`)。
 - 英文・例文はすべてオリジナル(本は題材選びと形式の参考だけ。本の文は使わない)。本のスクショは公開しない。
 - **本の表紙はスクショを使ってよい**(引用の範囲・2026-11-29 ユーザー)。assets/books/<key>.png に保存して、次回からも使う(本の中身のページは今まで通り使わない)。
-- **本の紹介リール**:`python3 promo_review.py <key>`(文字だけ・顔なし・声なし・BGM。①〜⑥を縦線でつなぐ・差がつく英文読解の見た目)。中身は note のインタビューから。図解は note_images.py の PNG を使い回す。
+- **本の紹介リールは `.venv-tts/bin/python promo_book.py <key>`**(2026-11-29 ユーザー:文字だけはダメ。スピークの紹介リールと同じ作り=Otani の声1.6倍+字幕ポン+英文を Liam が読む+最初の約2秒で曲の盛り上がりに合わせてフック+効果音+PR札)。promo_review.py(文字だけ)は使わない。中身は note のインタビューから。図解は note_images.py の PNG を使い回す。
 - 写真は CC0(Openverse の StockSnap。ブラウザの UA+referer で取得)、キャプションにクレジット。
 - 音楽は Uppbeat(キャプションに「Music: 曲名 / 作者 — Music from #Uppbeat (free for Creators!)」)。曲は assets/bgm/。
 - ElevenLabs:クレジットが切れたら止めてユーザーに言う。勝手に別の声に替えない。声の大きさはそろえる(loudnorm/alimiter、歪ませない)。
