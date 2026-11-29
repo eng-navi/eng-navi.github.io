@@ -23,9 +23,9 @@ W = gr.W
 BLUE, INK, GRAY, LIGHT = sr.BLUE, sr.INK, sr.GRAY, (232, 239, 255)
 
 # 話者(国・男女を回す)。m = Liam(US)、uk_f = Alice(UK)
-gr.VOICE.update({"uk_f": "Xb7hH8MSUJpSbSDYk0k2", "uk_m": "onwK4e9ZLuTAKqWW03F9"})
-gr.SPEED.update({"uk_f": 0.95, "uk_m": 0.95})
-gr.MODEL.update({"uk_f": "eleven_multilingual_v2", "uk_m": "eleven_multilingual_v2"})
+gr.VOICE.update({"uk_f": "Xb7hH8MSUJpSbSDYk0k2", "uk_m": "onwK4e9ZLuTAKqWW03F9", "au_m": "IKne3meq5aSn9XLyUdCD"})
+gr.SPEED.update({"uk_f": 0.95, "uk_m": 0.95, "au_m": 0.95})
+gr.MODEL.update({"uk_f": "eleven_multilingual_v2", "uk_m": "eleven_multilingual_v2", "au_m": "eleven_multilingual_v2"})
 gr.SPEAK_Y, gr.GAUGE_SCENE = sr.PILL_Y, 1
 
 FLAG = {"m": "🇺🇸", "f": "🇺🇸", "uk_f": "🇬🇧", "uk_m": "🇬🇧"}
@@ -46,6 +46,9 @@ QS = {
         trap=[("ja", "まず、エーの選択肢。"), ("m", "printer"), ("ja", "と、"), ("m", "prints"), ("ja", "の、*似た音*のひっかけ。シーは、"),
               ("m", "Why"), ("ja", "の質問に、"), ("m", "Yes"), ("ja", "で答えているので、*ばつ*。")],
         trap_head=("(A)(C) は", "*ひっかけ*"),
+        # 応用問題:同じ発想(疑問詞に、その答えの言葉で答えない)・場面と話者を変える。答えはコメント欄
+        app=dict(q=("au_m", "When will the shipment from Osaka arrive?"), ov="f",
+                 opts=["It was shipped by air.", "The supplier hasn't confirmed yet.", "Yes, it arrived safely."], ans=1),
     ),
 }
 
@@ -171,11 +174,25 @@ def build(L):
             phrase_sub(bb, t, text_of(parts), tot)
         sr.scene(S, content, parts, (no, "ポイント" if no == "02" else "ワナ"))
 
-    def end(bb, t):
-        sr.headline(bb, t, "スクリプトと和訳は", "*コメント欄に*")
-        script_card(bb, t, Q, y=650)
-        sr.cta(bb, t, d=0.5, y=1480)
-    sr.scene(S, end, [("ja", "スクリプトと和訳は、コメント欄にあるよ。保存して、もう一度聞いてみてね。")], ("04", "まとめ"))
+    # 最後に応用問題:音声だけ(本編と国・男女を変える)→「どれ?答えと解説はコメント欄」
+    ap = Q["app"]
+    pa = [("ja", "最後に*応用問題*。同じ発想で、聞き取れるかな?"), ("gap", "0.4"), ap["q"], ("gap", "0.6")]
+    am = []
+    for i, o in enumerate(ap["opts"]):
+        am.append(0.08 + say_dur(pa))
+        pa += [(ap["ov"], f"{'ABC'[i]}. {o}"), ("gap", "0.5")]
+    end_t = am[2] + sr.dur(ap["ov"], f"C. {ap['opts'][2]}") + 0.6
+    pa += [("ja", "エー、ビー、シー、どれ?答えと解説は、コメント欄にあるよ。")]
+
+    def app(bb, t):
+        sr.headline(bb, t, "同じ発想で、", "*聞き取れる?*")
+        listen_card(bb, t, [am[i] <= t < (am[i + 1] if i < 2 else end_t) for i in range(3)])
+        if t >= end_t: sr.cta(bb, t, d=end_t + 0.2, y=1300)
+        if t < am[0]:
+            phrase_sub(bb, t, "最後に*応用問題*。同じ発想で、聞き取れるかな?", sr.dur("ja", pa[0][1]))
+        elif t >= end_t:
+            phrase_sub(bb, t - end_t, "(A)、(B)、(C)、どれ?*答えと解説は、コメント欄にあるよ。*", sr.dur("ja", pa[-1][1]))
+    sr.scene(S, app, pa, ("Q", "応用問題"))
     return "seidoku", S
 
 
