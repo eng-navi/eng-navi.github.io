@@ -111,7 +111,7 @@
   function featHTML(f) {
     const it = window.ITEMS[f.key];
     const R = (window.REVIEWS || {})[f.key];
-    if (R) f = Object.assign({}, f, { good: R.good, bad: R.bad, who: R.who });
+    if (R) f = Object.assign({}, f, { good: R.good, bad: R.bad, who: R.who, fix: R.fix });
     const sale = (window.SALES || {})[f.key];
     const perk = ((window.PERKS || {})[f.key] || [])[0];
     let badge = "";
@@ -126,6 +126,7 @@
       <details><summary>正直レビューを読む ▾</summary>
         <h4>よいところ</h4><ul>${li(f.good)}</ul>
         <h4>気になるところ</h4><ul>${li(f.bad)}</ul>
+        ${f.fix && window.ABFIX === "B" ? `<p style="margin:4px 0 0;padding:6px 10px;border-left:3px solid #16a394;background:#f2faf8;font-size:12px;line-height:1.6">補うなら:${esc(f.fix)}</p>` : ""}
         <h4>こんな人に</h4><ul><li>${esc(f.who)}</li></ul>
         <a class="go" href="${esc(it.url)}" target="_blank" rel="noopener sponsored" data-feat="${esc(f.key)}">くわしく見る →</a>
         ${sale && sale.fine ? `<p class="fine">${esc(sale.fine)}</p>` : ""}
@@ -161,7 +162,7 @@
       try { window.gtag && gtag("event", "today_quiz", { correct: right }); } catch (e) {}
     }));
     el.querySelectorAll("[data-feat]").forEach((a) => a.addEventListener("click", () => {
-      try { window.gtag && gtag("event", "link_click", { label: "top_featured_" + a.dataset.feat }); } catch (e) {}
+      try { window.gtag && gtag("event", "link_click", { label: "top_featured_" + a.dataset.feat, ab: "fix" + (window.ABFIX || "A") }); } catch (e) {}
     }));
     const g = el.querySelector('a[href="#goals"]');
     if (g) g.onclick = (e) => { e.preventDefault(); const t = document.getElementById("goals"); if (t) t.scrollIntoView({ behavior: "smooth" }); };

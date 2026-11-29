@@ -17,7 +17,12 @@
   ];
   const css = `
   .en-nav{position:relative;z-index:50;display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 14px;background:#fffdf8;border-bottom:1px solid #e3ddd0;font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Sans",sans-serif}
-  .en-nav .en-logo{font-family:"EB Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:23px;color:#45613f;text-decoration:none;letter-spacing:.01em;line-height:1}
+  .en-nav .en-logo{display:flex;align-items:center;gap:8px;text-decoration:none;line-height:1}
+  .en-nav .en-mark{width:32px;height:32px;flex:none}
+  .en-nav .en-word{display:flex;flex-direction:column;gap:3px}
+  .en-nav .en-word b{font-family:"EB Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:21px;color:#181818;letter-spacing:.01em}
+  .en-nav .en-word b i{font-style:italic;color:#2e62e8}
+  .en-nav .en-word small{font-size:10px;color:#888;letter-spacing:.08em}
   .en-nav .en-menu-btn{display:flex;align-items:center;gap:7px;font:600 14px/1 inherit;font-family:inherit;color:#1b211d;background:#fff;border:1px solid #e3ddd0;border-radius:99px;padding:8px 13px;cursor:pointer}
   .en-nav .en-bars{display:inline-block;width:15px;height:10px;background:linear-gradient(#1b211d 0 0) top/100% 2px no-repeat,linear-gradient(#1b211d 0 0) center/100% 2px no-repeat,linear-gradient(#1b211d 0 0) bottom/100% 2px no-repeat}
   .en-nav .en-panel{position:absolute;top:58px;right:10px;width:min(320px,calc(100vw - 20px));max-height:calc(100vh - 80px);overflow:auto;background:#fffdf8;border:1px solid #e3ddd0;border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.14);padding:8px;display:none}
@@ -29,6 +34,12 @@
   .en-nav .en-link b{display:block;font-size:15px;font-weight:700}
   .en-nav .en-link span{display:block;font-size:12px;color:#6a6f69}
   .en-nav .en-pr{font-size:10px;font-weight:700;color:#b5473f;border:1px solid #b5473f;border-radius:4px;padding:0 4px;margin-left:6px;vertical-align:2px}`;
+  // ファビコン(どのページも nav.js を読むので、ここで入れる)
+  if (!document.querySelector('link[rel="icon"]')) {
+    [["icon", "/favicon.svg", "image/svg+xml"], ["icon", "/favicon-32.png", "image/png"], ["apple-touch-icon", "/apple-touch-icon.png", ""]].forEach(([r, h, t]) => {
+      const l = document.createElement("link"); l.rel = r; l.href = h; if (t) l.type = t; document.head.appendChild(l);
+    });
+  }
   const style = document.createElement("style");
   style.textContent = css;
   document.head.appendChild(style);
@@ -38,7 +49,7 @@
     : `<a class="en-link${(l.href === "/" ? path === "/" : path.startsWith(l.href.split("#")[0])) ? " cur" : ""}" href="${l.href}"><b>${esc(l.label)}${l.pr ? '<span class="en-pr" style="display:inline">PR</span>' : ""}</b><span>${esc(l.note)}</span></a>`).join("");
   const nav = document.createElement("header");
   nav.className = "en-nav";
-  nav.innerHTML = `<a class="en-logo" href="/" aria-label="eng_navi トップへ">eng_navi</a>
+  nav.innerHTML = `<a class="en-logo" href="/" aria-label="eng navi トップへ"><svg class="en-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="#2e62e8"/><path d="M9 11h22a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H19l-6 5v-5H9a3 3 0 0 1-3-3V14a3 3 0 0 1 3-3z" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-style="italic" font-size="15" fill="#2e62e8">en</text><circle cx="31" cy="11" r="4" fill="#16a394" stroke="#fff" stroke-width="2"/></svg><span class="en-word"><b>eng&thinsp;<i>navi</i></b><small>1日1問の英語ラボ</small></span></a>
     <button class="en-menu-btn" aria-expanded="false" aria-label="メニューを開く"><span class="en-bars"></span>メニュー</button>
     <nav class="en-panel">${items}</nav>`;
   document.body.prepend(nav);

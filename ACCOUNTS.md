@@ -95,6 +95,7 @@
 - 古い説明文の書き換え:`yt_desc.py next 180`(再生数の多い順、アマゾンのリンクを自然に。A8 のリンクは YouTube に直接貼らない)。
 
 ## サイト(eng-navi.github.io)
+- ロゴ・ファビコン(2026-11-29):青い角丸に白い吹き出し+「en」+ミントの点。左上は「eng navi/1日1問の英語ラボ」。nav.js が全ページにファビコン(favicon.svg・favicon-32.png・apple-touch-icon.png)を入れる。トップは docs/top.js(案A)。
 - メニュー:4コマは外した。TOEIC読解(/reading/)と英語の勉強法(/study/)を追加。google-site-verification は消さない。
 
 ## @mimitore.english「聞き取れる英語耳トレ」(リスニング専門・2026-11-29〜)

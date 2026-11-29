@@ -343,6 +343,7 @@
   .rv summary::-webkit-details-marker { display: none; }
   .rv .rv-h { margin: 8px 0 0; font-size: 12px; color: #888; font-weight: 700; }
   .rv ul { margin: 2px 0; padding-left: 1.1em; line-height: 1.7; }
+  .rv .rv-fix { margin: 4px 0 0; padding: 6px 10px; border-left: 3px solid #16a394; background: #f2faf8; font-size: 12px; line-height: 1.6; color: #444; }
   .rv .rv-go { display: block; margin-top: 10px; padding: 10px; border-radius: 10px; background: #2e62e8; color: #fff; text-align: center; text-decoration: none; font-weight: 700; }
   .homepage .num { margin-top: 28px; }
   .homepage .title { margin-top: 18px; font-size: 30px; letter-spacing: .08em; line-height: 1.4; }
@@ -1003,8 +1004,9 @@
     return `<details class="rv"><summary>正直レビューを読む ▾</summary>
       <p class="rv-h">よいところ</p><ul>${li(r.good)}</ul>
       <p class="rv-h">気になるところ</p><ul>${li(r.bad)}</ul>
+      ${r.fix && window.ABFIX === "B" ? `<p class="rv-fix">補うなら:${esc(r.fix)}</p>` : ""}
       <p class="rv-h">こんな人に</p><ul><li>${esc(r.who)}</li></ul>
-      <a class="rv-go" data-place="explanation_review" href="${esc(item.url)}" target="_blank" rel="noopener sponsored nofollow">くわしく見る →</a></details>`;
+      <a class="rv-go" data-place="explanation_review_fix${window.ABFIX || "A"}" href="${esc(item.url)}" target="_blank" rel="noopener sponsored nofollow">くわしく見る →</a></details>`;
   }
 
   function explanationBlock(q, open) {
