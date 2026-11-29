@@ -19,7 +19,41 @@ ROOT = Path(__file__).parent
 SITE = os.environ.get("SITE_URL", "https://eng-navi.github.io")
 SCHEDULE, LOG = ROOT / "mimitore_schedule.json", ROOT / "mimitore_posted.json"  # listening_* はクイズファイ側と紛らわしいので使わない
 
-TEXTS = {}  # 回ごとにキャプションとコメント(スクリプト・和訳・解説)を書き下ろす
+TEXTS = {  # 回ごとにキャプションとコメント(スクリプト・和訳・解説)を書き下ろす
+    1: dict(
+        caption="""1回で聞き取れる?🎧 TOEIC Part 2
+Why で聞かれて Because で答えない?応答問題でよく出る「事情だけ伝える答え方」と、似た音のワナを解説。最後に応用問題もあります。
+答えはコメントで(A)(B)(C)👇
+
+#TOEICリスニング #英語耳 #リスニング練習 #TOEIC #英会話
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇺🇸 Why hasn't the new printer been installed yet?
+新しいプリンターは、なぜまだ設置されていないのですか。
+(A) It prints in color. カラーで印刷できます。
+(B) The technician is coming this afternoon. 技術者が今日の午後に来ます。
+(C) Yes, I installed the app. はい、アプリを入れました。
+
+━━ 解説 ━━
+Why の質問に、Because を使わず「事情」だけ伝える応答が正解になりやすい。
+(A) printer → prints の似た音のワナ。
+(C) Why の質問に Yes / No では答えられない。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇦🇺 When will the shipment from Osaka arrive?
+大阪からの荷物はいつ届きますか。
+(A) It was shipped by air. 航空便で送られました。
+(B) The supplier hasn't confirmed yet. 仕入れ先がまだ確認していません。
+(C) Yes, it arrived safely. はい、無事に届きました。
+
+When に「いつ」で答えず「まだ分からない」と返す形。(A) は shipment → shipped の似た音、(C) は When に Yes で×。
+
+📝 語句
+install 設置する / technician 技術者 / shipment 荷物、発送品 / supplier 仕入れ先 / confirm 確認する"""),
+}
 
 
 def use():
@@ -41,7 +75,7 @@ def add(no, at):
                   "comment": TEXTS[no]["comment"], "thumb_ms": int((starts[1] + 1.2) * 1000)})  # カバー=「聞き取れる?」の画面  # カバー=問題の画面(「この英文、訳せる?」)
     items.sort(key=lambda s: s["at"])
     SCHEDULE.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n")
-    print("追加:", key, at, "→ docs/listening と listening_schedule.json を push してから投稿")
+    print("追加:", key, at, "→ docs/mimitore と mimitore_schedule.json を push してから投稿")
 
 
 def publish(s):
