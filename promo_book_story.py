@@ -244,7 +244,82 @@ def idea_D(key, B, t=0.0):
     return im
 
 
-IDEAS = {"A": idea_A, "B": idea_B, "C": idea_C, "D": idea_D}
+# ---------- E:実物の机の写真(StockSnap CC0「Wood Desk」)に iPad を置いた平置き+白い手書き+すりガラスのリンク枠 ----------
+PHOTO = ROOT / "assets" / "photos" / "stocksnap_WQATBNFYHI_wood_desk.jpg"  # CC0。キャプションに Photo: StockSnap
+HW_EN2 = lambda s: _font("Caveat.ttf", s)
+WHITE = (250, 246, 238)
+
+
+def desk():
+    ph = Image.open(PHOTO).convert("RGB").rotate(90, expand=True)  # 真上から撮った写真なので縦にしても自然
+    r = max(W / ph.width, H / ph.height)
+    ph = ph.resize((int(ph.width * r), int(ph.height * r)), Image.LANCZOS)
+    ph = ph.crop(((ph.width - W) // 2, (ph.height - H) // 2, (ph.width - W) // 2 + W, (ph.height - H) // 2 + H))
+    ph = ph.filter(ImageFilter.GaussianBlur(2.2))  # 引きのばしの粗さを、浅い被写界深度に見せる
+    import numpy as np
+    a = np.asarray(ph).astype("float32")
+    yy, xx = np.mgrid[0:H, 0:W]
+    v = 1 - 0.55 * (((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.7)) ** 2)  # 周辺を暗く
+    a = a * np.clip(v, 0.35, 1)[..., None] * np.array([0.78, 0.72, 0.66])  # 少し暗く・あたたかく
+    return Image.fromarray(np.clip(a, 0, 255).astype("uint8")).convert("RGBA")
+
+
+def glass_panel(im, box, t=0.0):
+    """リンクスタンプを置く場所:すりガラス+白い縁+ピンクと青のにじむ光(ここだけ背景を変えて目立たせる)"""
+    x0, y0, x1, y1 = box
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(glow)
+    p = 0.75 + 0.25 * math.sin(t * 3)
+    g.rounded_rectangle([x0 - 14, y0 - 14, x1 + 14, y1 + 14], 50, outline=(255, 140, 190, int(255 * p)), width=26)
+    g.rounded_rectangle([x0 + 40, y1 - 8, x1 - 40, y1 + 20], 20, fill=(120, 170, 255, int(170 * p)))
+    im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(22)))
+    crop = im.crop(box).filter(ImageFilter.GaussianBlur(18))
+    frost = Image.new("RGBA", crop.size, (255, 255, 255, 120)); crop.alpha_composite(frost)
+    mk = Image.new("L", crop.size, 0); ImageDraw.Draw(mk).rounded_rectangle([0, 0, crop.width - 1, crop.height - 1], 40, fill=255)
+    im.paste(crop, (x0, y0), mk)
+    ImageDraw.Draw(im).rounded_rectangle(box, 40, outline=(255, 255, 255, 200), width=3)
+
+
+def idea_E(key, B, t=0.0):
+    D = B["D"]
+    im = desk()
+    dev = ipad(key, sw=390)
+    im.alpha_composite(dev, (int(W / 2 - dev.width / 2 + 10), int(800 - dev.height / 2)))
+    d = ImageDraw.Draw(im)
+    # 上:BOOK REVIEW
+    f = HW_EN2(46); ttl = "B O O K   R E V I E W"
+    d.text((W / 2, 262), ttl, font=f, fill=WHITE, anchor="mm")
+    d.line([(W / 2 - 120, 306), (W / 2 - 24, 306)], fill=WHITE, width=2); d.line([(W / 2 + 24, 306), (W / 2 + 120, 306)], fill=WHITE, width=2)
+    heart(d, W / 2, 304, 10, col=WHITE)
+    hw(d, 50, 350, D["tl"], 40, col=WHITE, under=D["tl_u"])
+    curly(d, (420, 470), (380, 535), col=WHITE, loop=False)
+    d.ellipse([790, 350, 1040, 470], outline=WHITE, width=3)
+    hw(d, 915, 364, D["tr"], 38, col=WHITE, anchor="ma")
+    hw(d, 845, 600, D["rm"], 36, col=WHITE)
+    curly(d, (880, 700), (815, 760), col=WHITE, loop=False)
+    hw(d, 36, 620, D["lm"], 34, col=WHITE)
+    curly(d, (110, 790), (240, 850), col=WHITE, loop=False)
+    hw(d, 850, 930, D["rb"], 32, col=WHITE)
+    d.line([(850, 972), (925, 970)], fill=YEL, width=5)
+    v0, v1 = D["vibe"]
+    x0, y0, x1, y1 = 30, 960, 262, 1140
+    for x in range(x0, x1, 22): d.line([(x, y0), (x + 11, y0)], fill=WHITE, width=3); d.line([(x, y1), (x + 11, y1)], fill=WHITE, width=3)
+    for y in range(y0, y1, 22): d.line([(x0, y), (x0, y + 11)], fill=WHITE, width=3); d.line([(x1, y), (x1, y + 11)], fill=WHITE, width=3)
+    d.text((x0 + 18, y0 + 8), v0, font=HW_EN2(40), fill=WHITE)
+    a_, b_ = v1.split("単語力")[0], "単語力" + v1.split("単語力")[1]
+    d.text((x0 + 18, y0 + 64), a_, font=HW_JP(32), fill=WHITE)
+    d.text((x0 + 18, y0 + 110), b_, font=HW_JP(32), fill=WHITE)
+    for (cx, cy, r) in [(960, 520, 22), (1000, 1150, 16), (90, 540, 14)]:  # きらきら(4本線)
+        for k in range(4):
+            r = r if k % 2 == 0 else r * 0.55
+            a = k * math.pi / 4
+            d.line([(cx - r * math.cos(a), cy - r * math.sin(a)), (cx + r * math.cos(a), cy + r * math.sin(a))], fill=WHITE, width=3)
+    # リンクの場所:すりガラスの枠(ここにスタンプを置く)
+    hw(d, W / 2, 1230, ["くわしいレビューは ここから"], 40, col=WHITE, anchor="ma")
+    glass_panel(im, LINK_BOX, t)
+    return im
+
+
+IDEAS = {"A": idea_A, "B": idea_B, "C": idea_C, "D": idea_D, "E": idea_E}
 
 
 def video(key, which, sec=10):
