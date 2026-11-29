@@ -3952,5 +3952,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 207,
+    "text": "Failing the first practice test was a wake-up call for him to start studying seriously.",
+    "target": "a wake-up call",
+    "glossary": [
+      "a wake-up call：目を覚まさせる出来事、警鐘",
+      "practice test：模試",
+      "seriously：本気で"
+    ],
+    "translation": "最初の模試で落ちたことは、彼が本気で勉強を始めるきっかけになった。",
+    "explanation": "もとはホテルの「モーニングコール」。そこから「現実に気づかせてくれる出来事」という意味で使われます。\n悪い出来事が、行動を変えるきっかけになったときによく使います。",
+    "audio": "audio/q207.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
