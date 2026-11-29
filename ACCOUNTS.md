@@ -106,7 +106,7 @@
 
 ## TikTok(Buffer の無料アカウント・BUFFER_TIKTOK_API_KEY)
 - チャンネルが複数(quizify_english=eng_navi の動画 / seidoku.lab)。**投稿先は必ず名前で選ぶ**(youtube_buffer.send_tiktok の channel=)。最初の1つを選ぶと投稿先を間違える(11/29 修正)。
-- seidoku.lab:`tiktok_seidoku.py`(インスタに出た回を番号順に、1日最大5本・2時間あける・説明文にキャプション+答えと解説)。記録 tiktok_seidoku_posted.json。
+- seidoku.lab:`tiktok_seidoku.py`(インスタに出た回を番号順に、1日3本 08:00/18:30/21:00・2時間あける・説明文にキャプション+答えと解説)。記録 tiktok_seidoku_posted.json。
 
 ## @seidoku.lab「差がつく英文読解🇺🇸|難関大・英検準1級・TOEIC対策」(準備中・2026-11-28〜)
 - トークン GEO_IG_*(旧 地理クイズを着せ替え。地理の未投稿予約はなし)。CI の geo_post.py の枠を差し替える予定。

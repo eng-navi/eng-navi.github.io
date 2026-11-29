@@ -4,7 +4,7 @@
     python3 tiktok_seidoku.py status
 
 - インスタに出た回(seidoku_posted.json)だけを、番号順に出す(答えを先に見せない)
-- 1日 SLOTS の時刻に1本ずつ、前の投稿から2時間以上あける(まとめて出さない)
+- 1日3本(SLOTS の時刻に1本ずつ)、前の投稿から2時間以上あける(まとめて出さない)
 - 説明文:キャプション+答えと解説(TikTok は自分でコメントを付けられないので説明文に入れる)
 - Buffer の投稿先は名前(seidoku.lab)で固定。記録は tiktok_seidoku_posted.json
 """
@@ -19,7 +19,7 @@ import youtube_buffer
 
 ROOT = Path(__file__).parent
 STATE = ROOT / "tiktok_seidoku_posted.json"
-SLOTS = ["08:00", "12:00", "16:00", "20:00", "22:30"]  # インスタに追いつくまでは1日5本、追いついたらインスタと同じペース
+SLOTS = ["08:00", "18:30", "21:00"]  # 1日3本(2026-11-29 ユーザー指定)
 SITE = os.environ.get("SITE_URL", "https://eng-navi.github.io").rstrip("/")
 
 
