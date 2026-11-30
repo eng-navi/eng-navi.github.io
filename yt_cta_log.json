@@ -2,56 +2,111 @@
  "eng_navi_1-150": {
   "matsu": "liberty",
   "take": "hanon_phrase",
-  "ume": "torabit"
+  "ume": "torabit",
+  "extra": [
+   "studysapuri",
+   "audible",
+   "hanon"
+  ]
  },
  "eng_navi_101-200": {
   "matsu": "progrit",
   "take": "hanon",
-  "ume": "studysapuri"
+  "ume": "studysapuri",
+  "extra": [
+   "liberty",
+   "yumekana",
+   "hanon_phrase"
+  ]
  },
  "listening_145-185": {
   "matsu": "progrit",
   "take": "kikufure",
-  "ume": "torabit"
+  "ume": "torabit",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_seisen_l2"
+  ]
  },
  "theme_grammar_mix": {
   "matsu": "liberty",
   "take": "shortcuts",
-  "ume": "torabit"
+  "ume": "torabit",
+  "extra": [
+   "sankei",
+   "yumekana",
+   "scramble"
+  ]
  },
  "theme_idiom": {
   "matsu": "progrit",
   "take": "setphrase",
-  "ume": "nativecamp"
+  "ume": "nativecamp",
+  "extra": [
+   "torabit",
+   "audible",
+   "idiomatic"
+  ]
  },
  "theme_passive": {
   "matsu": "progrit",
   "take": "eureka",
-  "ume": "speak"
+  "ume": "speak",
+  "extra": [
+   "studysapuri",
+   "liberty",
+   "shortcuts"
+  ]
  },
  "theme_prep_conj": {
   "matsu": "liberty",
   "take": "toeic_bunpo_1000",
-  "ume": "torabit"
+  "ume": "torabit",
+  "extra": [
+   "studysapuri",
+   "audible",
+   "eureka"
+  ]
  },
  "theme_tense": {
   "matsu": "progrit",
   "take": "shortcuts",
-  "ume": "studysapuri"
+  "ume": "studysapuri",
+  "extra": [
+   "torabit",
+   "liberty",
+   "toeic_bunpo_1000"
+  ]
  },
  "theme_toeic_vocab": {
   "matsu": "liberty",
   "take": "toeic_official_13",
-  "ume": "speak"
+  "ume": "speak",
+  "extra": [
+   "yumekana",
+   "torabit",
+   "kikufure"
+  ]
  },
  "yt_explain_tense1": {
   "matsu": "liberty",
   "take": "eureka",
-  "ume": "sankei"
+  "ume": "sankei",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "scramble"
+  ]
  },
  "yt_explain_modal1": {
   "matsu": "progrit",
   "take": "toeic_bunpo_1000",
-  "ume": "speak"
+  "ume": "speak",
+  "extra": [
+   "nativecamp",
+   "sankei",
+   "shortcuts"
+  ]
  }
 }

@@ -151,10 +151,59 @@ MOMENTS = {"grammar": "文法の問題は、解き方がわかれば選べるよ
            "vocab": "単語は、見てわかれば問題は解けます。\nでも、話すときに自分で使うのは、また別の力です💡"}
 
 
+# ---------- 「ほかにも、目的に合わせて」の枠(2026-11-30 ユーザー:相性がよければ、合計6つまで) ----------
+# 本筋3つ(本・アプリ・コーチング)の下に、相性のいいサービス2つ+テーマの本1つ。動画ごとに順番に回して、押された数を比べる。
+# 新しい A8 案件は、YouTube 掲載可を確認してから recommend.js に足し、ここの EXTRA_LEAD と EXTRA に入れる
+MAX_LINKS = 6
+EXTRA_LEAD = {"yumekana": "✈️ 留学やワーホリも考えている人に", "audible": "🎧 通勤中に、耳から英語に慣れたい人に",
+              "nativecamp": "💬 予約なしで、すぐ人と話したい人に", "sankei": "💬 日本人の先生にも教わりたい人に",
+              "studysapuri": "📱 TOEICをパート別に対策したい人に", "torabit": "🗣️ シャドーイングを、採点つきで続けたい人に",
+              "speak": "📱 AI相手に、気軽に話す練習をしたい人に", "liberty": "🎯 TOEIC・TOEFLのハイスコアを目指す人に",
+              "progrit": "🏃 最短で結果を出したい人に"}
+EXTRA = {"default": ["yumekana", "audible", "nativecamp", "sankei", "studysapuri", "torabit", "speak"],
+         "listening": ["audible", "yumekana", "speak", "nativecamp", "studysapuri"],
+         "speaking": ["nativecamp", "sankei", "yumekana", "audible", "torabit", "speak"],
+         "toeic": ["studysapuri", "audible", "liberty", "yumekana", "torabit"]}
+
+
+def extras(seed, used, area, book):
+    """本筋で使っていない、相性のいいもの(サービス2つ+本1つ)を動画ごとに順番に選ぶ。yt_cta_log.json に記録"""
+    import json as _j
+    lp = __file__.replace("yt_cta.py", "yt_cta_log.json")
+    d = _j.load(open(lp))
+    if "extra" in d.get(seed, {}):
+        return d[seed]["extra"]
+    from collections import Counter
+    cnt = Counter(k for v in d.values() if isinstance(v, dict) for k in v.get("extra", []))  # これまでの使用回数(少ないものから=比べやすく)
+    order = lambda ks: sorted(ks, key=lambda k: (cnt[k], ks.index(k)))
+    pool = order([k for k in EXTRA.get(area, EXTRA["default"]) if k not in used])
+    sv = pool[:2]
+    bpool = order([k for k in TAKE.get(book, TAKE["grammar"]) if k not in used])
+    bk = bpool[:1]
+    out = (sv + bk)[:MAX_LINKS - 3]
+    d.setdefault(seed, {})["extra"] = out
+    _j.dump(d, open(lp, "w"), ensure_ascii=False, indent=1)
+    return out
+
+
 # ---------- 説明欄のおすすめを「つながった文章」で(2026-11-30 ユーザー:宣伝セクションに見えないように) ----------
 UME_LEAD = {"speak": "解けるようになったら、次は声に出して使う番。", "nativecamp": "解けるようになったら、次は人と話して使う番。",
             "sankei": "解けるようになったら、次は人と話して使う番。", "torabit": "解けるようになったら、次は声に出して使う番。",
             "studysapuri": "スキマ時間にも少しずつ続けたいなら、", "audible": "耳から英語に慣れておきたいなら、"}
+
+
+def extra_block(seed, d, area, book, it, url, rv, deal):
+    ks = extras(seed, [d["matsu"], d["take"], d["ume"]], area, book)
+    if not ks:
+        return ""
+    rows = []
+    for k in ks:
+        x = it[k]
+        if k in EXTRA_LEAD:
+            rows.append(f"{EXTRA_LEAD[k]} → {x['name']}\n{x['note'].rstrip('。')}。{deal(k)}\n{url(k, x)}{rv(x)}")
+        else:  # 本
+            rows.append(f"📘 もう1冊、じっくり取り組みたい人に → 『{x['name'].strip('『』')}』\n{x['note'].rstrip('。')}。\n{x.get('amazon') or url(k, x)}{rv(x)}")
+    return "ほかにも、目的に合わせて選べます👇\n\n" + "\n\n".join(rows) + "\n\n"
 
 
 def flow(book="grammar", topic="この動画の内容", seed=None, area="default", moment=""):
@@ -167,7 +216,7 @@ def flow(book="grammar", topic="この動画の内容", seed=None, area="default
     dl = deals()
     frm = f"https://eng-navi.github.io/osusume/?from={seed if seed.startswith('yt_') else 'yt_' + seed}"
     note = lambda x: x["note"].rstrip("。")
-    deal = lambda k: f"\n🎁 {dl[k]}" if k in dl and dl[k].split("(")[0].split("・")[0] not in it[k]["note"] else ""  # 説明と同じなら出さない
+    deal = lambda k: f"\n🎁 {dl[k]}" if k in dl and dl[k][:4] not in it[k]["note"] else ""  # 説明と同じ(7日間無料 など)なら出さない
     rv = lambda x: f"\n迷っている人は、使ってみた感想もどうぞ👉 {x['review']}" if x.get("review") else ""
     url = lambda k, x: x.get("a8url") or x.get("amazon") or (frm + "#" + k)
     tname = t["name"].strip("『』")
@@ -176,6 +225,7 @@ def flow(book="grammar", topic="この動画の内容", seed=None, area="default
         f"📗 まずは、問題で確実に点を取れるようにしたい人に。\n『{tname}』は、{note(t)}。\n{t.get('amazon') or url(d['take'], t)}{rv(t)}\n\n"
         f"🗣️ {lead_u}\n{u['name']}は、{note(u)}。{deal(d['ume'])}\n{url(d['ume'], u)}{rv(u)}\n\n"
         f"🏃 ひとりだと続かない、試験まで時間がない、という人は、\n{m['name']}も選択肢です。{note(m)}。{deal(d['matsu'])}\n{url(d['matsu'], m)}{rv(m)}\n\n"
+        + extra_block(seed, d, area, book, it, url, rv, deal) +
         "※一部のリンクは広告(PR)です")
     return out
 
