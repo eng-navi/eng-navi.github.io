@@ -411,16 +411,14 @@ def write_txt(key, V, chapters, total):
     stamp = lambda s: f"{int(s // 60)}:{int(s % 60):02d}"
     chap = "\n".join(f"{stamp(t)} {c}" for t, c in chapters)
     links = "\n".join(f"第{i}問 → https://eng-navi.github.io/q/{q['no']}/" for i, q in enumerate(V["qs"], 1))
+    # 概要・動画の場面・ハッシュタグ・タグは動画ごと(yt_explain_data の overview / moment / hashtags / tags)。
+    # おすすめは yt_cta.flow で「動画の場面 → 本 → アプリ → コーチング」をつないだ文章に(宣伝の見出しは出さない・PR は最後に小さく)
     desc = (f"📚 全問の答え・くわしい解説と音声は、無料のサイトで復習できます👇\nhttps://eng-navi.github.io/?utm_source=youtube\n\n"
-            f"{V['topic']}を、英検2級・TOEIC Part5 によく出る時制の問題{len(V['qs'])}問で解説します。"
-            "ago・last・just・ever・since・for などの「時を表す言葉」に注目すると、英文法の時制の問題は迷わず解けます。"
-            "英会話で時制を使い分けたい人、大人の英語の学び直しにも。\n"
-            "1問ずつ「問題 → 考える時間 → 正解(英語の読み上げ)→ 解説」の順に進みます。\n\n"
-            f"{V.get('bridge_desc', '') + chr(10) + chr(10) if V.get('bridge_desc') else ''}"
-            f"{yt_cta.shochikubai(V['book'], V['topic'], seed='yt_explain_' + key)}\n\n▼ チャプター\n{chap}\n\n"
+            f"{V['overview'].strip()}\n\n"
+            f"{yt_cta.flow(V['book'], V['topic'], seed='yt_explain_' + key, moment=V.get('moment', ''))}\n\n▼ チャプター\n{chap}\n\n"
             f"▼ 問題ごとのくわしい解説(サイト)\n{links}\n\n{gr.TRACKS[0]['credit']}\nPhoto: StockSnap (CC0)\n\n"
-            "#英文法 #時制 #現在完了")
-    tags = "英文法,時制,現在完了,過去形,現在完了と過去形の違い,英検2級,TOEIC,TOEIC Part5,英語学習,英会話,学び直し,since for 違い,have gone have been 違い,過去完了"
+            f"{V['hashtags']}")
+    tags = V["tags"]
     txt = OUT / f"{key}.txt"
     txt.write_text(f"タイトル:\n{V['title']}\n\nタイトル案B(ずらし):\n{V['title_b']}\n\n説明欄:\n{desc}\n\n"
                    f"タグ(詳細設定の「タグ」にそのまま貼る):\n{tags}\n\n固定コメント(投稿後にコメントして「固定」):\n{yt_cta.pinned(V['topic'])}\n")

@@ -55,8 +55,9 @@ def items():
             u = _re.search(r'url: "(https://(?:link\.amazon|www\.amazon)[^"]+)"', body)
             url = u.group(1) if u else None
         a8 = _re.search(r'A8\("([0-9A-Z+]+)"', body)
+        rv = _re.search(r'review: "([^"]+)"', body)
         out[k] = dict(name=name.group(1), note=note.group(1) if note else "", amazon=url, a8="A8(" in body,
-                      a8url=f"https://px.a8.net/svt/ejp?a8mat={a8.group(1)}" if a8 else None)
+                      a8url=f"https://px.a8.net/svt/ejp?a8mat={a8.group(1)}" if a8 else None, review=rv.group(1) if rv else None)
     return out
 
 
@@ -141,6 +142,35 @@ def shochikubai(book="grammar", topic="この動画の内容", seed=None, area="
 → {OSU}#speak"""
 
 
+# ---------- 説明欄のおすすめを「つながった文章」で(2026-11-30 ユーザー:宣伝セクションに見えないように) ----------
+UME_LEAD = {"speak": "解けるようになったら、次は声に出して使う番。", "nativecamp": "解けるようになったら、次は人と話して使う番。",
+            "sankei": "解けるようになったら、次は人と話して使う番。", "torabit": "解けるようになったら、次は声に出して使う番。",
+            "studysapuri": "スキマ時間にも少しずつ続けたいなら、", "audible": "耳から英語に慣れておきたいなら、"}
+
+
+def flow(book="grammar", topic="この動画の内容", seed=None, area="default", moment=""):
+    """松竹梅を、動画の場面 → 本 → アプリ → コーチング の順に、つなぎ言葉で1本の文章にする。
+    選ぶ商品は shochikubai と同じ(動画ごとに yt_cta_log.json で固定・順番に回す)。PR は最後に小さく。レビュー記事(note)があれば迷っている人向けに添える"""
+    shochikubai(book, topic, seed=seed, area=area)  # 選び分けと記録
+    d = __import__("json").load(open(__file__.replace("yt_cta.py", "yt_cta_log.json")))[seed]
+    it = {**books(), **items()}
+    m, t, u = it[d["matsu"]], it[d["take"]], it[d["ume"]]
+    dl = deals()
+    frm = f"https://eng-navi.github.io/osusume/?from={seed if seed.startswith('yt_') else 'yt_' + seed}"
+    note = lambda x: x["note"].rstrip("。")
+    deal = lambda k: f"\n🎁 {dl[k]}" if k in dl and dl[k].split("(")[0] not in it[k]["note"] else ""
+    rv = lambda x: f"\n迷っている人は、使ってみた感想もどうぞ👉 {x['review']}" if x.get("review") else ""
+    url = lambda k, x: x.get("a8url") or x.get("amazon") or (frm + "#" + k)
+    tname = t["name"].strip("『』")
+    lead_u = UME_LEAD.get(d["ume"], "スキマ時間にも続けたいなら、")
+    out = (f"{moment.strip()}\n\n" if moment else "") + (
+        f"📗 まずは、問題で確実に点を取れるようにしたい人に。\n『{tname}』は、{note(t)}。\n{t.get('amazon') or url(d['take'], t)}{rv(t)}\n\n"
+        f"🗣️ {lead_u}\n{u['name']}は、{note(u)}。{deal(d['ume'])}\n{url(d['ume'], u)}{rv(u)}\n\n"
+        f"🏃 ひとりだと続かない、試験まで時間がない、という人は、\n{m['name']}も選択肢です。{note(m)}。{deal(d['matsu'])}\n{url(d['matsu'], m)}{rv(m)}\n\n"
+        "※一部のリンクは広告(PR)です")
+    return out
+
+
 def pinned(topic="この動画の内容"):
     """固定コメント(1つだけ。自然に)"""
     return (f"📌 {topic}の復習用に、全問の答え・解説・音声を無料のサイトにまとめています。\n{SITE}\n"
@@ -151,7 +181,7 @@ CTA_CARD = "おすすめ教材は 説明欄に"  # 動画の途中(約1/3・2/3)
 
 
 def rewrite(path, book=None, topic=None):
-    """既存の .txt の「🎁 …(PR)」ブロックを松竹梅に置きかえ、固定コメントを足す"""
+    """既存の .txt のおすすめ(🎁/🎯 …(PR) の箇条書き、または前回の flow)を、つながった文章に置きかえ、固定コメントを足す"""
     s = open(path, encoding="utf-8").read()
     name = path.split("/")[-1]
     book = book or ("listening" if "listening" in name else "vocab" if "vocab" in name else
@@ -162,12 +192,15 @@ def rewrite(path, book=None, topic=None):
     area = "listening" if "listening" in name else "toeic" if ("toeic" in name or "TOEIC" in title) else "speaking" if "eng_navi" in name else "default"
     tb = ("idiom" if "idiom" in name else "toeic" if "toeic" in name else "listening" if "listening" in name else
           "speaking" if "eng_navi" in name else "grammar")
-    block = shochikubai(tb, topic, seed=seed, area=area)
+    # 2026-11-30〜:つながった文章(flow)にする。動画の場面がわからないまとめ動画は、テーマで一般的な一言から入る
+    moment = f"この動画の{topic}、問題では解けても、\n会話や本番でとっさに使うのは、また別の力です💡"
+    block = flow(tb, topic, seed=seed, area=area, moment=moment)
     s = re.sub(r"\n\n固定コメント\(.*\Z", "\n", s, flags=re.S)  # 作り直すときは固定コメントも入れかえ
-    s2 = re.sub(r"(🎁|🎯) [^\n]*\(PR\)\n.*?(?=\n\n▼|\n\nMusic|\Z)", block, s, count=1, flags=re.S)
-    if "🎯" not in s and "🎁" not in s:  # おすすめがまだない古い説明欄 → チャプターの前に入れる
+    s2 = re.sub(r"(🎁|🎯) [^\n]*\(PR\)\n.*?(?=\n\n▼|\n\nMusic|\Z)", lambda _: block, s, count=1, flags=re.S)
+    s2 = re.sub(r"[^\n]*また別の力です💡\n.*?※一部のリンクは広告\(PR\)です", lambda _: block, s2, count=1, flags=re.S)
+    if "🎯" not in s and "🎁" not in s and "広告(PR)" not in s:  # おすすめがまだない古い説明欄 → チャプターの前に入れる
         s2 = s.replace("\n▼ チャプター", "\n" + block + "\n\n▼ チャプター", 1)
-    if "🎯" not in s2:
+    if "広告(PR)" not in s2:
         print("× おすすめを入れる場所が見つからない:", path); return
     if "固定コメント" not in s2:
         s2 = s2.rstrip("\n") + f"\n\n固定コメント(投稿後にコメントして「固定」):\n{pinned(topic)}\n"
