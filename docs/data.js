@@ -4009,5 +4009,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 210,
+    "text": "In some cultures, people frown upon eating while walking down the street.",
+    "target": "frown upon",
+    "glossary": [
+      "frown upon X：Xに難色を示す、Xをよく思わない",
+      "frown：眉をひそめる",
+      "while walking：歩きながら"
+    ],
+    "translation": "文化によっては、道を歩きながら食べることはよく思われない。",
+    "explanation": "frown は「眉をひそめる」。眉をひそめて見る、から「〜を良くないと考える」という意味になります。\n受け身の be frowned upon(よく思われていない)の形でもよく出ます。",
+    "audio": "audio/q210.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
