@@ -330,7 +330,7 @@ STORY_SCALE, STORY_TOP = 0.72, -60
 def render(theme, kind):
     T, scenes, sfx, total = build(theme, kind)
     OUT.mkdir(parents=True, exist_ok=True)
-    out = OUT / f"speak_{theme}_{kind}.mp4"
+    out = OUT / f"speak_{theme}_{kind}{'_draft' if gr.DRAFT else ''}.mp4"
     wav = OUT / f"_sfx_{theme}_{kind}.wav"
     import wave
     y = (np.clip(sfx_track(sfx, total), -1, 1) * 32767).astype(np.int16)

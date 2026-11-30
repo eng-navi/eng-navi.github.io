@@ -243,7 +243,7 @@ def render(key, account=None):
     ACCOUNT = account or ACCOUNT
     scenes, sfx, total = build(key)
     OUT.mkdir(parents=True, exist_ok=True)
-    out = OUT / f"book_{key}_{ACCOUNT.replace('.', '_')}.mp4"
+    out = OUT / f"book_{key}_{ACCOUNT.replace('.', '_')}{'_draft' if gr.DRAFT else ''}.mp4"
     wav = OUT / f"_sfx_book_{key}.wav"
     import wave
     y = (np.clip(sfx_track(sfx, total), -1, 1) * 32767).astype(np.int16)

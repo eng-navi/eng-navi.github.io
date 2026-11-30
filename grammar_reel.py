@@ -6,6 +6,7 @@
 例文はすべてオリジナル(参考書は題材選びのみ)。
 """
 import math
+import os
 import random
 import subprocess
 import sys
@@ -500,14 +501,39 @@ def speech(kind, text):
     return text
 
 
+# ---------- 試し作りモード(2026-11-30・ElevenLabs のクレジット節約) ----------
+# TTS_DRAFT=1 か --draft をつけると、声は全部 Mac の中の無料の Kokoro で作る(クレジット0)。
+# 流れ・画面・長さの確認用。書き出しは「〜_draft.mp4」になり、予約には使えない(本番は ElevenLabs で作り直す)
+DRAFT = os.environ.get("TTS_DRAFT") == "1" or "--draft" in sys.argv
+KOKORO_VOICE = {"ja": ("j", "jf_alpha"), "uk_f": ("b", "bf_emma"), "uk_m": ("b", "bm_george"), "au_m": ("a", "am_adam"),
+                "f": ("a", "af_heart"), "us_f2": ("a", "af_bella"), "m": ("a", "am_michael"), "us_m2": ("a", "am_eric")}
+_KP = {}
+
+
+def _kokoro(kind, text, wav):
+    import numpy as np, soundfile as sf
+    from kokoro import KPipeline
+    lang, voice = KOKORO_VOICE.get(kind, ("j", "jf_alpha") if kind == "ja" else ("a", "af_heart"))
+    if lang not in _KP:
+        _KP[lang] = KPipeline(lang_code=lang, repo_id="hexgrad/Kokoro-82M")
+    parts = [a for _, _, a in _KP[lang](text, voice=voice)]
+    sf.write(str(wav), np.concatenate(parts) if parts else np.zeros(2400), 24000)
+
+
 def tts(kind, text):
-    """ElevenLabs で読み上げ(キャッシュ)。失敗したら止める(声の差し替えはしない)"""
+    """ElevenLabs で読み上げ(キャッシュ)。失敗したら止める(声の差し替えはしない)。DRAFT のときは Kokoro"""
     text = speech(kind, text)
     import hashlib, json, os, urllib.request, urllib.error
     import tts as _t
     _t.load_env()
-    cache = ROOT / "cache" / "grammar_tts"; cache.mkdir(parents=True, exist_ok=True)
-    mp3 = cache / (hashlib.sha1(f"{VOICE[kind]}|{SPEED[kind]}|{text}{'|v3' if kind == 'ja' else ''}".encode()).hexdigest()[:14] + ".mp3")
+    if DRAFT:
+        cache = ROOT / "cache" / "draft_tts"; cache.mkdir(parents=True, exist_ok=True)
+        mp3 = cache / (hashlib.sha1(f"kokoro|{kind}|{text}".encode()).hexdigest()[:14] + ".wav")
+        if not mp3.exists():
+            _kokoro(kind, text, mp3)
+    else:
+        cache = ROOT / "cache" / "grammar_tts"; cache.mkdir(parents=True, exist_ok=True)
+        mp3 = cache / (hashlib.sha1(f"{VOICE[kind]}|{SPEED[kind]}|{text}{'|v3' if kind == 'ja' else ''}".encode()).hexdigest()[:14] + ".mp3")
     if not mp3.exists():
         req = urllib.request.Request(
             f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE[kind]}?output_format=mp3_44100_128",
@@ -597,6 +623,8 @@ def gauge(base, T, theme, prog, left):
 
 
 def render(no, lesson_no=None, out=None):
+    if DRAFT and out is not None:  # 試し作りは別名で書き出す(本番の動画を上書きしない・予約に使わない)
+        out = Path(out).with_name(Path(out).stem + "_draft.mp4")
     if lesson_no:
         from grammar_lessons import LESSONS
         theme, S = lesson(next(L for L in LESSONS if L["no"] == lesson_no))

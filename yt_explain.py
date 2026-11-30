@@ -430,6 +430,8 @@ def write_txt(key, V, chapters, total):
 
 def render(S, out):
     OUT.mkdir(parents=True, exist_ok=True)
+    if gr.DRAFT:  # 試し作り(Kokoro)は別名で
+        out = out.with_name(out.stem + "_draft.mp4")
     clips, acc = [], 0.0
     for D, f, parts in S:
         t = acc + 0.08
@@ -468,7 +470,7 @@ if __name__ == "__main__":
         key = sys.argv[2]
         S, chapters, V = build(key)
         out = render(S, OUT / f"{key}.mp4")
-        write_txt(key, V, chapters, sum(x[0] for x in S))
+        if not gr.DRAFT: write_txt(key, V, chapters, sum(x[0] for x in S))  # 試し作りでは説明欄を上書きしない
         r = subprocess.run([str(ROOT / ".venv-tts/bin/python"), str(ROOT / "yomi_check.py"), str(out.with_suffix(".voice.json")), "--quiet"],
                            capture_output=True, text=True).stdout.strip()
         print(r)
