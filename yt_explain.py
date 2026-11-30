@@ -232,6 +232,54 @@ def cta(base, t, deal=None):
     gg.polygon([(W / 2 - 40, 840 + bob), (W / 2 + 40, 840 + bob), (W / 2, 900 + bob)], fill=BLUE)
 
 
+def next_badge(base, t, d=0.3):
+    """途中の案内:解説の画面のまま、右上に小さく「次の一歩は 説明欄に」+PR(宣伝の画面に切り替えない)"""
+    if t < d:
+        return
+    k = min(1, (t - d) / 0.35)
+    g = ImageDraw.Draw(base)
+    f = gr.jp(30)
+    txt = "次の一歩は 説明欄に ↓"
+    w = f.getlength(txt) + 60
+    x1, y0 = W - 60, 40 - (1 - k) * 20
+    g.rounded_rectangle([x1 - w - 80, y0, x1, y0 + 62], 31, fill=(255, 255, 255), outline=BLUE, width=3)
+    g.text((x1 - w / 2 - 40, y0 + 31), txt, font=f, fill=BLUE, anchor="mm")
+    g.rounded_rectangle([x1 - 70, y0 + 15, x1 - 18, y0 + 47], 8, fill=(150, 150, 150))
+    g.text((x1 - 44, y0 + 31), "PR", font=gr.jp(20), fill=(255, 255, 255), anchor="mm")
+
+
+NEXT_STEPS = [("1", "問題集で 解ける形を増やす"), ("2", "アプリで 声に出して使う"), ("3", "続かない人は コーチング")]
+
+
+def next_steps(base, t, D):
+    """最後の案内:まとめの続きとして、3つの段階が話す順にふわっと出る(本 → アプリ → コーチング=説明欄と同じ順)。PR は小さく"""
+    g = ImageDraw.Draw(base)
+    f, fn = gr.jp(34), gr.font("Anton-Regular.ttf", 34)
+    ws = [f.getlength(s) + 120 for _, s in NEXT_STEPS]
+    gap = 70
+    x = (W - sum(ws) - gap * 2) / 2
+    y = 900
+    for i, ((n, s), w) in enumerate(zip(NEXT_STEPS, ws)):
+        d = D * (0.18 + 0.22 * i)
+        if t >= d:
+            k = min(1, (t - d) / 0.35)
+            yy = y + (1 - k) * 24
+            g.rounded_rectangle([x, yy, x + w, yy + 72], 36, fill=(244, 247, 255), outline=BLUE, width=3)
+            g.ellipse([x + 16, yy + 14, x + 60, yy + 58], fill=BLUE)
+            g.text((x + 38, yy + 36), n, font=fn, fill=(255, 255, 255), anchor="mm")
+            g.text((x + 76, yy + 36), s, font=f, fill=INK, anchor="lm")
+            if i < 2 and t >= d + 0.2:
+                g.text((x + w + gap / 2, yy + 36), "→", font=gr.jp(40), fill=GRAY, anchor="mm")
+        x += w + gap
+    if t >= D * 0.18:
+        g.rounded_rectangle([W - 120, 40, W - 60, 76], 8, fill=(150, 150, 150))
+        g.text((W - 90, 58), "PR", font=gr.jp(22), fill=(255, 255, 255), anchor="mm")
+
+
+# 最後の案内の決まり文句(毎回同じ文=保存した声を使い回してクレジット節約)。動画ごとに変えるのは最初の一文(end_hook)だけ
+END_FLOW = "まずは、問題集で、解ける形を増やす。次に、アプリで、声に出して使ってみる。ひとりだと続かない人は、コーチングという手もあります。どれも、説明欄に、目的別にまとめています。"
+
+
 def fit_columns(cols, total, gap=40):
     """横に並べる文字(列ごとに [(文字, font を作る関数, 最初の大きさ)])が total に収まるまで小さくする。
     戻り値:各列の x と font。どうしても収まらなければ止める(文字の重なり防止・2026-11-29 ユーザー:毎回確認)"""
@@ -395,13 +443,19 @@ def build(key):
         scene(lambda b, t, D, Q=Q, i=i, ans=ans, q=q: (step_pill(b, t, f"Q{i}", "正解"), q_card(b, t, Q, "a"),
               right_card(b, t, "和訳", [(f"正解は *{'①②'[Q['answer'] - 1]} {ans}*", 46, True), (Q["translation"], 36, False)])),
               [("ja", f"正解は、{Q['answer']}番。"), (voice, full), ("ja", q["ja_say"])])
-        scene(lambda b, t, D, Q=Q, i=i, q=q, rows=rows: (step_pill(b, t, f"Q{i}", "解説"), q_card(b, t, Q, "a", hl=q["hl"]),
-              right_card(b, t, "なぜ?", rows)), [("ja", q["say"])])
+        expl = lambda b, t, D, Q=Q, i=i, q=q, rows=rows: (step_pill(b, t, f"Q{i}", "解説"), q_card(b, t, Q, "a", hl=q["hl"]), right_card(b, t, "なぜ?", rows))
+        scene(expl, [("ja", q["say"])])
         if i == V.get("mid_after"):
-            scene(lambda b, t, D: cta(b, t, None), [("ja", V["mid_say"])])
+            # 途中の案内(2026-11-30〜):解説の画面のまま、解説の続きとして話す。商品名は出さない。右上に小さく「次の一歩は説明欄に」
+            scene(lambda b, t, D, expl=expl: (expl(b, 99, D), next_badge(b, t)), [("ja", V["mid_say"])])
     scene(lambda b, t, D: summary_card(b, t, V["summary"], title=V.get("summary_title", "まとめ")), [("ja", V["summary_say"])], chap="まとめ")
-    scene(lambda b, t, D: cta(b, t, deal_line), [("ja", V["end_say"] + ("いまスピークは、*お得なキャンペーン中*です。" if deal_line else ""))],
-          chap="おすすめ教材(PR)")
+    if V.get("end_hook"):
+        # 最後の案内(2026-11-30〜):まとめの続きとして、本 → アプリ → コーチングを1本の流れで(宣伝の画面に切り替えない)
+        say = V["end_hook"] + END_FLOW + ("いまスピークは、*お得なキャンペーン中*です。" if deal_line else "")
+        scene(lambda b, t, D: (summary_card(b, 99, V["summary"], title=V.get("summary_title", "まとめ")), next_steps(b, t, D)), [("ja", say)], chap="次の一歩")
+    else:  # 前の形(11/29 までの動画)
+        scene(lambda b, t, D: cta(b, t, deal_line), [("ja", V["end_say"] + ("いまスピークは、*お得なキャンペーン中*です。" if deal_line else ""))],
+              chap="おすすめ教材(PR)")
     return S, chapters, V
 
 
