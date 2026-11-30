@@ -4028,5 +4028,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 211,
+    "category": "前置詞",
+    "question": "This café is popular ( ) college students.",
+    "options": [
+      "among",
+      "between"
+    ],
+    "answer": 1,
+    "translation": "このカフェは大学生の間で人気がある。",
+    "explanation": "「(3人以上の集団)の間で」は among です。\nbetween はふつう2つ・2人の間に使います。college students は多くの人の集まりです。\n\nしたがって、①among が正解。",
+    "audio": "audio/q211.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
