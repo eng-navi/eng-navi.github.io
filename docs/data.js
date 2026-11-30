@@ -4047,5 +4047,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 212,
+    "category": "助動詞",
+    "question": "You walked ten kilometers today? You ( ) be exhausted.",
+    "options": [
+      "can't",
+      "must"
+    ],
+    "answer": 2,
+    "translation": "今日10キロ歩いたの?へとへとにちがいないね。",
+    "explanation": "must は「〜にちがいない」という強い推量を表します。\n10キロ歩いた相手に言うので、「疲れているはずがない」の can't では意味が合いません。\n\nしたがって、②must が正解。",
+    "audio": "audio/q212.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
