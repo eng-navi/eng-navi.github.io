@@ -114,8 +114,8 @@
   "take": "kikufure",
   "ume": "torabit",
   "extra": [
-   "qqenglish",
    "speak",
+   "studysapuri",
    "toeic_official_13"
   ]
  },
@@ -127,6 +127,666 @@
    "qqenglish",
    "sankei",
    "oversight"
+  ]
+ },
+ "yt_long_tggOVDA9n_Q": {
+  "matsu": "liberty",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "speak",
+   "qqenglish",
+   "kikufure"
+  ]
+ },
+ "yt_long_z5LknIGplVY": {
+  "matsu": "progrit",
+  "take": "pinnacle",
+  "ume": "speak",
+  "extra": [
+   "yumekana",
+   "audible",
+   "oversight"
+  ]
+ },
+ "yt_long_MNXDpCCqcy8": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_Ft2ANjkB0MU": {
+  "matsu": "progrit",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "studysapuri",
+   "qqenglish",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_49lRk6XFrUE": {
+  "matsu": "liberty",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "audible",
+   "yumekana",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_I8YSfmD5CT0": {
+  "matsu": "progrit",
+  "take": "pinnacle",
+  "ume": "speak",
+  "extra": [
+   "sankei",
+   "torabit",
+   "oversight"
+  ]
+ },
+ "yt_long_PgBfqFnStUE": {
+  "matsu": "liberty",
+  "take": "hanon",
+  "ume": "nativecamp",
+  "extra": [
+   "sankei",
+   "torabit",
+   "hanon_phrase"
+  ]
+ },
+ "yt_long_Az42Ic_fjOY": {
+  "matsu": "progrit",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_QXa2edZ4t2w": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "audible",
+   "qqenglish",
+   "kikufure"
+  ]
+ },
+ "yt_long_vtF_r8HoTyI": {
+  "matsu": "progrit",
+  "take": "pinnacle",
+  "ume": "speak",
+  "extra": [
+   "qqenglish",
+   "yumekana",
+   "oversight"
+  ]
+ },
+ "yt_long_o_305xqwyYI": {
+  "matsu": "liberty",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_xY641UsTOC0": {
+  "matsu": "progrit",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "audible",
+   "qqenglish",
+   "kikufure"
+  ]
+ },
+ "yt_long_9lK4-aal2hI": {
+  "matsu": "liberty",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "studysapuri",
+   "yumekana",
+   "kikufure"
+  ]
+ },
+ "yt_long_-wRRXU2HFrc": {
+  "matsu": "progrit",
+  "take": "hanon_phrase",
+  "ume": "speak",
+  "extra": [
+   "sankei",
+   "torabit",
+   "hanon"
+  ]
+ },
+ "yt_long_pFvsW3bloNg": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_oDqC5FHNRvk": {
+  "matsu": "progrit",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "studysapuri",
+   "qqenglish",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_vCte3SSn7DQ": {
+  "matsu": "liberty",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "audible",
+   "yumekana",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_--Vn30bRy4w": {
+  "matsu": "progrit",
+  "take": "pinnacle",
+  "ume": "speak",
+  "extra": [
+   "sankei",
+   "torabit",
+   "oversight"
+  ]
+ },
+ "yt_long_iE_0BO9W46Y": {
+  "matsu": "liberty",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "kikufure"
+  ]
+ },
+ "yt_long_zTXjquIJlHc": {
+  "matsu": "progrit",
+  "take": "pinnacle",
+  "ume": "nativecamp",
+  "extra": [
+   "sankei",
+   "studysapuri",
+   "oversight"
+  ]
+ },
+ "yt_long_ATbS7Q2NQeo": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "audible",
+   "qqenglish",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_uO9JkXUpkZM": {
+  "matsu": "progrit",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "yumekana",
+   "speak",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_pFMy4LjJiVc": {
+  "matsu": "progrit",
+  "take": "kikufure",
+  "ume": "speak",
+  "extra": [
+   "liberty",
+   "torabit",
+   "toeic_seisen_r"
+  ]
+ },
+ "yt_long_Rjw9Yl3xmyM": {
+  "matsu": "progrit",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "nativecamp",
+   "audible",
+   "kikufure"
+  ]
+ },
+ "yt_long_ODHE0aJW64Y": {
+  "matsu": "liberty",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "studysapuri",
+   "qqenglish",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_c_-VWgUeb_4": {
+  "matsu": "progrit",
+  "take": "pinnacle",
+  "ume": "speak",
+  "extra": [
+   "sankei",
+   "torabit",
+   "oversight"
+  ]
+ },
+ "yt_long_z4NRrOP4uFE": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "yumekana",
+   "speak",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long__bFVh8JsV9s": {
+  "matsu": "progrit",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "nativecamp",
+   "studysapuri",
+   "kikufure"
+  ]
+ },
+ "yt_long_pQKmh3wqG6A": {
+  "matsu": "liberty",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "audible",
+   "qqenglish",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_wt_4KpjjOvE": {
+  "matsu": "progrit",
+  "take": "pinnacle",
+  "ume": "speak",
+  "extra": [
+   "sankei",
+   "torabit",
+   "oversight"
+  ]
+ },
+ "yt_long_hPXr9Wbu3k4": {
+  "matsu": "progrit",
+  "take": "kikufure",
+  "ume": "studysapuri",
+  "extra": [
+   "liberty",
+   "yumekana",
+   "toeic_bunpo_1000"
+  ]
+ },
+ "yt_long_lG6A8IaFVSA": {
+  "matsu": "progrit",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_IbAH9JfHvOk": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "audible",
+   "qqenglish",
+   "kikufure"
+  ]
+ },
+ "yt_long_snUxra9PYqY": {
+  "matsu": "progrit",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "studysapuri",
+   "yumekana",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_Fisiom4_f8M": {
+  "matsu": "liberty",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_fSnSiMCP4bo": {
+  "matsu": "progrit",
+  "take": "pinnacle",
+  "ume": "nativecamp",
+  "extra": [
+   "sankei",
+   "torabit",
+   "oversight"
+  ]
+ },
+ "yt_long_anZBXnx0laE": {
+  "matsu": "progrit",
+  "take": "toeic_bunpo_1000",
+  "ume": "studysapuri",
+  "extra": [
+   "liberty",
+   "torabit",
+   "toeic_seisen_r"
+  ]
+ },
+ "yt_long_zhPDYA77r14": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_r",
+  "ume": "speak",
+  "extra": [
+   "studysapuri",
+   "audible",
+   "toeic_bunpo_1000"
+  ]
+ },
+ "yt_long_bpOcB9YULvY": {
+  "matsu": "liberty",
+  "take": "oversight",
+  "ume": "torabit",
+  "extra": [
+   "sankei",
+   "qqenglish",
+   "pinnacle"
+  ]
+ },
+ "yt_long_GAKLXjeSUS4": {
+  "matsu": "liberty",
+  "take": "toeic_official_13",
+  "ume": "studysapuri",
+  "extra": [
+   "yumekana",
+   "torabit",
+   "toeic_seisen_r"
+  ]
+ },
+ "yt_long_f43gHVu9X-c": {
+  "matsu": "liberty",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_qGT45l0VLiU": {
+  "matsu": "progrit",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "audible",
+   "qqenglish",
+   "kikufure"
+  ]
+ },
+ "yt_long_nivZ51M6lDw": {
+  "matsu": "liberty",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "studysapuri",
+   "yumekana",
+   "kikufure"
+  ]
+ },
+ "yt_long_QxDZo6wjyDw": {
+  "matsu": "progrit",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_fqvr9xxehk4": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "audible",
+   "qqenglish",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_CXPsmZyksww": {
+  "matsu": "progrit",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "studysapuri",
+   "yumekana",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_ePYR_QSTb8A": {
+  "matsu": "progrit",
+  "take": "kikufure",
+  "ume": "speak",
+  "extra": [
+   "liberty",
+   "torabit",
+   "toeic_bunpo_1000"
+  ]
+ },
+ "yt_long_x5738HfGHIo": {
+  "matsu": "liberty",
+  "take": "toeic_official_13",
+  "ume": "torabit",
+  "extra": [
+   "studysapuri",
+   "audible",
+   "toeic_seisen_r"
+  ]
+ },
+ "yt_long_xhUWu-Bykhk": {
+  "matsu": "liberty",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "kikufure"
+  ]
+ },
+ "yt_long_ISCnk1QwgHU": {
+  "matsu": "progrit",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "qqenglish",
+   "yumekana",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_9ttCfjmuqzA": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_lRJ2XbbAcAk": {
+  "matsu": "progrit",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "studysapuri",
+   "qqenglish",
+   "kikufure"
+  ]
+ },
+ "yt_long_EPRb9D_sRn0": {
+  "matsu": "liberty",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "audible",
+   "yumekana",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_qPeZO-E0BsI": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_r",
+  "ume": "torabit",
+  "extra": [
+   "studysapuri",
+   "audible",
+   "toeic_bunpo_1000"
+  ]
+ },
+ "yt_long_a5cSZYUpKPI": {
+  "matsu": "liberty",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "kikufure"
+  ]
+ },
+ "yt_long_VSTIjh0E4Hw": {
+  "matsu": "progrit",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "qqenglish",
+   "yumekana",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_458deG_2z00": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_2VzObPbmLIE": {
+  "matsu": "progrit",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "studysapuri",
+   "qqenglish",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_CncuK6vHwPQ": {
+  "matsu": "progrit",
+  "take": "kikufure",
+  "ume": "speak",
+  "extra": [
+   "liberty",
+   "torabit",
+   "toeic_seisen_r"
+  ]
+ },
+ "yt_long_rMSAm-IZqNA": {
+  "matsu": "progrit",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "audible",
+   "yumekana",
+   "kikufure"
+  ]
+ },
+ "yt_long_ly9tiYkc9co": {
+  "matsu": "liberty",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_tOQ-0XSMLVU": {
+  "matsu": "progrit",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "studysapuri",
+   "audible",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_rUPIvZTOKqA": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_l2",
+  "ume": "studysapuri",
+  "extra": [
+   "qqenglish",
+   "yumekana",
+   "kikufure"
+  ]
+ },
+ "yt_long_mnelyfSREaI": {
+  "matsu": "progrit",
+  "take": "toeic_official_13",
+  "ume": "audible",
+  "extra": [
+   "speak",
+   "nativecamp",
+   "toeic_seisen_l2"
+  ]
+ },
+ "yt_long_TWDJrrh0GKc": {
+  "matsu": "liberty",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "studysapuri",
+   "audible",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_EmF1T8-qVq0": {
+  "matsu": "liberty",
+  "take": "toeic_seisen_r",
+  "ume": "torabit",
+  "extra": [
+   "studysapuri",
+   "yumekana",
+   "toeic_bunpo_1000"
   ]
  }
 }

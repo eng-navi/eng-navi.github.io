@@ -91,6 +91,17 @@ def make(v):
             f"{rec}{watch}\n\n{tags}")
 
 
+def own_desc(title):
+    """out/yt_explain・out/yt_compile の .txt で、タイトル(A案・B案)が同じものの説明欄"""
+    import glob
+    for p in glob.glob(str(ROOT / "out" / "yt_explain" / "*.txt")) + glob.glob(str(ROOT / "out" / "yt_compile" / "*.txt")):
+        t = open(p, encoding="utf-8").read()
+        heads = re.findall(r"タイトル[^:\n]*:\n([^\n]+)", t)
+        if any(h.strip()[:25] == title.strip()[:25] for h in heads) and "説明欄:" in t:
+            return t.split("説明欄:\n", 1)[1].split("\n\nタグ", 1)[0].strip()
+    return None
+
+
 def main():
     import yt_api
     vids = json.loads((DIR / "videos.json").read_text())
@@ -119,7 +130,8 @@ def main():
             old = DIR / "backup" / f"{v['id']}.txt"
             if old.exists():
                 v = {**v, "description": old.read_text()}  # 再生リストのリンクは元の説明欄から
-            yt_api.update(v["id"], make(v), backup=not old.exists())
+            own = own_desc(v["title"])  # 私が作った動画(解説・まとめ)は、チャプターつきの専用の説明欄を使う
+            yt_api.update(v["id"], own or make(v), backup=not old.exists())
             ldone.append(v["id"]); LDONE.write_text(json.dumps(ldone, indent=1))
         print(f"横長 {len(todo)} 本を書きかえ(合計 {len(ldone)} 本)")
         return
