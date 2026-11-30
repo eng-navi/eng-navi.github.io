@@ -16,7 +16,7 @@
  },
  "theme_grammar_mix": {
   "matsu": "liberty",
-  "take": "scramble",
+  "take": "shortcuts",
   "ume": "torabit"
  },
  "theme_idiom": {
@@ -26,22 +26,22 @@
  },
  "theme_passive": {
   "matsu": "progrit",
-  "take": "shortcuts",
+  "take": "eureka",
   "ume": "speak"
  },
  "theme_prep_conj": {
   "matsu": "liberty",
-  "take": "scramble",
+  "take": "toeic_bunpo_1000",
   "ume": "torabit"
  },
  "theme_tense": {
   "matsu": "progrit",
-  "take": "eureka",
+  "take": "shortcuts",
   "ume": "studysapuri"
  },
  "theme_toeic_vocab": {
   "matsu": "liberty",
-  "take": "setphrase",
+  "take": "toeic_official_13",
   "ume": "speak"
  },
  "yt_explain_tense1": {

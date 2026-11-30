@@ -142,6 +142,15 @@ def shochikubai(book="grammar", topic="この動画の内容", seed=None, area="
 → {OSU}#speak"""
 
 
+# まとめ動画の「場面の一言」(動画の具体的な問題がないので、テーマに合わせて)
+MOMENTS = {"grammar": "文法の問題は、解き方がわかれば選べるようになります。\nでも、会話でとっさに正しい形を使うのは、また別の力です💡",
+           "idiom": "イディオムは、意味がわかれば問題では選べます。\nでも、会話でとっさに口から出すのは、また別の力です💡",
+           "toeic": "TOEICの問題は、形に慣れれば解けるようになります。\nでも、仕事の英語でとっさに使うのは、また別の力です💡",
+           "listening": "聞き取れるようになっても、\n同じ英語を自分の口で言えるかは、また別の力です💡",
+           "speaking": "フレーズは、意味がわかれば読めます。\nでも、会話でとっさに口から出すのは、また別の力です💡",
+           "vocab": "単語は、見てわかれば問題は解けます。\nでも、話すときに自分で使うのは、また別の力です💡"}
+
+
 # ---------- 説明欄のおすすめを「つながった文章」で(2026-11-30 ユーザー:宣伝セクションに見えないように) ----------
 UME_LEAD = {"speak": "解けるようになったら、次は声に出して使う番。", "nativecamp": "解けるようになったら、次は人と話して使う番。",
             "sankei": "解けるようになったら、次は人と話して使う番。", "torabit": "解けるようになったら、次は声に出して使う番。",
@@ -158,7 +167,7 @@ def flow(book="grammar", topic="この動画の内容", seed=None, area="default
     dl = deals()
     frm = f"https://eng-navi.github.io/osusume/?from={seed if seed.startswith('yt_') else 'yt_' + seed}"
     note = lambda x: x["note"].rstrip("。")
-    deal = lambda k: f"\n🎁 {dl[k]}" if k in dl and dl[k].split("(")[0] not in it[k]["note"] else ""
+    deal = lambda k: f"\n🎁 {dl[k]}" if k in dl and dl[k].split("(")[0].split("・")[0] not in it[k]["note"] else ""  # 説明と同じなら出さない
     rv = lambda x: f"\n迷っている人は、使ってみた感想もどうぞ👉 {x['review']}" if x.get("review") else ""
     url = lambda k, x: x.get("a8url") or x.get("amazon") or (frm + "#" + k)
     tname = t["name"].strip("『』")
@@ -193,11 +202,12 @@ def rewrite(path, book=None, topic=None):
     tb = ("idiom" if "idiom" in name else "toeic" if "toeic" in name else "listening" if "listening" in name else
           "speaking" if "eng_navi" in name else "grammar")
     # 2026-11-30〜:つながった文章(flow)にする。動画の場面がわからないまとめ動画は、テーマで一般的な一言から入る
-    moment = f"この動画の{topic}、問題では解けても、\n会話や本番でとっさに使うのは、また別の力です💡"
+    moment = MOMENTS.get(tb, MOMENTS["grammar"])
     block = flow(tb, topic, seed=seed, area=area, moment=moment)
     s = re.sub(r"\n\n固定コメント\(.*\Z", "\n", s, flags=re.S)  # 作り直すときは固定コメントも入れかえ
     s2 = re.sub(r"(🎁|🎯) [^\n]*\(PR\)\n.*?(?=\n\n▼|\n\nMusic|\Z)", lambda _: block, s, count=1, flags=re.S)
-    s2 = re.sub(r"[^\n]*また別の力です💡\n.*?※一部のリンクは広告\(PR\)です", lambda _: block, s2, count=1, flags=re.S)
+    # 前回の flow(場面の2行+おすすめ+PR)を丸ごと置きかえ。重なって残った行も消す
+    s2 = re.sub(r"(?:[^\n]+\n)*[^\n]*また別の力です💡\n.*?※一部のリンクは広告\(PR\)です", lambda _: block, s2, count=1, flags=re.S)
     if "🎯" not in s and "🎁" not in s and "広告(PR)" not in s:  # おすすめがまだない古い説明欄 → チャプターの前に入れる
         s2 = s.replace("\n▼ チャプター", "\n" + block + "\n\n▼ チャプター", 1)
     if "広告(PR)" not in s2:
