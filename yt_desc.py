@@ -65,16 +65,30 @@ def make_short(v):
             f"🎁 おすすめ(PR):{b[0]}/{a[0].split(':', 1)[-1]}/PROGRIT(英語コーチング)\n🔗 eng-navi.github.io/go\n\n{tags}")
 
 
+# 横長の動画:2026-11-30〜 yt_cta.flow(動画の一言 → 本 → アプリ → コーチング → ほかの選択肢、最大6つ・PR は最後に小さく)
+# シリーズごとの yt_cta の本の種類・相性(area)・場面の一言
+LONG = {"英語耳をつくるリスニング": ("listening", "listening", "聞き取れるようになっても、\n同じ英語を自分の口で言えるかは、また別の力です💡"),
+        "必勝パターン": ("toeic", "toeic", "解き方の型がわかれば、TOEICの問題は解けるようになります。\nでも、仕事の英語でとっさに使うのは、また別の力です💡"),
+        "英検準1級の英熟語": ("idiom", "default", "熟語は、意味がわかれば問題では選べます。\nでも、会話でとっさに口から出すのは、また別の力です💡"),
+        "よく使う英単語": ("speaking", "speaking", "聞いてわかる単語も、\n自分の口からとっさに出せるかは、また別の力です💡"),
+        "瞬間英作文": ("speaking", "speaking", "動画のスピードで言えたら、かなりの力です。\nあとは、相手のいる会話でとっさに出せるかが、次の段階です💡"),
+        "英検一級": ("vocab", "default", "聞き流しで覚えた単語も、\n読んだり話したりする中で使えるかは、また別の力です💡"),
+        "英検1級": ("vocab", "default", "聞き流しで覚えた単語も、\n読んだり話したりする中で使えるかは、また別の力です💡"),
+        "TOEIC": ("toeic", "toeic", "聞き流しで覚えた単語も、\n本番の問題や仕事の英語で使えるかは、また別の力です💡"),
+        "": ("listening", "listening", "聞き流しで耳が慣れてきたら、\n同じ英語を自分の口で言えるかが、次の段階です💡")}
+
+
 def make(v):
     if is_short(v):
         return make_short(v)
-    _, intro, book, app, tags = series_of(v["title"])
-    b, a = BOOKS[book], APPS[app]
+    import yt_cta
+    key, intro, _, _, tags = series_of(v["title"])
+    book, area, moment = LONG.get(key, LONG[""])
     m = re.search(r"(\*🍿 WATCH NEXT:\*.*?)(?=\n\s*\n?\*|\Z)", v.get("description", ""), re.S)
     watch = ("\n\n" + m.group(1).strip()) if m else ""
+    rec = yt_cta.flow(book, v["title"], seed="yt_long_" + v["id"], area=area, moment=moment)
     return (f"📚 この動画の英語は、無料のサイトで答え合わせ・音声つき復習ができます👇\n{SITE}\n\n{intro}\n\n"
-            f"🎁 あわせておすすめ(PR)\n📗 本:{b[0]}\n{b[1]}\n{b[2]}\n\n{a[0]}\n{a[1]}\n→ {OSU}#{a[2]}\n\n"
-            f"{BIG[0]}\n{BIG[1]}\n→ {OSU}#{BIG[2]}{watch}\n\n{tags}")
+            f"{rec}{watch}\n\n{tags}")
 
 
 def main():
@@ -92,6 +106,22 @@ def main():
                 v = {**v, "description": old.read_text()}  # 再生リストのリンクは元の説明欄から拾う
             yt_api.update(vid, make(v), backup=False)
         print(f"作り直し {len(done)} 本")
+        return
+    if sys.argv[1] == "long":  # 横長の動画を全部、新しい型に(済みのものも)。前の説明欄は backup/
+        import re as _re
+        def sec(d):
+            m_ = _re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+            return int(m_[1] or 0) * 3600 + int(m_[2] or 0) * 60 + int(m_[3] or 0) if m_ else 0
+        LDONE = DIR / "long_done.json"
+        ldone = json.loads(LDONE.read_text()) if LDONE.exists() else []
+        todo = [v for v in vids if sec(v["duration"]) > 180 and v["id"] not in ldone][: int(sys.argv[2]) if len(sys.argv) > 2 else 999]
+        for v in todo:
+            old = DIR / "backup" / f"{v['id']}.txt"
+            if old.exists():
+                v = {**v, "description": old.read_text()}  # 再生リストのリンクは元の説明欄から
+            yt_api.update(v["id"], make(v), backup=not old.exists())
+            ldone.append(v["id"]); LDONE.write_text(json.dumps(ldone, indent=1))
+        print(f"横長 {len(todo)} 本を書きかえ(合計 {len(ldone)} 本)")
         return
     n = int(sys.argv[2])
     for v in [v for v in vids if v["id"] not in done][:n]:

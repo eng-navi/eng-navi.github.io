@@ -44,6 +44,7 @@ const ITEMS = {
   speak: { review: "https://note.com/english__nonono/n/n99960bcd7af3", reviewText: "600分使ってみた体験記(note)", name: "スピーク(AI英会話アプリ)", note: "AIを相手に、声に出して英会話の練習。24時間・予約なしで、1日5分から", ...A8("45KI4S+B1PKVM+5PZU+5YRHE", "www10") },
   torabit: { name: "TORAbit(トラビット)", note: "シャドーイングと瞬間英作文を、AIの採点つきで1日5分から", ...A8("3ZI1Y9+3LSK76+3N0O+TS3OI", "www11") },
   yumekana: { name: "夢カナ留学", note: "ワーホリ・留学の無料カウンセリング(18〜30歳が対象)", ...A8("3Z2Q3B+AL1HHE+4Q46+5YJRM", "www19") },
+  qqenglish: { name: "QQ English(カランメソッド)", note: "カランメソッドの正式認定校。質問にすぐ英語で答えるくり返しで、話す・聞く力を一気に伸ばす", ...A8("3BDOYJ+662QYQ+4HHM+614CY", "www12") },
   nativecamp: { name: "ネイティブキャンプ(オンライン英会話)", note: "予約なしで、話したいときにすぐレッスン。7日間無料で試せます", ...A8("3BDOYJ+6NCBIA+35VG+64JTE", "www13") },
   sankei: { name: "産経オンライン英会話Plus", note: "日本人講師も選べる。無料体験レッスン4回つき", ...A8("3H3U53+6W9TKY+2TV8+HWXLE", "www15") },
   audible: { name: "Audible(オーディオブック)", note: "洋書の朗読を聞き流して、英語の耳をつくる。30日間無料体験", ...A8("4B1K5S+AJUM9U+5TB0+5YRHE", "www10") },

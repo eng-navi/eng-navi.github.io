@@ -159,10 +159,10 @@ EXTRA_LEAD = {"yumekana": "✈️ 留学やワーホリも考えている人に"
               "nativecamp": "💬 予約なしで、すぐ人と話したい人に", "sankei": "💬 日本人の先生にも教わりたい人に",
               "studysapuri": "📱 TOEICをパート別に対策したい人に", "torabit": "🗣️ シャドーイングを、採点つきで続けたい人に",
               "speak": "📱 AI相手に、気軽に話す練習をしたい人に", "liberty": "🎯 TOEIC・TOEFLのハイスコアを目指す人に",
-              "progrit": "🏃 最短で結果を出したい人に"}
-EXTRA = {"default": ["yumekana", "audible", "nativecamp", "sankei", "studysapuri", "torabit", "speak"],
-         "listening": ["audible", "yumekana", "speak", "nativecamp", "studysapuri"],
-         "speaking": ["nativecamp", "sankei", "yumekana", "audible", "torabit", "speak"],
+              "progrit": "🏃 最短で結果を出したい人に", "qqenglish": "💬 カランメソッドで、話す量を一気に増やしたい人に"}
+EXTRA = {"default": ["qqenglish", "yumekana", "audible", "nativecamp", "sankei", "studysapuri", "torabit", "speak"],
+         "listening": ["audible", "qqenglish", "yumekana", "speak", "nativecamp", "studysapuri"],
+         "speaking": ["qqenglish", "nativecamp", "sankei", "yumekana", "audible", "torabit", "speak"],
          "toeic": ["studysapuri", "audible", "liberty", "yumekana", "torabit"]}
 
 
@@ -187,9 +187,16 @@ def extras(seed, used, area, book):
 
 
 # ---------- 説明欄のおすすめを「つながった文章」で(2026-11-30 ユーザー:宣伝セクションに見えないように) ----------
-UME_LEAD = {"speak": "解けるようになったら、次は声に出して使う番。", "nativecamp": "解けるようになったら、次は人と話して使う番。",
-            "sankei": "解けるようになったら、次は人と話して使う番。", "torabit": "解けるようになったら、次は声に出して使う番。",
-            "studysapuri": "スキマ時間にも少しずつ続けたいなら、", "audible": "耳から英語に慣れておきたいなら、"}
+UME_LEAD = {"speak": "次は声に出して使う番。", "nativecamp": "次は人と話して使う番。", "sankei": "次は人と話して使う番。",
+            "torabit": "次は声に出して使う番。", "qqenglish": "次は人と話して使う番。"}
+UME_FREE = {"studysapuri": "スキマ時間にも少しずつ続けたいなら、", "audible": "耳から英語に慣れておきたいなら、"}
+# 動画の種類ごとのつなぎ(文法の問題・リスニング・単語…で言い方を変える)
+TAKE_LEAD = {"grammar": "まずは、問題で確実に点を取れるようにしたい人に。", "toeic": "まずは、問題で確実に点を取れるようにしたい人に。",
+             "listening": "まずは、聞いた英語を本でも確かめたい人に。", "vocab": "まずは、単語をまとめて固めたい人に。",
+             "idiom": "まずは、熟語を例文ごと覚えたい人に。", "speaking": "まずは、言いたい形を口にしみこませたい人に。",
+             "reading": "まずは、読み方の型を身につけたい人に。"}
+AFTER = {"grammar": "解けるようになったら、", "toeic": "解けるようになったら、", "listening": "聞き取れるようになったら、",
+         "vocab": "覚えたら、", "idiom": "覚えたら、", "speaking": "形が身についたら、", "reading": "読めるようになったら、"}
 
 
 def extra_block(seed, d, area, book, it, url, rv, deal):
@@ -220,9 +227,9 @@ def flow(book="grammar", topic="この動画の内容", seed=None, area="default
     rv = lambda x: f"\n迷っている人は、使ってみた感想もどうぞ👉 {x['review']}" if x.get("review") else ""
     url = lambda k, x: x.get("a8url") or x.get("amazon") or (frm + "#" + k)
     tname = t["name"].strip("『』")
-    lead_u = UME_LEAD.get(d["ume"], "スキマ時間にも続けたいなら、")
+    lead_u = UME_FREE.get(d["ume"]) or (AFTER.get(book, "使えるようになったら、") + UME_LEAD.get(d["ume"], "次は声に出して使う番。"))
     out = (f"{moment.strip()}\n\n" if moment else "") + (
-        f"📗 まずは、問題で確実に点を取れるようにしたい人に。\n『{tname}』は、{note(t)}。\n{t.get('amazon') or url(d['take'], t)}{rv(t)}\n\n"
+        f"📗 {TAKE_LEAD.get(book, TAKE_LEAD['grammar'])}\n『{tname}』は、{note(t)}。\n{t.get('amazon') or url(d['take'], t)}{rv(t)}\n\n"
         f"🗣️ {lead_u}\n{u['name']}は、{note(u)}。{deal(d['ume'])}\n{url(d['ume'], u)}{rv(u)}\n\n"
         f"🏃 ひとりだと続かない、試験まで時間がない、という人は、\n{m['name']}も選択肢です。{note(m)}。{deal(d['matsu'])}\n{url(d['matsu'], m)}{rv(m)}\n\n"
         + extra_block(seed, d, area, book, it, url, rv, deal) +

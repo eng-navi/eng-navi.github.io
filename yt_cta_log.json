@@ -24,8 +24,8 @@
   "take": "kikufure",
   "ume": "torabit",
   "extra": [
+   "qqenglish",
    "speak",
-   "nativecamp",
    "toeic_seisen_l2"
   ]
  },
@@ -34,8 +34,8 @@
   "take": "shortcuts",
   "ume": "torabit",
   "extra": [
-   "sankei",
    "yumekana",
+   "nativecamp",
    "scramble"
   ]
  },
@@ -44,8 +44,8 @@
   "take": "setphrase",
   "ume": "nativecamp",
   "extra": [
-   "torabit",
    "audible",
+   "sankei",
    "idiomatic"
   ]
  },
@@ -84,8 +84,8 @@
   "take": "toeic_official_13",
   "ume": "speak",
   "extra": [
-   "yumekana",
    "torabit",
+   "yumekana",
    "kikufure"
   ]
  },
@@ -94,8 +94,8 @@
   "take": "eureka",
   "ume": "sankei",
   "extra": [
-   "speak",
    "nativecamp",
+   "torabit",
    "scramble"
   ]
  },
@@ -107,6 +107,26 @@
    "nativecamp",
    "sankei",
    "shortcuts"
+  ]
+ },
+ "yt_long_X_-8MeZ5-Wg": {
+  "matsu": "liberty",
+  "take": "kikufure",
+  "ume": "torabit",
+  "extra": [
+   "qqenglish",
+   "speak",
+   "toeic_official_13"
+  ]
+ },
+ "yt_long_An68yJqgE9U": {
+  "matsu": "progrit",
+  "take": "pinnacle",
+  "ume": "nativecamp",
+  "extra": [
+   "qqenglish",
+   "sankei",
+   "oversight"
   ]
  }
 }
