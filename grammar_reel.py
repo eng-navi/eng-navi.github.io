@@ -366,6 +366,7 @@ TRACKS = [
     dict(file="days_off.mp3", drop=85.3, credit="Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)"),
     dict(file="jasmine.mp3", drop=27.7, credit="Music: Jasmine / 92elm — Music from #Uppbeat (free for Creators!)"),
 ]
+FRAME_FILTER = None  # 書き出す前に1コマずつかける処理(耳トレの色の統一など)
 JA_TEMPO = 1.45  # 日本語ナレーションの速さ(2026-11-28 ユーザー「この速さで」→ 全アカウント共通。v3 は速さ設定がないため atempo)
 
 
@@ -664,7 +665,9 @@ def render(no, lesson_no=None, out=None):
             gauge(frame, T, theme, t / dur, dur - t)
         if any(a <= tg < b for a, b in speak):
             speaking_pill(frame, T, theme, tg)
-        frame.convert("RGB").save(p.stdin, "JPEG", quality=92)
+        frame = frame.convert("RGB")
+        if FRAME_FILTER: frame = FRAME_FILTER(frame)
+        frame.save(p.stdin, "JPEG", quality=92)
     p.stdin.close(); p.wait()
     wav.unlink()
     import json

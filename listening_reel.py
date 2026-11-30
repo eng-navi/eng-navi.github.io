@@ -370,6 +370,23 @@ def set_color(name):
     BLUE = c
     LIGHT = tuple(int(255 - (255 - v) * 0.12) for v in c)
     sr.BLUE = c
+    # 部品の中に直接書かれた青(うすい青の地・札など)も、1コマずつ同じ色の系統に置きかえる(2026-11-30 ユーザー:青が混ざってチカチカ)
+    gr.FRAME_FILTER = None if name == "blue" else recolor(c)
+
+
+def recolor(c):
+    """青い色合い(色相 200〜255°)の画素だけ、色相を c に合わせる。明るさ・あざやかさはそのまま → 濃い/中/うすいの3段階が同じ色の系統になる"""
+    import colorsys
+    import numpy as np
+    th = int(colorsys.rgb_to_hsv(*[v / 255 for v in c])[0] * 255)
+
+    def f(im):
+        hsv = np.array(im.convert("HSV"))
+        h, sat = hsv[..., 0], hsv[..., 1]
+        m = (h >= 140) & (h <= 182) & (sat > 10)
+        hsv[..., 0] = np.where(m, th, h)
+        return Image.fromarray(hsv, "HSV").convert("RGB")
+    return f
 
 
 def _wrapw(text, f, maxw):
