@@ -408,6 +408,54 @@ QS.update({
 })
 
 
+# ---------- 12/3 分(No.14 緑・15 オレンジ・16 青) ----------
+QS.update({
+    14: dict(type="dialog", color="green", part="英検リスニング|理由を聞く問題",
+             intro="会話を聞いて、男性が早く来た理由を、えらんでね。",
+             dialog=[("f", "女性", "Kenji, you're early today. Practice doesn't start until four."),
+                     ("us_m2", "男性", "I know. Coach asked me to help set up the new nets."),
+                     ("f", "女性", "That's nice of you. I'll bring some drinks later.")],
+             qv="uk_m", question="Why did the man come early?",
+             opts=["To buy some drinks", "To practice alone", "To meet the woman", "To help prepare the nets"], ans=3,
+             ans_say="新しいネットの準備を、手伝うため、です。",
+             point_head=("理由は", "*頼まれたこと* を聞く"), point_line=1,
+             point=[("ja", "理由は、男性の返事にあります。"), ("us_m2", "Coach asked me to help set up the new nets."), ("ja", "コーチに、*ネットの準備を手伝って*、と頼まれた、と言っています。")],
+             trap_head=("飲み物は", "*女性の予定*"),
+             trap=[("ja", "エーの飲み物は、女性が、あとで持ってくる、と言っただけ。*男性の理由ではありません*。")],
+             app=dict(dialog=[("uk_f", "女性", "Why are you taking the stairs? The elevator is right there."),
+                              ("au_m", "男性", "My doctor told me to walk more every day.")],
+                      qv="us_f2", question="Why is the man using the stairs?",
+                      opts=["The elevator is broken", "He wants more exercise", "He is in a hurry", "He works on the first floor"], ans=1)),
+    15: dict(type="dialog", color="orange", part="TOEIC Part 4|お知らせ",
+             intro="お知らせを聞いて、聞き手が受けられるものを、えらんでね。",
+             dialog=[("uk_m", "話し手", "Good morning, shoppers. Our café on the third floor is closed today for repairs."),
+                     ("uk_m", "話し手", "However, free coffee is available at the information desk on the first floor."),
+                     ("uk_m", "話し手", "We apologize for any inconvenience.")],
+             qv="f", question="What are listeners offered?",
+             opts=["A discount at the café", "Free coffee", "A map of the store", "Free parking"], ans=1,
+             ans_say="無料のコーヒー、です。",
+             point_head=("However のあとに", "*大事な情報*"), point_line=1,
+             point=[("ja", "お知らせは、ハウエバーのあとが大事。"), ("uk_m", "free coffee is available at the information desk"), ("ja", "と、*無料のコーヒー*がもらえる、と言っています。")],
+             trap_head=("カフェだから", "*割引*?"),
+             trap=[("ja", "エーは、カフェ、という言葉からの連想のワナ。カフェは、今日は*閉まって*います。")],
+             app=dict(dialog=[("us_f2", "話し手", "Attention, passengers. The ten fifteen train to Hilltown will leave from platform four instead of platform two."),
+                              ("us_f2", "話し手", "Please check the signs before boarding.")],
+                      qv="uk_m", question="What has changed?",
+                      opts=["The departure time", "The platform", "The destination", "The ticket price"], ans=1)),
+    16: dict(part="TOEIC Part 2|Where の質問", color="blue",
+             q=("au_m", "Where can I find extra paper for the printer?"),
+             opts=[("It's very expensive.", "とても高いです。"), ("Yes, I printed it this morning.", "はい、今朝印刷しました。"),
+                   ("In the cabinet next to the door.", "ドアの横の棚の中です。")], ans=2, ov="uk_f",
+             q_ja_rows=["プリンター用の予備の紙は、", "どこにありますか。"], ja_say="ドアの横の、棚の中です。",
+             point=[("ja", "質問は、"), ("au_m", "Where"), ("ja", "。どこ、と聞かれたら、*場所*で答えます。"), ("uk_f", "In the cabinet next to the door."), ("ja", "が、*場所そのもの*です。")],
+             point_head=("Where には", "*場所* で答える"),
+             trap=[("ja", "エーは、値段の答え。ビーは、"), ("uk_f", "Yes"), ("ja", "で答えている上に、"), ("uk_f", "printed"), ("ja", "は、プリンターに*似た音*のワナです。")],
+             trap_head=("(A)(B) は", "*ひっかけ*"),
+             app=dict(q=("f", "Where is the nearest bus stop?"), ov="uk_m",
+                      opts=["Every ten minutes.", "Just around the corner.", "I'll take a taxi, thanks."], ans=1)),
+})
+
+
 COLORS = {"blue": (46, 98, 232), "green": (30, 150, 90), "orange": (226, 116, 28)}
 
 

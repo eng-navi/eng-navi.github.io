@@ -476,6 +476,105 @@ Why don't we 〜? は「〜しませんか」という提案。賛成して理�
 
 📝 語句
 locked かぎがかかった / cleaning staff 清掃スタッフ / Why don't we 〜? 〜しませんか"""),
+    14: dict(caption="""練習より早く来た男性、その理由は?🎧 英検リスニング
+理由は「頼まれたこと」を聞き取る。相手の予定を答えにしてしまうワナも解説します。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#英検 #英検リスニング #英検2級 #英語耳 #リスニング練習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (D)
+
+🇺🇸 W: Kenji, you're early today. Practice doesn't start until four.
+ケンジ、今日は早いね。練習は4時からだよ。
+🇺🇸 M: I know. Coach asked me to help set up the new nets.
+わかってる。コーチに新しいネットの準備を手伝ってって頼まれたんだ。
+🇺🇸 W: That's nice of you. I'll bring some drinks later.
+えらいね。あとで飲み物を持ってくるね。
+Q: Why did the man come early?
+(A) To buy some drinks 飲み物を買うため
+(B) To practice alone ひとりで練習するため
+(C) To meet the woman 女性に会うため
+(D) To help prepare the nets ネットの準備を手伝うため
+
+━━ 解説 ━━
+「コーチにネットの準備を手伝ってと頼まれた」→ (D)。set up が prepare に言いかえられている。
+(A) は女性の予定(あとで飲み物を持ってくる)を使ったワナ。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇬🇧 W: Why are you taking the stairs? The elevator is right there.
+🇦🇺 M: My doctor told me to walk more every day.
+Q: Why is the man using the stairs?
+(A) The elevator is broken (B) He wants more exercise (C) He is in a hurry (D) He works on the first floor
+「医者に、毎日もっと歩くように言われた」→ 運動のため (B)。
+
+📝 語句
+set up 準備する / prepare 準備する / take the stairs 階段を使う / exercise 運動"""),
+    15: dict(caption="""カフェが休みの日、何がもらえる?🎧 TOEIC Part 4
+お知らせは However のあとに大事な情報が来る。「カフェ=割引」という連想のワナを解説します。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#TOEIC #Part4 #TOEICリスニング #英語耳 #英語学習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇬🇧 Good morning, shoppers. Our café on the third floor is closed today for repairs.
+お客様、おはようございます。3階のカフェは、本日修理のため休業しております。
+However, free coffee is available at the information desk on the first floor.
+ただ、1階の案内所で無料のコーヒーをお配りしています。
+We apologize for any inconvenience.
+ご迷惑をおかけして申し訳ありません。
+Q: What are listeners offered?
+(A) A discount at the café カフェの割引
+(B) Free coffee 無料のコーヒー
+(C) A map of the store 店内の地図
+(D) Free parking 無料の駐車場
+
+━━ 解説 ━━
+However のあとの free coffee is available → (B)。
+(A) は café からの連想のワナ。カフェは今日は休み。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇺🇸 Attention, passengers. The ten fifteen train to Hilltown will leave from platform four instead of platform two. Please check the signs before boarding.
+Q: What has changed?
+(A) The departure time (B) The platform (C) The destination (D) The ticket price
+instead of platform two =「2番線ではなく4番線から」→ ホームが変わった (B)。時刻(10:15)は変わっていない。
+
+📝 語句
+repairs 修理 / available 利用できる / inconvenience 不便 / instead of 〜の代わりに / boarding 乗車"""),
+    16: dict(caption="""Where で聞かれて、Yes で答えていい?🎧 TOEIC Part 2
+Where には場所で答える。printer と printed の似た音のワナもあわせて解説。最後に応用問題も。
+答えはコメントで(A)(B)(C)👇
+
+#TOEIC #Part2 #TOEICリスニング #英語学習 #リスニング
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (C)
+
+🇦🇺 Where can I find extra paper for the printer?
+プリンター用の予備の紙は、どこにありますか。
+(A) It's very expensive. とても高いです。
+(B) Yes, I printed it this morning. はい、今朝印刷しました。
+(C) In the cabinet next to the door. ドアの横の棚の中です。
+
+━━ 解説 ━━
+Where には場所で答える → (C)。
+(A) は値段の答え。(B) は Yes で答えていて、printed は printer に似た音のワナ。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇺🇸 Where is the nearest bus stop?
+いちばん近いバス停はどこですか。
+(A) Every ten minutes. 10分おきです。
+(B) Just around the corner. 角を曲がってすぐです。
+(C) I'll take a taxi, thanks. タクシーに乗ります、ありがとう。
+around the corner =「角を曲がったところ」という場所 → (B)。(A) は頻度の答え。
+
+📝 語句
+extra 予備の / cabinet 棚、戸棚 / around the corner 角を曲がってすぐ"""),
 })
 
 
