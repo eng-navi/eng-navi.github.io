@@ -284,6 +284,66 @@ Call me when you arrive at the station.
 📝 動画の英文
 When I got home, my dog was sleeping on the sofa.
 家に帰ったとき、うちの犬はソファで眠っていた。"""),
+    13: dict(caption="""is のあとの to、「〜へ」と訳してない?🔍
+is のうしろの to 〜 は「〜すること」。夢や計画の中身を言う形と、カタマリの中の V′・O′ をやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #不定詞 #中学英語 #英語やり直し #大人の英語学習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+His plan is to study abroad next year.
+彼の計画は、来年留学することだ。
+
+━━ 解説 ━━
+① His plan is のうしろの to study 〜 が C「〜すること」。
+② 計画の中身=来年留学すること。
+
+✗ 2 は to を「〜するために」と読んだワナ。is のすぐあとの to は「〜すること」。
+
+📝 動画の英文
+My dream is to open a small café.
+わたしの夢は、小さなカフェを開くことだ。"""),
+    14: dict(caption="""文のうしろの to、なんのため?🔍
+文ができあがったあとの to 〜 は「〜するために」。目的を説明する形と、中の V′・O′ をやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #不定詞 #中学英語 #英語やり直し #英語学習
+
+Music: Jasmine / 92elm — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 2
+She went to the library to return a book.
+彼女は、本を返すために図書館へ行った。
+
+━━ 解説 ━━
+① She went to the library で文はできあがっている。
+② そのあとの to return a book は「本を返すために」(目的の M)。
+
+✗ 1 は to return を図書館の説明とつなげたワナ。
+
+📝 動画の英文
+I got up early to catch the first train.
+始発電車に乗るために、早く起きた。"""),
+    15: dict(caption="""at のうしろの -ing、「〜している」と訳してない?🔍
+前置詞のうしろの -ing は「〜すること」。good at 〜ing / interested in 〜ing の形をやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #動名詞 #中学英語 #英語やり直し #大人の英語学習
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+He is interested in learning Korean.
+彼は、韓国語を学ぶことに興味がある。
+
+━━ 解説 ━━
+① be interested in 〜 =「〜に興味がある」。
+② 前置詞 in のうしろの learning は「学ぶこと」(動名詞)。
+
+✗ 2 は learning を「学んでいる」、interested を「おもしろい」と読んだワナ。
+
+📝 動画の英文
+She is good at drawing animals.
+彼女は、動物を描くことがじょうずだ。"""),
 })
 
 
