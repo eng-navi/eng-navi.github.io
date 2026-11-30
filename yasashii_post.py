@@ -224,6 +224,66 @@ I wonder if it will rain tomorrow.
 📝 動画の英文
 My sister asked me if I could help her.
 姉は私に、手伝ってくれるかどうかたずねた。"""),
+    10: dict(caption="""この who、「だれ?」と訳してない?🔍
+名詞のすぐあとの who は「どんな人か」の説明。長い主語の中の S′・V′ と、文の動詞 is の見つけ方をやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #関係代名詞 #中学英語 #英語やり直し #大人の英語学習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 2
+The girl who is singing is my cousin.
+歌っている女の子は、わたしのいとこだ。
+
+━━ 解説 ━━
+① The girl のすぐあとの who is singing は「どんな女の子か」の説明。
+② 文の動詞は2つ目の is。The girl から singing までが S。
+
+✗ 1 は who is singing を文の動詞とつなげたワナ。名詞のあとの who は、その名詞の説明。
+
+📝 動画の英文
+The man who lives next door is a doctor.
+となりに住んでいる男性は、お医者さんだ。"""),
+    11: dict(caption="""この that、「あれ」と訳してない?🔍
+think や say のうしろの that は「〜ということ」。思った内容のカタマリ(O)と、中の S′・V′・C′ をやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #英文法 #中学英語 #英語やり直し #英語学習
+
+Music: Jasmine / 92elm — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+She said that the meeting was canceled.
+彼女は、会議が中止になったと言った。
+
+━━ 解説 ━━
+① said(言った)のうしろの that 〜 が O「〜ということ」。
+② カタマリの中は the meeting が S′、was canceled が V′(中止された)。
+
+✗ 2 は that を「あの」と読んだワナ。動詞のすぐあとの that のうしろに SV が来たら「〜ということ」。
+
+📝 動画の英文
+I think that this book is too difficult for beginners.
+この本は、初心者にはむずかしすぎると思う。"""),
+    12: dict(caption="""この when、「いつ?」と訳してない?🔍
+文頭の When 〜, は「〜したとき」という文の飾り(M)。カンマのあとの本当の主語と動詞を見つけるコツをやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #接続詞 #中学英語 #英語やり直し #大人の英語学習
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 2
+Call me when you arrive at the station.
+駅に着いたら、わたしに電話して。
+
+━━ 解説 ━━
+① Call me(電話して)のあとの when 〜 は「〜したとき」という飾り(M)。
+② 「いつ着くか」と訳すのは、know や tell の目的語になっているとき。
+
+✗ 1 は when を「いつ〜か」と読んだワナ。
+
+📝 動画の英文
+When I got home, my dog was sleeping on the sofa.
+家に帰ったとき、うちの犬はソファで眠っていた。"""),
 })
 
 

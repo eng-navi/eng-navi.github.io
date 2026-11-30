@@ -257,6 +257,48 @@ sr.DISP.update({"ハウ": "how", "ソルブド": "solved", "ザ・プロブレ�
                 "アイ": "I", "クッド・ヘルプ": "could help", "ハー": "her"})
 
 
+# ---------- 12/2 分(No.10〜12) ----------
+LESSONS += [
+    dict(no=10, theme="主語を説明する who(関係代名詞)", hook=("この who、", "だれ?"),
+         en="The man who lives next door is a doctor.",
+         lines=[[("The man", "S"), (" (who", "S|S'"), (" lives", "S|V'")], [(" next door)", "S|M'")], [("is", "V"), (" a doctor.", "C")]],
+         labels={"S": "S(となりに住む男性)"},
+         steps=[("01", "動詞", "文の動詞は", "*is*", {"S", "V", "C"}, "動詞は、リブズと、イズ。文の動詞は、*イズ*。その手前までが、長い*主語*です。"),
+                ("02", "who", "man のうしろの who は", "*どんな人か*", {"S", "V", "C"}, "ザ・マンのすぐあとのフーは、*どんな男性か*の説明。となりに住んでいる男性、です。"),
+                ("03", "中", "カタマリの中も", "*S′ V′ M′*", {"S", "V", "C", "in:S"}, "カタマリの中は、フーが小さな主語、リブズが動詞、ネクスト・ドアが修飾。となりに住む男性は、*お医者さん*です。")],
+         ja=["*となりに住んでいる*男性は、", "お医者さんだ。"],
+         ja_say="となりに住んでいる男性は、お医者さんだ。",
+         q=dict(en=["The girl who is singing", "is my cousin."],
+                chs=[["その女の子は歌っていて、", "わたしのいとこでもある"], ["歌っている女の子は、", "わたしのいとこだ"]], answer=2)),
+    dict(no=11, theme="think のうしろの that(〜ということ)", hook=("この that、", "あれ?"),
+         en="I think that this book is too difficult for beginners.",
+         lines=[[("I", "S"), (" think", "V")], [("(that", "O|"), (" this book", "O|S'"), (" is", "O|V'")], [(" too difficult", "O|C'"), (" for beginners)", "O|M'")]],
+         labels={"O": "O(〜ということ)"},
+         steps=[("01", "SV", "まずは", "*I think*", {"S", "V"}, "まず、アイ・シンク。わたしは、思う。何を思うのかが、うしろに来ます。"),
+                ("02", "that", "think のうしろの that は", "*〜ということ*", {"S", "V", "O"}, "シンクのうしろのザットは、*あれ*ではなく、*ということ*。思った内容のカタマリで、*目的語*です。"),
+                ("03", "中", "カタマリの中も", "*S′ V′ C′*", {"S", "V", "O", "in:O"}, "カタマリの中は、ディス・ブックが小さな主語、イズが動詞、トゥー・ディフィカルトが補語。初心者には、*むずかしすぎる*。")],
+         ja=["この本は、初心者には", "*むずかしすぎる*と思う。"],
+         ja_say="この本は、初心者には、むずかしすぎると思う。",
+         q=dict(en=["She said that the meeting", "was canceled."],
+                chs=[["彼女は、会議が中止に", "なったと言った"], ["彼女はあの会議を言って、", "中止にした"]], answer=1)),
+    dict(no=12, theme="when のカタマリ(〜したとき)は飾り", hook=("この when、", "いつ?"),
+         en="When I got home, my dog was sleeping on the sofa.",
+         lines=[[("[When", "M|"), (" I", "M|S'"), (" got", "M|V'"), (" home],", "M|M'")], [("my dog", "S"), (" was sleeping", "V")], [(" on the sofa.", "X")]],
+         labels={"M": "M(〜したとき)", "X": "M(ソファの上で)"},
+         steps=[("01", "when", "文頭の When は", "*〜したとき*", {"M"}, "いちばん最初のウェン。ここは、*いつ?*ではなく、*したとき*。カンマまでが、文の飾りです。"),
+                ("02", "SV", "カンマのあとが", "*本当の主語と動詞*", {"M", "S", "V", "X"}, "カンマのあとの、マイ・ドッグが主語、ワズ・スリーピングが動詞。犬は、*眠っていた*。"),
+                ("03", "中", "カタマリの中も", "*S′ V′ M′*", {"M", "S", "V", "X", "in:M"}, "カタマリの中は、アイが小さな主語、ガットが動詞、ホームが修飾。*家に着いたとき*、です。")],
+         ja=["*家に帰ったとき*、", "うちの犬はソファで眠っていた。"],
+         ja_say="家に帰ったとき、うちの犬は、ソファで眠っていた。",
+         q=dict(en=["Call me when you arrive", "at the station."],
+                chs=[["いつ駅に着くのか、", "わたしに電話して"], ["駅に着いたら、", "わたしに電話して"]], answer=2)),
+]
+sr.DISP.update({"リブズ": "lives", "イズ": "is", "ザ・マン": "The man", "フー": "who", "ネクスト・ドア": "next door",
+                "アイ・シンク": "I think", "シンク": "think", "ザット": "that", "ディス・ブック": "this book", "トゥー・ディフィカルト": "too difficult",
+                "ウェン": "When", "マイ・ドッグ": "my dog", "ワズ・スリーピング": "was sleeping", "ガット": "got", "ホーム": "home"})
+
+
+
 def render(no):
     L = next(x for x in LESSONS if x["no"] == no)
     sys.modules["grammar_lessons"] = types.SimpleNamespace(LESSONS=[L])
