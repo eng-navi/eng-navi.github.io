@@ -360,6 +360,54 @@ def build(L):
 
 
 # ---------- 会話型(英検・TOEIC Part 3/4)。2026-11-29 ----------
+# ---------- 12/2 分(No.11 緑・12 オレンジ・13 青) ----------
+QS.update({
+    11: dict(type="dialog", color="green", part="英検リスニング|次の行動を聞く問題",
+             intro="会話を聞いて、女性がこのあとすることを、えらんでね。",
+             dialog=[("uk_f", "女性", "Dad, can you drive me to the station? My bike has a flat tire."),
+                     ("au_m", "男性", "Sorry, I'm waiting for a delivery until noon. How about taking the bus?"),
+                     ("uk_f", "女性", "The bus is too slow. I'll ask Mom when she gets back from the store.")],
+             qv="us_m2", question="What will the woman probably do?",
+             opts=["Fix her bike", "Take the bus", "Ask her mother for a ride", "Wait for a delivery"], ans=2,
+             ans_say="お母さんに、送ってもらうよう頼む、です。",
+             point_head=("次の行動は", "*最後の発言* に"), point_line=2,
+             point=[("ja", "このあとすることは、*最後の発言*に出てきます。"), ("uk_f", "I'll ask Mom when she gets back."), ("ja", "お母さんが帰ってきたら、*頼んでみる*、と言っています。")],
+             trap_head=("すすめられた", "*バス* はワナ"),
+             trap=[("ja", "ビーのバスは、お父さんが*すすめた*だけ。女性は、"), ("uk_f", "The bus is too slow."), ("ja", "と、*断って*います。")],
+             app=dict(dialog=[("m", "男性", "I left my umbrella at the office, and it's going to rain this evening."),
+                              ("us_f2", "女性", "You can borrow mine. I'm staying home tonight anyway.")],
+                      qv="uk_m", question="What will the man probably do?",
+                      opts=["Go back to the office", "Buy a new umbrella", "Use the woman's umbrella", "Stay home tonight"], ans=2)),
+    12: dict(type="dialog", color="orange", part="TOEIC Part 3|場所を聞く問題",
+             intro="ふたりの話を聞いて、どこにいるかを、えらんでね。",
+             dialog=[("us_m2", "男性", "Hi, I'd like to return these shoes. They're a size too small."),
+                     ("f", "女性", "I'm sorry about that. Would you like to exchange them for a larger pair?"),
+                     ("us_m2", "男性", "Yes, please. And could you check if you have them in black?")],
+             qv="uk_f", question="Where most likely are the speakers?",
+             opts=["At a shoe store", "At a post office", "At a sports stadium", "At a hotel front desk"], ans=0,
+             ans_say="くつ屋さん、です。",
+             point_head=("場所は", "*キーワード* を集める"), point_line=0,
+             point=[("ja", "場所の問題は、*キーワード*を集めます。"), ("us_m2", "return these shoes"), ("ja", "、サイズ、交換。*くつ*を返しに来たお店、つまり*くつ屋さん*です。")],
+             trap_head=("返品だから", "*郵便局*?"),
+             trap=[("ja", "ビーの郵便局は、*返す*、という言葉からの連想のワナ。なにかを送る話は、出てきません。")],
+             app=dict(dialog=[("uk_m", "男性", "Your room is on the fifth floor, and breakfast is served from seven."),
+                              ("f", "女性", "Thank you. Could I also get a late checkout tomorrow?")],
+                      qv="au_m", question="Where most likely is the conversation taking place?",
+                      opts=["At a restaurant", "At a hotel", "At an airport", "At a bank"], ans=1)),
+    13: dict(part="TOEIC Part 2|Why の質問", color="blue",
+             q=("uk_m", "Why is the meeting room locked?"),
+             opts=[("The cleaning staff is inside.", "清掃スタッフが中にいます。"), ("At two thirty.", "2時半です。"),
+                   ("Yes, I'll meet them there.", "はい、そこで彼らに会います。")], ans=0, ov="us_f2",
+             q_ja_rows=["会議室は、", "なぜかぎがかかっているのですか。"], ja_say="清掃スタッフが、中にいるからです。",
+             point=[("ja", "質問は、"), ("uk_m", "Why"), ("ja", "。理由を聞かれても、ビコーズで始まるとは限りません。"), ("us_f2", "The cleaning staff is inside."), ("ja", "は、*理由そのもの*を答えています。")],
+             point_head=("Why には", "*理由* で答える"),
+             trap=[("ja", "ビーは*時*の答え。シーは、"), ("uk_m", "meeting"), ("ja", "に似た、"), ("us_f2", "meet"), ("ja", "を使った、*似た音*のワナです。")],
+             trap_head=("(B)(C) は", "*ひっかけ*"),
+             app=dict(q=("m", "Why don't we take a taxi to the airport?"), ov="uk_f",
+                      opts=["It leaves at six.", "Good idea, it's raining.", "I flew there last year."], ans=1)),
+})
+
+
 COLORS = {"blue": (46, 98, 232), "green": (30, 150, 90), "orange": (226, 116, 28)}
 
 

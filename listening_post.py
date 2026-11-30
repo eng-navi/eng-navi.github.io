@@ -376,6 +376,106 @@ Who には人で答える。名前でなく「営業チームのだれか」で�
 
 📝 語句
 training session 研修 / right after 〜のすぐあと / lead 担当する、率いる / sales team 営業チーム"""),
+    11: dict(caption="""パパにバスをすすめられた女性、このあとどうする?🎧 英検リスニング
+「次の行動」は最後の発言に出てくる。すすめられたけど断った選択肢のワナを解説します。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#英検 #英検リスニング #英検2級 #英語耳 #リスニング練習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (C)
+
+🇬🇧 W: Dad, can you drive me to the station? My bike has a flat tire.
+パパ、駅まで車で送ってくれない?自転車がパンクしちゃって。
+🇦🇺 M: Sorry, I'm waiting for a delivery until noon. How about taking the bus?
+ごめん、昼まで荷物を待ってるんだ。バスで行ったら?
+🇬🇧 W: The bus is too slow. I'll ask Mom when she gets back from the store.
+バスは遅すぎる。ママが買い物から帰ってきたら頼んでみる。
+Q: What will the woman probably do?
+(A) Fix her bike 自転車を直す
+(B) Take the bus バスに乗る
+(C) Ask her mother for a ride 母親に送ってもらうよう頼む
+(D) Wait for a delivery 荷物を待つ
+
+━━ 解説 ━━
+次の行動は最後の発言に出てくる。「ママが帰ったら頼んでみる」→ (C)。
+(B) はすすめられたが断っている。(D) は父親の予定。
+
+━━ 応用問題の答え ━━
+✅ (C)
+🇺🇸 M: I left my umbrella at the office, and it's going to rain this evening.
+🇺🇸 W: You can borrow mine. I'm staying home tonight anyway.
+Q: What will the man probably do?
+(A) Go back to the office (B) Buy a new umbrella (C) Use the woman's umbrella (D) Stay home tonight
+「私のを借りていいよ」→ 女性の傘を使う (C)。(D) は女性の予定。
+
+📝 語句
+flat tire パンク / delivery 配達、荷物 / give 人 a ride 人を車で送る / borrow 借りる"""),
+    12: dict(caption="""くつを返しに来た2人、どこにいる?🎧 TOEIC Part 3
+場所の問題は、キーワードを集めて決める。「返品=郵便局?」という連想のワナを解説します。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#TOEIC #Part3 #TOEICリスニング #英語耳 #英語学習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (A)
+
+🇺🇸 M: Hi, I'd like to return these shoes. They're a size too small.
+すみません、このくつを返品したいんです。ワンサイズ小さくて。
+🇺🇸 W: I'm sorry about that. Would you like to exchange them for a larger pair?
+申し訳ありません。大きいサイズと交換なさいますか。
+🇺🇸 M: Yes, please. And could you check if you have them in black?
+はい、お願いします。それと、黒があるか見てもらえますか。
+Q: Where most likely are the speakers?
+(A) At a shoe store くつ屋
+(B) At a post office 郵便局
+(C) At a sports stadium 競技場
+(D) At a hotel front desk ホテルのフロント
+
+━━ 解説 ━━
+return these shoes・サイズ・交換・黒の在庫 → くつ屋 (A)。
+(B) は「返す」からの連想のワナ。何かを送る話は出てこない。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇬🇧 M: Your room is on the fifth floor, and breakfast is served from seven.
+🇺🇸 W: Thank you. Could I also get a late checkout tomorrow?
+Q: Where most likely is the conversation taking place?
+(A) At a restaurant (B) At a hotel (C) At an airport (D) At a bank
+room・breakfast・late checkout → ホテル (B)。(A) は breakfast だけからのワナ。
+
+📝 語句
+return 返品する / exchange 交換する / a size too small ワンサイズ小さい / late checkout チェックアウトの延長"""),
+    13: dict(caption="""Why で聞かれたのに Because がない答え、選べる?🎧 TOEIC Part 2
+理由は Because で始まるとは限らない。meeting と meet の似た音のワナもあわせて解説。最後に応用問題も。
+答えはコメントで(A)(B)(C)👇
+
+#TOEIC #Part2 #TOEICリスニング #英語学習 #リスニング
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (A)
+
+🇬🇧 Why is the meeting room locked?
+会議室は、なぜかぎがかかっているのですか。
+(A) The cleaning staff is inside. 清掃スタッフが中にいます。
+(B) At two thirty. 2時半です。
+(C) Yes, I'll meet them there. はい、そこで彼らに会います。
+
+━━ 解説 ━━
+Why には理由で答える。Because がなくても「清掃中」は理由そのもの → (A)。
+(B) は時の答え。(C) は meeting に似た meet を使った似た音のワナ。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇺🇸 Why don't we take a taxi to the airport?
+空港までタクシーで行きませんか。
+(A) It leaves at six. 6時に出ます。
+(B) Good idea, it's raining. いいですね、雨ですし。
+(C) I flew there last year. 去年そこへ飛行機で行きました。
+Why don't we 〜? は「〜しませんか」という提案。賛成して理由を足す (B)。
+
+📝 語句
+locked かぎがかかった / cleaning staff 清掃スタッフ / Why don't we 〜? 〜しませんか"""),
 })
 
 
