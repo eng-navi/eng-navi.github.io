@@ -67,7 +67,7 @@ jobs:
         if: always()
         run: |
           git pull -q --rebase --autostash || true
-          python3 toeic_post.py run
+          python3 toeic_post.py run || echo "::warning::30秒TOEIC読解のトークンが無効(パスワード変更)。再発行するまで投稿されない"
           python3 reel_post.py run toeic || true
         env:
           IVY_IG_USER_ID: ${{ secrets.IVY_IG_USER_ID }}
