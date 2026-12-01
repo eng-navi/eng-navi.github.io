@@ -4066,5 +4066,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 213,
+    "text": "I know I missed your party, and I owe you an explanation.",
+    "target": "owe you an explanation",
+    "glossary": [
+      "owe X an explanation：Xに説明する義務がある",
+      "owe：借りがある",
+      "miss：(行事などに)行けない、逃す"
+    ],
+    "translation": "パーティーに行けなかったよね。ちゃんと説明しないといけないと思ってる。",
+    "explanation": "owe は「借りがある」。説明を借りている、つまり「きちんと説明すべきだ」という意味です。\n謝るときや、相手に事情を話すときの切り出しによく使います。逆に You owe me an explanation. は「説明してもらうよ」。",
+    "audio": "audio/q213.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
