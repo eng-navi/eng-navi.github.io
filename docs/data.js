@@ -4085,5 +4085,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 214,
+    "category": "前置詞",
+    "question": "The team will ( ) improving customer service next year.",
+    "options": [
+      "focus on",
+      "focus"
+    ],
+    "answer": 1,
+    "translation": "そのチームは来年、顧客サービスの改善に力を入れる。",
+    "explanation": "focus は自動詞として使うとき、focus on X(Xに集中する)の形になります。\n後ろに動名詞 improving が続くので、on が必要です。\n\nしたがって、①focus on が正解。",
+    "audio": "audio/q214.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
