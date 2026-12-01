@@ -4104,5 +4104,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 215,
+    "category": "助動詞",
+    "question": "The old door ( ) open, no matter how hard I pushed.",
+    "options": [
+      "didn't have to",
+      "wouldn't"
+    ],
+    "answer": 2,
+    "translation": "どんなに強く押しても、その古いドアはどうしても開かなかった。",
+    "explanation": "would not は過去の「どうしても〜しようとしなかった」という拒絶を表します。\n物が主語でも使え、ドアや機械が言うことを聞かない様子を表せます。\n\nしたがって、②wouldn't が正解。",
+    "audio": "audio/q215.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
