@@ -675,6 +675,104 @@ Why don't we 〜? は「〜しませんか」という提案 → 賛成で返す
 
 📝 語句
 Why don't we 〜? 〜しませんか / take a break 休憩する / I'd love to ぜひ"""),
+    20: dict(caption="""Why don't you…、聞き取れたら一発で解ける🎧 英検リスニング
+提案は「Why don't you」のあとにある。数字の two に引っぱられるワナも解説。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#英検 #英検2級 #英検準2級 #英検リスニング #リスニング練習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇺🇸 W: You look tired, Tom. Did you stay up late again?
+トム、つかれてるね。また夜ふかししたの?
+🇬🇧 M: Yeah, I was working on my report until two.
+うん、2時までレポートをやってたんだ。
+🇺🇸 W: Why don't you take a short nap during lunch?
+お昼休みに少し仮眠したら?
+Q: What does the woman suggest the man do?
+(A) Finish his report レポートを終える
+(B) Sleep during his lunch break 昼休みに寝る
+(C) Go to bed at two 2時に寝る
+(D) Eat a bigger lunch 昼食を多めに食べる
+
+━━ 解説 ━━
+提案は Why don't you 〜? のあと → 昼に仮眠 (B)。take a nap が sleep に言いかえ。
+(C) は two が聞こえたからえらぶワナ。2時は起きていた時間。
+
+━━ 応用問題の答え ━━
+✅ (A)
+🇬🇧 W: I can't decide what to get Mom for her birthday.
+🇦🇺 M: How about some flowers? She loves her garden.
+Q: What does the man suggest?
+(A) Buying flowers (B) Working in the garden (C) Asking Mom (D) Baking a cake
+How about 〜? も提案 → 花を買う (A)。(B) は garden からの連想のワナ。
+
+📝 語句
+stay up late 夜ふかしする / take a nap 仮眠する / How about 〜? 〜はどう?"""),
+    21: dict(caption="""「次に何をする?」は I'll のあとを聞く🎧 TOEIC Part 3
+tell → inform の言いかえと、projector に引っぱられるワナを解説。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#TOEIC #TOEICリスニング #Part3 #TOEIC600 #英語耳
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇬🇧 W: The projector in meeting room B isn't working, and our presentation starts in ten minutes.
+会議室Bのプロジェクターが動かなくて、発表まであと10分なの。
+🇺🇸 M: Let's move to room C. I'll go tell the clients right now.
+C室に移ろう。今すぐお客さんに伝えてくるよ。
+Q: What will the man do next?
+(A) Fix the projector プロジェクターを直す
+(B) Inform the clients 顧客に知らせる
+(C) Start the presentation 発表を始める
+(D) Book room B B室を予約する
+
+━━ 解説 ━━
+次の行動は I'll のあと → 顧客に伝える (B)。tell が inform に言いかえ。
+(A) は projector からのワナ。直すとは言っていない。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇺🇸 W: The chairs we ordered arrived, but two of them are damaged.
+🇬🇧 M: I'll call the supplier and ask for replacements.
+Q: What will the man do?
+(A) Repair the chairs (B) Contact the supplier (C) Return all the chairs (D) Order new tables
+call → contact の言いかえ (B)。
+
+📝 語句
+inform 知らせる / supplier 仕入れ先 / replacement 代わりの品"""),
+    22: dict(caption="""「窓側と通路側どっち?」に Yes はおかしい🎧 TOEIC Part 2
+A or B の質問には、どちらかを選んで答える。Yes で答えるワナと連想のワナを解説。最後に応用問題も。
+答えはコメントで(A)(B)(C)👇
+
+#TOEIC #Part2 #TOEICリスニング #英語学習 #リスニング
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇦🇺 Would you prefer a window seat or an aisle seat?
+窓側と通路側、どちらの席がいいですか。
+(A) Yes, I would. はい、そうです。
+(B) The window, please. 窓側でお願いします。
+(C) It's a nice view. いい景色ですね。
+
+━━ 解説 ━━
+A or B の質問には、どちらかを選ぶ → (B)。
+(A) は Yes で答えるワナ。(C) は window からの連想のワナ。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇺🇸 Should we meet on Monday or Tuesday?
+月曜と火曜、どちらに会いましょうか。
+(A) Yes, let's meet. はい、会いましょう。
+(B) Tuesday works better for me. 火曜の方が都合がいいです。
+(C) At the station. 駅で。
+どちらかを選ぶ (B)。(A) は Yes のワナ、(C) は場所の答え。
+
+📝 語句
+prefer 〜の方を好む / aisle 通路 / work (予定が)都合がいい"""),
 })
 
 

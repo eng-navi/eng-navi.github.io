@@ -404,6 +404,66 @@ If you finish early, please call me.
 📝 動画の英文
 If it rains tomorrow, we will stay home.
 もし明日雨が降ったら、わたしたちは家にいる。"""),
+    19: dict(caption="""as tall as、「〜より背が高い」と訳してない?🔍
+as 〜 as は「同じくらい〜」。うしろの as は比べる相手を表す。中学英語の比較をやさしく1文で。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #比較 #中学英語 #英語やり直し #大人の英語学習
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+This box is as heavy as that one.
+この箱は、あの箱と同じくらい重い。
+
+━━ 解説 ━━
+① as heavy as 〜 =「〜と同じくらい重い」。
+② that one = that box(同じ名詞のくり返しを one で)。
+
+✗ 2 は比較級(heavier than)と取り違えたワナ。
+
+📝 動画の英文
+My brother is as tall as my father.
+兄は、父と同じくらい背が高い。"""),
+    20: dict(caption="""have been to Kyoto、「京都にいた」と訳してない?🔍
+have been to は「行ったことがある」(経験)。three times の回数とあわせて、やさしく1文で。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文法 #現在完了 #中学英語 #英語やり直し #英検3級
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+Have you ever been to Hokkaido?
+北海道に、行ったことはある?
+
+━━ 解説 ━━
+① Have you ever been to 〜? =「〜に行ったことはある?」(経験)。
+② ever は「今までに」。
+
+✗ 2 は been を「いる」と読んだワナ。
+
+📝 動画の英文
+I have been to Kyoto three times.
+わたしは、京都に3回行ったことがある。"""),
+    21: dict(caption="""was written by、「書いた」?「書かれた」?🔍
+受け身は「〜された」。でも by があるときは「〜が書いた」と訳すと自然。和訳で差がつくコツをやさしく解説。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #受け身 #中学英語 #英語やり直し #社会人の英語
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+This bridge was built 100 years ago.
+この橋は、100年前に建てられた。
+
+━━ 解説 ━━
+① was built =「建てられた」(受け身)。
+② 100 years ago =「100年前に」。
+
+✗ 2 は「建て始めた」と、受け身でない形で読んだワナ。
+
+📝 動画の英文
+This song was written by a high school student.
+この歌は、高校生が書いた。"""),
 })
 
 
