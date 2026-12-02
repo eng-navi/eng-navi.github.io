@@ -617,6 +617,8 @@ def publish(s):
     post.wait_until_ready(c)
     mid = post.api("POST", f"{user}/media_publish", creation_id=c)["id"]
     post.api("POST", f"{mid}/comments", message=post.keep_blank_lines(s["comment"]))
+    import youtube_buffer  # 同じ動画を YouTube ショートにも(答えは説明欄に。失敗してもインスタは止めない)
+    youtube_buffer.send(s["video"], s["caption"] + "\n\n" + s["comment"], topic="yasashii", n=sum(map(ord, s["key"])))
     link = post.api("GET", mid, fields="permalink").get("permalink", "")
     log = mp.load(LOG, {})
     log[s["key"]] = {"media_id": mid, "permalink": link, "posted_at": datetime.now(post.JST).isoformat(timespec="seconds")}
