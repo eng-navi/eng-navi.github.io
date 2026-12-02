@@ -58,6 +58,38 @@ SUMMARY_SAY = "まとめです。長い英文は、まず、*主語と動詞*を
 END_HOOK = "構文の型が見えると、長い英文も、こわくなくなります。"
 
 
+META = dict(
+    title="訳しにくい英文、主語と動詞から読める?|英文解釈で差がつく構文15問【大学受験・英検準1級 英文読解】",
+    title_b="長い英文がすっと読める|What・It・Thanks to で見分ける英文解釈15問【英語の学び直し・TOEIC長文にも】",
+    book="reading", topic="長い英文の読み方(主語と動詞の見つけ方)",
+    thumb=("英文解釈", "訳しにくい英文の読み方", "15", "問で構文を攻略"),
+    overview="大学受験・英検準1級で差がつく「訳しにくい英文」を、15問の図解で解説します📖\n"
+             "What・How・Whether で始まる長い主語、形式主語の It、文頭の Thanks to など、主語と動詞さえ見つかれば、長い英文もすっと読めます。\n\n"
+             "1問ずつ「英文 → 考える時間 → 3ステップの解説 → 和訳 → 応用問題と答え」の順に進みます。\n"
+             "共通テスト・TOEIC の長文や、大人の英語の学び直しにも。",
+    moment="第1問の That young children ask endless questions のように、主語の始まりと終わりが見えれば、問題では訳せます。\n"
+           "でも、初めて見る長文を、止まらずに読み進めるのは、また別の力です💡",
+    hashtags="#英文読解 #英文解釈 #大学受験英語",
+    tags="英文読解,英文解釈,構文,長文読解,大学受験,英検準1級,英検2級,共通テスト,TOEIC長文,和訳,主語と動詞,形式主語,同格のthat,分詞構文,英語の学び直し",
+)
+
+
+def write_txt(key, chapters, total):
+    import yt_cta, yt_thumb
+    stamp = lambda x: f"{int(x // 60)}:{int(x % 60):02d}"
+    chap = "\n".join(f"{stamp(t)} {c}" for t, c in chapters)
+    V = META
+    desc = (f"📚 英文読解の復習・音声つきのページ(無料)はこちら👇\nhttps://eng-navi.github.io/?utm_source=youtube\n\n"
+            f"{V['overview'].strip()}\n\n"
+            f"{yt_cta.flow(V['book'], V['topic'], seed='seidoku_long_' + key, moment=V['moment'])}\n\n▼ チャプター\n{chap}\n\n"
+            f"{gr.TRACKS[0]['credit']}\n\n{V['hashtags']}")
+    txt = ye.OUT / f"{key}.txt"
+    txt.write_text(f"タイトル:\n{V['title']}\n\nタイトル案B(ずらし):\n{V['title_b']}\n\n説明欄:\n{desc}\n\n"
+                   f"タグ(詳細設定の「タグ」にそのまま貼る):\n{V['tags']}\n\n固定コメント(投稿後にコメントして「固定」):\n{yt_cta.pinned(V['topic'])}\n")
+    yt_thumb.make(*V["thumb"], yt_thumb.PEOPLE[2], ye.OUT / f"{key}_thumb.jpg")
+    print(txt, stamp(total))
+
+
 def lesson(no):
     return next(x for x in sr.LESSONS if x["no"] == no)
 
@@ -143,6 +175,7 @@ if __name__ == "__main__":
         nos = list(range(a, b + 1))
         S, chapters = build(nos, mid_after=round(len(nos) * 0.6))
         out = ye.render(S, ye.OUT / f"seidoku_{a:02d}_{b:02d}.mp4")
+        if not gr.DRAFT: write_txt(f"seidoku_{a:02d}_{b:02d}", chapters, sum(x[0] for x in S))
     r = subprocess.run([str(ROOT / ".venv-tts/bin/python"), str(ROOT / "yomi_check.py"), str(out.with_suffix(".voice.json")), "--quiet"],
                        capture_output=True, text=True).stdout.strip()
     print(r)
