@@ -4161,5 +4161,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 218,
+    "category": "動名詞",
+    "question": "After a year in Tokyo, I'm used to ( ) crowded trains.",
+    "options": [
+      "take",
+      "taking"
+    ],
+    "answer": 2,
+    "translation": "東京に1年住んで、満員電車に乗るのにも慣れた。",
+    "explanation": "be used to の to は前置詞なので、後ろは名詞か動名詞です。\nused to do(以前は〜した)と形が似ているので注意しましょう。\n\nしたがって、②taking が正解。",
+    "audio": "audio/q218.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
