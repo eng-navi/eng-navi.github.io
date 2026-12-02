@@ -788,5 +788,15 @@
    "yumekana",
    "toeic_bunpo_1000"
   ]
+ },
+ "seidoku_long_seidoku_01_15": {
+  "matsu": "liberty",
+  "take": "yazawa_7h",
+  "ume": "torabit",
+  "extra": [
+   "sankei",
+   "qqenglish",
+   "reading"
+  ]
  }
 }
