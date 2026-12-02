@@ -4142,5 +4142,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 217,
+    "category": "前置詞",
+    "question": "She found her current job ( ) a friend from college.",
+    "options": [
+      "through",
+      "across"
+    ],
+    "answer": 1,
+    "translation": "彼女は大学時代の友人を通じて今の仕事を見つけた。",
+    "explanation": "through は「〜を通じて、〜によって」と手段や経路を表します。\n友人という「つて」を通して仕事を見つけた、という意味です。\n\nしたがって、①through が正解。",
+    "audio": "audio/q217.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
