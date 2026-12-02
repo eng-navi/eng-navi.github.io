@@ -575,6 +575,106 @@ around the corner =「角を曲がったところ」という場所 → (B)。(A
 
 📝 語句
 extra 予備の / cabinet 棚、戸棚 / around the corner 角を曲がってすぐ"""),
+    17: dict(caption="""歩く?自転車?女性がこれからすることは?🎧 英検リスニング
+次の行動は「最後のひとこと」に出る。instead of の聞き落としが命取りになるワナも解説。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#英検 #英検2級 #英検リスニング #リスニング練習 #英語耳
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇬🇧 W: Dad, the library closes at six, right? I need to return these books today.
+お父さん、図書館って6時に閉まるよね?今日この本を返さなきゃ。
+🇦🇺 M: Actually, it closes early on Sundays. You only have twenty minutes.
+実は日曜は早く閉まるんだ。あと20分しかないよ。
+🇬🇧 W: Then I'd better take my bike instead of walking.
+じゃあ、歩かずに自転車で行った方がいいね。
+Q: What will the woman probably do next?
+(A) Walk to the library 図書館まで歩く
+(B) Ride her bike to the library 自転車で図書館に行く
+(C) Ask her father to drive 父親に車を頼む
+(D) Borrow some new books 新しい本を借りる
+
+━━ 解説 ━━
+最後の「歩かずに自転車で」→ (B)。take my bike が ride her bike に言いかえ。
+(A) は walking が聞こえたからえらぶワナ。instead of は「〜ではなく」。
+
+━━ 応用問題の答え ━━
+✅ (C)
+🇺🇸 W: The printer on this floor is broken again.
+🇬🇧 M: Use the one upstairs. I'll call someone to fix this one.
+Q: What will the man do?
+(A) Go upstairs (B) Buy a new printer (C) Call for repairs (D) Print the documents
+「修理の人を呼ぶ」→ (C)。上の階へ行くのは女性(A はワナ)。
+
+📝 語句
+I'd better 〜した方がいい / instead of 〜ではなく / fix 修理する"""),
+    18: dict(caption="""「まだ届かない」を英語で聞き取れる?🎧 TOEIC Part 3
+問題点は最初の発言に出る。hasn't arrived → has not been delivered の言いかえと、連想のワナを解説。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#TOEIC #TOEICリスニング #Part3 #TOEIC勉強 #英語耳
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇺🇸 M: Hi, I ordered a desk lamp from your store last week, but it hasn't arrived yet.
+先週そちらでデスクライトを注文したのですが、まだ届いていません。
+🇺🇸 W: I'm sorry about that. Could you tell me your order number?
+申し訳ありません。注文番号を教えていただけますか。
+🇺🇸 M: Sure. It's four five two eight.
+はい。4528です。
+Q: What is the man's problem?
+(A) He received the wrong item ちがう品が届いた
+(B) His order has not been delivered 注文品が届いていない
+(C) The lamp is broken ライトがこわれている
+(D) He lost his receipt レシートをなくした
+
+━━ 解説 ━━
+問題点は最初の発言に出る。hasn't arrived yet → has not been delivered の言いかえで (B)。
+(C) は lamp からの連想のワナ。こわれたとは言っていない。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇬🇧 M: Excuse me, I booked a room for two nights, but this receipt shows three.
+🇺🇸 W: Oh, let me check that for you right away.
+Q: What is the man's problem?
+(A) His room is too small (B) He was charged for an extra night (C) He lost his key (D) He wants to stay longer
+2泊の予約なのにレシートは3泊 → 1泊分多く請求された (B)。
+
+📝 語句
+order 注文(する) / deliver 配達する / book 予約する / charge 請求する"""),
+    19: dict(caption="""Why で聞かれたら Because…じゃない!?🎧 TOEIC Part 2
+Why don't we は理由ではなく「〜しませんか」の提案。Because で答えるワナと、同じ音のワナを解説。最後に応用問題も。
+答えはコメントで(A)(B)(C)👇
+
+#TOEIC #Part2 #TOEICリスニング #英語学習 #リスニング
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇬🇧 Why don't we take a short break?
+少し休憩しませんか。
+(A) Because it was broken. こわれていたからです。
+(B) Good idea. I'm a little tired. いいですね。少しつかれました。
+(C) It's a short story. それは短い話です。
+
+━━ 解説 ━━
+Why don't we 〜? は「〜しませんか」という提案 → 賛成で返す (B)。
+(A) は Why を理由と思わせて Because で答えるワナ。(C) は short の同じ音のワナ。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇦🇺 Why don't you join us for lunch?
+一緒にお昼を食べませんか。
+(A) Because I was hungry. おなかがすいていたからです。
+(B) Thanks, I'd love to. ありがとう、ぜひ。
+(C) At the new restaurant. 新しいレストランで。
+誘いには「ぜひ」で応じる → (B)。(A) は Because のワナ、(C) は場所の答え。
+
+📝 語句
+Why don't we 〜? 〜しませんか / take a break 休憩する / I'd love to ぜひ"""),
 })
 
 

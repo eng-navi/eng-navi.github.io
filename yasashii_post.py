@@ -344,6 +344,66 @@ He is interested in learning Korean.
 📝 動画の英文
 She is good at drawing animals.
 彼女は、動物を描くことがじょうずだ。"""),
+    16: dict(caption="""homework to do、「宿題をするために」と訳してない?🔍
+名詞のすぐうしろの to は「〜するべき」「〜するための」。前の名詞を説明する to をやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #不定詞 #中学英語 #英語やり直し #大人の英語学習
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+She needs something to drink.
+彼女は、なにか飲むものが必要だ。
+
+━━ 解説 ━━
+① something to drink =「飲むための何か」→「飲みもの」。to drink が something を説明。
+② 動詞は needs(現在形)。
+
+✗ 2 は to を「〜するために」と読み、時制も過去にしたワナ。
+
+📝 動画の英文
+I have a lot of homework to do.
+わたしには、やるべき宿題がたくさんある。"""),
+    17: dict(caption="""文の頭の Walking、「歩いている」と訳してない?🔍
+文の頭の -ing は「〜すること」で主語になる。動詞の is を見つけて、やさしく1文で。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #動名詞 #英文法 #英語やり直し #社会人の英語
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+Cooking for friends makes me happy.
+友だちのために料理することは、わたしを幸せにする。
+
+━━ 解説 ━━
+① 文の頭の Cooking は「料理すること」(動名詞)で主語。
+② 動詞は makes。make 人 happy =「人を幸せにする」。
+
+✗ 2 は Cooking を「料理人」と読んだワナ。
+
+📝 動画の英文
+Walking every day is good for your health.
+毎日歩くことは、健康によい。"""),
+    18: dict(caption="""tomorrow なのに will rain じゃないの?🔍
+「もし〜なら」の if の中は、未来のことでも現在形。中学英語でつまずきやすい1文をやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文法 #if #中学英語 #英語やり直し #英検3級
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+If you finish early, please call me.
+もし早く終わったら、電話してね。
+
+━━ 解説 ━━
+① If you finish early =「もし早く終わったら」。これからのことでも現在形 finish。
+② please call me =「電話してね」(お願い)。
+
+✗ 2 は過去の話・過去の行動として読んだワナ。
+
+📝 動画の英文
+If it rains tomorrow, we will stay home.
+もし明日雨が降ったら、わたしたちは家にいる。"""),
 })
 
 
