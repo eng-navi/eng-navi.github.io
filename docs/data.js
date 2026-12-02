@@ -4123,5 +4123,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 216,
+    "text": "Her cooking at home doesn't measure up to her mother's, at least not yet.",
+    "target": "measure up to",
+    "glossary": [
+      "measure up to X：Xに匹敵する、Xの水準に達する",
+      "at least：少なくとも",
+      "not yet：まだ〜ない"
+    ],
+    "translation": "家での彼女の料理は、お母さんの味にはかなわない。少なくとも今はまだ。",
+    "explanation": "measure up(基準に達する)+ to X(Xまで)で「Xと肩を並べる」。\n否定文で「〜には及ばない」と言うことが多い表現です。期待や基準にとどかないときにも使えます。",
+    "audio": "audio/q216.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
