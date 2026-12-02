@@ -773,6 +773,206 @@ A or B の質問には、どちらかを選ぶ → (B)。
 
 📝 語句
 prefer 〜の方を好む / aisle 通路 / work (予定が)都合がいい"""),
+    23: dict(caption="""「かさを置いてきた」、英語で聞き取れる?🎧 英検リスニング
+問題点は最初のひとことに出る。left → lost の言いかえと、bus に引っぱられるワナを解説。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#英検 #英検準2級 #英検2級 #英検リスニング #英語耳
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇬🇧 M: Excuse me, I think I left my umbrella on the bus this morning.
+すみません、今朝バスにかさを置いてきてしまったようで。
+🇺🇸 W: Which bus were you on?
+どのバスに乗っていましたか。
+🇬🇧 M: The eight thirty one to the city hall. It's a black one.
+市役所行きの8時30分のバスです。黒いかさです。
+Q: What is the man's problem?
+(A) He missed the bus バスに乗りおくれた
+(B) He lost his umbrella かさをなくした
+(C) He is late for work 仕事に遅れている
+(D) He bought the wrong ticket ちがう切符を買った
+
+━━ 解説 ━━
+問題点は最初のひとこと → かさを置いてきた (B)。left が lost に言いかえ。
+(A) は bus からのワナ。乗りおくれたとは言っていない。
+
+━━ 応用問題の答え ━━
+✅ (A)
+🇺🇸 W: Oh no, my phone won't turn on.
+🇦🇺 M: Maybe the battery is dead. Here, use my charger.
+Q: What is the woman's problem?
+(A) Her phone is not working (B) She lost her charger (C) She forgot her password (D) Her phone is too old
+won't turn on =「電源が入らない」→ (A)。charger は男性のもの。
+
+📝 語句
+leave 置き忘れる / turn on 電源が入る / dead (電池が)切れた"""),
+    24: dict(caption="""留守電の「目的」は、どこで言ってる?🎧 TOEIC Part 4
+予約の話のあとの move it to Friday がカギ。move → change の言いかえと、doctor のワナを解説。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#TOEIC #TOEICリスニング #Part4 #TOEIC勉強 #リスニング練習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (A)
+
+🇺🇸 Hi, this is Laura from Green Dental Clinic. I'm calling about your appointment tomorrow at three.
+グリーン歯科のローラです。明日3時のご予約の件でお電話しました。
+🇺🇸 Unfortunately, the doctor is sick, so we need to move it to Friday.
+あいにく医師が体調をくずしたため、金曜日に変更させてください。
+🇺🇸 Please call us back to confirm.
+確認のため、折り返しお電話ください。
+Q: Why is the speaker calling?
+(A) To change an appointment 予約を変更するため
+(B) To ask for a payment 支払いを求めるため
+(C) To introduce a new doctor 新しい医師を紹介するため
+(D) To order supplies 備品を注文するため
+
+━━ 解説 ━━
+move it to Friday → change an appointment (A)。
+(C) は doctor からの連想のワナ。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇬🇧 Hello, this is Mark from the city library. The book you reserved has arrived.
+🇬🇧 You can pick it up at the front desk until Sunday.
+Q: What is the purpose of the message?
+(A) To report a late book (B) To say a book is ready (C) To announce new hours (D) To ask for a donation
+予約した本が届いた → 受け取れる (B)。
+
+📝 語句
+appointment 予約 / confirm 確認する / reserve 予約する / pick up 受け取る"""),
+    25: dict(caption="""Didn't you go…? に「はい」で答えていい?🎧 TOEIC Part 2
+否定の質問も、行ったなら Yes。同じ語のワナと、時をずらすワナを解説。最後に応用問題も。
+答えはコメントで(A)(B)(C)👇
+
+#TOEIC #Part2 #TOEICリスニング #英語学習 #TOEIC600
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (A)
+
+🇺🇸 Didn't you go to the conference last week?
+先週の会議に行かなかったんですか。
+(A) Yes, it was very useful. はい(行きました)、とても役に立ちました。
+(B) It's in the conference room. 会議室にあります。
+(C) Next week is fine. 来週で大丈夫です。
+
+━━ 解説 ━━
+否定の質問でも、行ったなら Yes → (A)。感想まで言えている。
+(B) は conference の同じ語のワナ、(C) は時をずらしたワナ。
+
+━━ 応用問題の答え ━━
+✅ (A)
+🇦🇺 Isn't this your jacket?
+これ、あなたの上着じゃないですか。
+(A) Yes, thanks for finding it. はい、見つけてくれてありがとう。
+(B) It's very cold today. 今日はとても寒いです。
+(C) I'll take a size medium. Mサイズにします。
+自分のものなら Yes → (A)。(B)(C) は jacket からの連想。
+
+📝 語句
+conference 会議 / useful 役に立つ"""),
+    26: dict(caption="""I'd love to, but… の「but のあと」が聞けてる?🎧 英検リスニング
+ことわるときは but のあとに本当の予定がくる。I'd love to だけで選ぶワナを解説。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#英検 #英検2級 #英検準2級 #英検リスニング #リスニング練習
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (B)
+
+🇦🇺 M: Are you coming to the barbecue on Saturday, Emma?
+エマ、土曜のバーベキューに来る?
+🇬🇧 W: I'd love to, but I promised to help my sister move that day.
+行きたいけど、その日は妹の引っ越しを手伝う約束をしてるの。
+🇦🇺 M: That's too bad. Maybe next time.
+残念。また今度ね。
+Q: What will the woman do on Saturday?
+(A) Go to a barbecue バーベキューに行く
+(B) Help her sister move 妹の引っ越しを手伝う
+(C) Visit a new house 新しい家をたずねる
+(D) Cook for her family 家族に料理する
+
+━━ 解説 ━━
+I'd love to, but のあと → 妹の引っ越しの手伝い (B)。
+(A) は I'd love to だけを聞いたワナ。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇺🇸 W: Can you join the meeting at four?
+🇬🇧 M: I wish I could, but I have to pick up my son from school.
+Q: What will the man do at four?
+(A) Join the meeting (B) Pick up his son (C) Teach a class (D) Call the school
+I wish I could, but のあと → 息子のむかえ (B)。
+
+📝 語句
+promise 約束する / move 引っ越す / pick up むかえに行く"""),
+    27: dict(caption="""「library card を見せて」と言うのはだれ?🎧 TOEIC Part 3
+職業はキーワード1つで決まる。books から本屋を選ぶ連想のワナを解説。最後に応用問題も。
+答えはコメントで(A)〜(D)👇
+
+#TOEIC #TOEICリスニング #Part3 #TOEIC勉強 #英語耳
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (A)
+
+🇺🇸 M: Good afternoon. I'd like to check out these three books, please.
+こんにちは。この3冊を借りたいのですが。
+🇺🇸 W: Sure. Can I see your library card?
+はい。図書館カードを見せていただけますか。
+🇺🇸 M: Here it is. When are they due?
+どうぞ。返却日はいつですか。
+Q: Who most likely is the woman?
+(A) A librarian 図書館員
+(B) A bookstore clerk 書店員
+(C) A teacher 教師
+(D) A bank teller 銀行の窓口係
+
+━━ 解説 ━━
+library card / check out(借りる)/ due(返却期限)→ 図書館員 (A)。
+(B) は books からの連想のワナ。
+
+━━ 応用問題の答え ━━
+✅ (B)
+🇬🇧 M: I'd like to send this package to Canada by airmail.
+🇺🇸 W: Certainly. Please put it on the scale.
+Q: Who most likely is the woman?
+(A) A pilot (B) A post office clerk (C) A travel agent (D) A store manager
+package / airmail / scale(はかり)→ 郵便局員 (B)。
+
+📝 語句
+check out (本を)借りる / due 期限の / scale はかり"""),
+    28: dict(caption="""How long の質問に long で答えるのはワナ🎧 TOEIC Part 2
+How long には「かかる時間」で答える。同じ音のワナと連想のワナを解説。最後に応用問題も。
+答えはコメントで(A)(B)(C)👇
+
+#TOEIC #Part2 #TOEICリスニング #英語学習 #リスニング
+
+Music: Days Off / Matrika — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 本編の正解は (A)
+
+🇬🇧 How long does it take to get to the airport?
+空港まで、どのくらいかかりますか。
+(A) About forty minutes by bus. バスで40分ほどです。
+(B) It's a long flight. 長いフライトです。
+(C) At gate twelve. 12番ゲートです。
+
+━━ 解説 ━━
+How long =「どのくらいの時間」→ かかる時間で答える (A)。
+(B) は long の同じ音のワナ、(C) は airport からの連想で場所を答えたワナ。
+
+━━ 応用問題の答え ━━
+✅ (A)
+🇺🇸 How often do you go to the gym?
+ジムにはどのくらいの頻度で行きますか。
+(A) Twice a week. 週に2回です。
+(B) It's near the station. 駅の近くです。
+(C) For two hours. 2時間です。
+How often は回数・頻度 → (A)。(C) は How long の答え。
+
+📝 語句
+take (時間が)かかる / How often どのくらいの頻度で / twice 2回"""),
 })
 
 

@@ -464,6 +464,126 @@ This bridge was built 100 years ago.
 📝 動画の英文
 This song was written by a high school student.
 この歌は、高校生が書いた。"""),
+    22: dict(caption="""more interesting than、どこと比べてる?🔍
+長い形容詞は more 〜、比べる相手は than のあと。中学英語の比較級をやさしく1文で。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #比較級 #中学英語 #英語やり直し #大人の英語学習
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+This question is more difficult than the last one.
+この問題は、前の問題よりむずかしい。
+
+━━ 解説 ━━
+① more difficult than 〜 =「〜よりむずかしい」。
+② the last one = the last question(前の問題)。
+
+✗ 2 は as 〜 as(同じくらい)と取り違えたワナ。
+
+📝 動画の英文
+This book is more interesting than the movie.
+この本は、映画よりおもしろい。"""),
+    23: dict(caption="""There are、「そこに」と訳してない?🔍
+There is / There are は「〜がある・いる」の合図。主語は are のうしろ。やさしく1文で。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文法 #ThereIs #中学英語 #英語やり直し #英検4級
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+There is a cat under the table.
+テーブルの下に、ねこがいる。
+
+━━ 解説 ━━
+① There is 〜 =「〜がいる・ある」。There を「そこに」とは訳さない。
+② under the table =「テーブルの下に」。
+
+✗ 2 は There を「そこの」と読み、「寝ている」を足したワナ。
+
+📝 動画の英文
+There are three parks near my house.
+家の近くに、公園が3つある。"""),
+    24: dict(caption="""let me use、「わたしを使う」?🔍
+let 人 + 動詞の原形 は「人に〜させてくれる」。to がつかない形をやさしく解説します。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #使役動詞 #英文法 #英語やり直し #社会人の英語
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+Please let me know your answer.
+あなたの答えを、わたしに教えてください。
+
+━━ 解説 ━━
+① let me know =「わたしに知らせて」→「教えてください」。
+② let 人 + 動詞の原形 =「人に〜させる(させてくれる)」。
+
+✗ 2 は let を読み落として「知っている」と訳したワナ。
+
+📝 動画の英文
+My mother let me use her car.
+母は、わたしに車を使わせてくれた。"""),
+    25: dict(caption="""am going to visit、「行っている」と訳してない?🔍
+be going to + 動詞は「〜するつもり」「〜しそう」。これからの予定を表す形をやさしく1文で。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文法 #begoingto #中学英語 #英語やり直し #英検4級
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+It is going to rain this afternoon.
+今日の午後は、雨が降りそうだ。
+
+━━ 解説 ━━
+① be going to + 動詞 =「〜しそうだ/〜するつもり」。
+② ここは天気なので「降りそうだ」。
+
+✗ 2 は going を「行く」と読んだワナ。
+
+📝 動画の英文
+I am going to visit my aunt this weekend.
+今週末、おばをたずねるつもりだ。"""),
+    26: dict(caption="""because のカタマリ、どこまでか分かる?🔍
+because 〜 は「〜なので」という理由の飾り。文の中心(SV)と分けて読むと、英文がすっきり。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文読解 #接続詞 #中学英語 #英語やり直し #大人の英語学習
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+She was happy because she passed the test.
+テストに受かったので、彼女はうれしかった。
+
+━━ 解説 ━━
+① because 以下が理由 =「テストに受かったので」。
+② 文の中心は She was happy。
+
+✗ 2 は理由と結果を逆にしたワナ。
+
+📝 動画の英文
+I stayed home because it was raining.
+雨が降っていたので、家にいた。"""),
+    27: dict(caption="""the tallest building in the city、すぐ訳せる?🔍
+-est は「いちばん」。in / of のあとは「どの中で」。中学英語の最上級をやさしく1文で。
+正しい訳は 1 か 2 か、コメントで👇
+
+#英文法 #最上級 #中学英語 #英語やり直し #社会人の英語
+
+Music: Golden Age / Walz — Music from #Uppbeat (free for Creators!)""",
+        comment="""✅ 正解は 1
+She is the fastest runner in our class.
+彼女は、わたしたちのクラスでいちばん足が速い。
+
+━━ 解説 ━━
+① the fastest runner =「いちばん速いランナー」→「いちばん足が速い」。
+② in our class =「クラスの中で」。
+
+✗ 2 は比較級(faster than)と取り違えたワナ。
+
+📝 動画の英文
+This is the tallest building in the city.
+これは、町でいちばん高いビルだ。"""),
 })
 
 
