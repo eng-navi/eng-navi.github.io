@@ -251,14 +251,13 @@ def next_badge(base, t, d=0.3):
 NEXT_STEPS = [("1", "問題集で 解ける形を増やす"), ("2", "アプリで 声に出して使う"), ("3", "続かない人は コーチング")]
 
 
-def next_steps(base, t, D):
+def next_steps(base, t, D, y=900):
     """最後の案内:まとめの続きとして、3つの段階が話す順にふわっと出る(本 → アプリ → コーチング=説明欄と同じ順)。PR は小さく"""
     g = ImageDraw.Draw(base)
     f, fn = gr.jp(34), gr.font("Anton-Regular.ttf", 34)
     ws = [f.getlength(s) + 120 for _, s in NEXT_STEPS]
     gap = 70
     x = (W - sum(ws) - gap * 2) / 2
-    y = 900
     for i, ((n, s), w) in enumerate(zip(NEXT_STEPS, ws)):
         d = D * (0.18 + 0.22 * i)
         if t >= d:
