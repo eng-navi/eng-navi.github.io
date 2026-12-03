@@ -4218,5 +4218,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 221,
+    "category": "助動詞",
+    "question": "You ( ) brought an umbrella. It didn't rain after all.",
+    "options": [
+      "mustn't have",
+      "needn't have"
+    ],
+    "answer": 2,
+    "translation": "傘を持ってこなくてもよかったのに。結局雨は降らなかったね。",
+    "explanation": "need not have done は「〜する必要はなかったのに(実際はした)」という意味です。\n傘を持ってきたけれど、雨は降らなかったという場面に合います。\n\nしたがって、②needn't have が正解。",
+    "audio": "audio/q221.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
