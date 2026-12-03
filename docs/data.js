@@ -4199,5 +4199,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 220,
+    "category": "分詞",
+    "question": "The products ( ) at this factory are shipped all over Asia.",
+    "options": [
+      "made",
+      "making"
+    ],
+    "answer": 1,
+    "translation": "この工場で作られた製品は、アジア中に出荷される。",
+    "explanation": "文の動詞は are shipped です。空所から factory までは products を後ろから説明しています。\n製品は「作られる」側なので、過去分詞 made を使います。\n\nしたがって、①made が正解。",
+    "audio": "audio/q220.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
