@@ -4180,5 +4180,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 219,
+    "text": "The volunteers hope the new program will bridge the gap between young and old residents.",
+    "target": "bridge the gap",
+    "glossary": [
+      "bridge the gap：溝を埋める、差を縮める",
+      "resident：住民",
+      "between A and B：AとBの間の"
+    ],
+    "translation": "ボランティアたちは、新しい企画が若い住民と高齢の住民の溝を埋めることを願っている。",
+    "explanation": "bridge は動詞で「橋をかける」。gap(すき間・ずれ)に橋をかけて「隔たりを埋める」という意味です。\n世代・地域・考え方の違いなど、さまざまな「差」に使えます。",
+    "audio": "audio/q219.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
