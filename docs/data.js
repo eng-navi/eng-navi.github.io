@@ -4275,5 +4275,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 224,
+    "category": "助動詞",
+    "question": "I'd rather stay home ( ) go out in this cold.",
+    "options": [
+      "than",
+      "to"
+    ],
+    "answer": 1,
+    "translation": "この寒さの中出かけるくらいなら、家にいたい。",
+    "explanation": "would rather A than B で「BするよりむしろAしたい」。\nA と B にはどちらも動詞の原形が入ります。\n\nしたがって、①than が正解。",
+    "audio": "audio/q224.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
