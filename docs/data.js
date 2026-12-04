@@ -4237,5 +4237,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 222,
+    "text": "We spared no effort to make the guests feel at home.",
+    "target": "spared no effort",
+    "glossary": [
+      "spare no effort：努力を惜しまない",
+      "spare：惜しむ、出し惜しみする",
+      "feel at home：くつろぐ"
+    ],
+    "translation": "私たちは、お客さんにくつろいでもらうために、あらゆる努力をした。",
+    "explanation": "spare は「惜しむ」。努力を少しも惜しまない、で「全力を尽くす」という意味になります。\nスピーチやビジネスの文でよく使われる、少しかたい言い方です。",
+    "audio": "audio/q222.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
