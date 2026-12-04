@@ -4256,5 +4256,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 223,
+    "category": "分詞",
+    "question": "When ( ) the form, please use a black pen.",
+    "options": [
+      "filled out",
+      "filling out"
+    ],
+    "answer": 2,
+    "translation": "用紙に記入するときは、黒のペンを使ってください。",
+    "explanation": "When you fill out の you are が省かれた形と考えます。\nあなたが「記入する」側なので、現在分詞 filling を使います。\n\nしたがって、②filling out が正解。",
+    "audio": "audio/q223.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
