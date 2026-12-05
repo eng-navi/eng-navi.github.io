@@ -162,5 +162,33 @@
   {
     "key": "the_more_the_merrier",
     "at": "2026-12-05 18:00"
+  },
+  {
+    "key": "fingers_crossed",
+    "at": "2026-12-06 18:00"
+  },
+  {
+    "key": "slipped_my_mind",
+    "at": "2026-12-07 18:00"
+  },
+  {
+    "key": "count_me_in",
+    "at": "2026-12-08 18:00"
+  },
+  {
+    "key": "take_your_time",
+    "at": "2026-12-09 18:00"
+  },
+  {
+    "key": "speak_of_the_devil",
+    "at": "2026-12-10 18:00"
+  },
+  {
+    "key": "not_my_cup_of_tea",
+    "at": "2026-12-11 18:00"
+  },
+  {
+    "key": "running_late",
+    "at": "2026-12-12 18:00"
   }
 ]

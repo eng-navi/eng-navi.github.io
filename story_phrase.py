@@ -67,6 +67,13 @@ STORIES = [
     ("treat_yourself", "Treat yourself.", "自分にごほうびを", "You worked hard this year. Treat yourself.", "今年がんばったね。自分にごほうびを", "年末にぴったり"),
     ("keep_in_touch", "Let's keep in touch.", "連絡とり合おうね", "I'm moving, but let's keep in touch.", "引っ越すけど、連絡とり合おうね", "別れぎわのひとこと"),
     ("the_more_the_merrier", "The more, the merrier.", "多いほど楽しい", "Can my friend come? — Sure, the more, the merrier!", "友だちも行っていい?— もちろん、多いほど楽しい!", "誘いを歓迎するとき"),
+    ("fingers_crossed", "Fingers crossed.", "うまくいきますように", "My test results come out tomorrow. Fingers crossed!", "明日テストの結果が出る。うまくいきますように!", "指を交差させて、幸運を祈るしぐさから"),
+    ("slipped_my_mind", "It slipped my mind.", "うっかり忘れてた", "Sorry, your birthday slipped my mind.", "ごめん、誕生日うっかり忘れてた", "forgot よりやわらかい言い方"),
+    ("count_me_in", "Count me in.", "わたしも入れて", "A ski trip in January? Count me in!", "1月にスキー旅行?わたしも行く!", "誘いに乗るときのひとこと"),
+    ("take_your_time", "Take your time.", "ゆっくりでいいよ", "No rush. Take your time.", "急がなくていいよ。ゆっくりで", "相手をせかさないやさしい一言"),
+    ("speak_of_the_devil", "Speak of the devil.", "うわさをすれば", "Speak of the devil, here comes Ken!", "うわさをすれば、ケンが来た!", "悪口じゃなくても使えるよ"),
+    ("not_my_cup_of_tea", "It's not my cup of tea.", "わたしの好みじゃない", "Horror movies aren't my cup of tea.", "ホラー映画は好みじゃないんだ", "「紅茶」じゃなく、好みの話"),
+    ("running_late", "I'm running late.", "ちょっと遅れそう", "I'm running late. I'll be there in ten minutes.", "ちょっと遅れそう。10分で着くよ", "走ってなくても使えるよ"),
 ]
 
 
