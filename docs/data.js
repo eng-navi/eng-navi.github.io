@@ -4294,5 +4294,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 225,
+    "text": "When you're buried in small tasks, it's easy to lose sight of the big picture.",
+    "target": "lose sight of the big picture",
+    "glossary": [
+      "lose sight of X：Xを見失う",
+      "the big picture：全体像、大局",
+      "be buried in X：Xに埋もれる、追われる"
+    ],
+    "translation": "細かい作業に追われていると、全体像を見失いやすい。",
+    "explanation": "lose sight of は「〜が見えなくなる、〜を忘れる」。the big picture は「全体の状況」です。\n細かいことに気をとられて、本来の目的を忘れるときに使います。",
+    "audio": "audio/q225.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
