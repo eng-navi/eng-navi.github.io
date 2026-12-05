@@ -39,6 +39,33 @@ def english_only(diffs):
     return diffs and all(re.fullmatch(r"[a-z ]+", b or "") and re.fullmatch(r"[ぁ-ゖー]+", a or "") for a, b in diffs)
 
 
+# 聞き取りが漢字で書き戻すと pykakasi が別の読みにする語(読みは同じ)。台本がひらがなのときだけ、聞き取り側をひらがなに戻す。
+# ひらがなの台本を TTS が別の読みにすることはないので安全。読みそのものが違う組(じゅっぷん/じゅうぶん など)は絶対に入れない
+# 台本のひらがな → 聞き取りが書き戻す漢字。台本にそのひらがながあるときだけ戻す(2026-12-05、163文で確認)
+SAME = {"あと": "後", "うしろ": "後ろ", "かたまり": "塊", "いった": "行った", "ことわ": "断", "じゅっぷん": "10分", "やく": "訳"}
+KANA = r"[ぁ-ゖー]+"
+
+
+def judge(text, heard):
+    """(ok, r, diffs, auto)。auto=書き方のずれとして直した語(確認用に1行で出す)。
+    一致率 0.9 以上でも、ひらがな→別のひらがなの置きかえ(直訳→ちくやく、出なさい→出るなさい)があれば ✗"""
+    auto = []
+    for hira, kanji in sorted(SAME.items(), key=lambda kv: -len(kv[1])):
+        kata = "".join(chr(ord(c) + 96) if "ぁ" <= c <= "ゖ" else c for c in hira)
+        if (hira in text or kata in text) and kanji in heard:
+            heard = heard.replace(kanji, hira)
+            auto.append(hira)
+    a, b = kana(text), kana(heard)
+    sm = difflib.SequenceMatcher(None, a, b)
+    r = sm.ratio()
+    diffs = [(a[i1:i2], b[j1:j2]) for op, i1, i2, j1, j2 in sm.get_opcodes() if op != "equal"]
+    # ひらがな(と数字)だけのずれ=読みのずれ。置きかえ・抜け・増え のどれでも ✗(英字が入るずれは english_only で判断)
+    swap = [(x, y) for x, y in diffs if re.fullmatch(r"[ぁ-ゖー0-9]*", x) and re.fullmatch(KANA + "|", y)
+            and not (re.fullmatch(r"[0-9]+", x) and re.fullmatch(KANA, y or "") and len(y) <= 3)]  # 1回→一回(いっ)・3つ→三つ(みっ)
+    ok = (r >= 0.9 and not swap) or english_only(diffs)
+    return ok, r, diffs, auto if ok else []
+
+
 def main(path):
     """--quiet:✓ は出さず、要確認だけ出す(トークン節約)。一度 ✓ になった音声は cache/yomi_ok.json に覚えて飛ばす"""
     quiet = "--quiet" in sys.argv
@@ -54,10 +81,9 @@ def main(path):
     for x in todo:
         segs, _ = model.transcribe(load(x["mp3"]), language="ja", beam_size=5)
         heard = "".join(s.text for s in segs)
-        a, b = kana(x["text"]), kana(heard)
-        r = difflib.SequenceMatcher(None, a, b).ratio()
-        diffs = [(a[i1:i2], b[j1:j2]) for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b).get_opcodes() if op != "equal"]
-        ok = r >= 0.9 or english_only(diffs)
+        ok, r, diffs, auto = judge(x["text"], heard)
+        if auto:
+            print(f"△ 自動OK(書き方のずれ {auto}):{x['text']}")
         bad += not ok
         if ok:
             ok_cache.add(x["mp3"])
