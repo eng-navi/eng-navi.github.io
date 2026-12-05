@@ -4332,5 +4332,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 227,
+    "category": "動名詞",
+    "question": "This museum is worth ( ) at least once.",
+    "options": [
+      "visiting",
+      "to visit"
+    ],
+    "answer": 1,
+    "translation": "この美術館は、少なくとも一度は訪れる価値がある。",
+    "explanation": "「〜する価値がある」は、〈be worth + 動名詞〉で表します。\n\nworth のうしろには to 不定詞ではなく、動名詞がきます。\nまた、主語の This museum は「訪れられる」側ですが、being visited とはせず、visiting のままで使います。\n\nしたがって、①visiting が正解。",
+    "audio": "audio/q227.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
