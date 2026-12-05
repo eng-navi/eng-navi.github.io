@@ -640,6 +640,10 @@ def run():
     mp.push([str(LOG)], "やさしい英文読解のリールを投稿")
 
 
+import daily as _dy  # scripts_daily/yasashii_*.py のキャプション・コメント
+TEXTS.update(_dy.load("yasashii")["TEXTS"])
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "list"
     if cmd == "add":

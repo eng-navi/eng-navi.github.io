@@ -824,6 +824,10 @@ def render(no):
     return out
 
 
+import daily as _dy  # scripts_daily/mimitore_*.py の台本
+QS.update(_dy.load("mimitore")["QS"])
+
+
 if __name__ == "__main__":
     for a in sys.argv[1:] or ["1"]:
         render(int(a))

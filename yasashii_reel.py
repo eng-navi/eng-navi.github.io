@@ -501,6 +501,12 @@ def render(no):
     return gr.render(0, no, OUT / f"yasashii_{no:03d}.mp4")
 
 
+import daily as _dy  # scripts_daily/yasashii_*.py の台本
+_d = _dy.load("yasashii")
+LESSONS += _d["LESSONS"]
+sr.DISP.update(_d["DISP"])
+
+
 if __name__ == "__main__":
     import subprocess
     for a in sys.argv[1:] or ["1"]:

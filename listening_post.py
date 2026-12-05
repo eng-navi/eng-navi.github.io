@@ -1029,6 +1029,10 @@ def run():
     mp.push([str(LOG)], "リスニングリールを投稿")
 
 
+import daily as _dy  # scripts_daily/mimitore_*.py のキャプション・コメント
+TEXTS.update(_dy.load("mimitore")["TEXTS"])
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "list"
     if cmd == "add":

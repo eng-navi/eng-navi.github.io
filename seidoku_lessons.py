@@ -440,3 +440,9 @@ TEXTS.update({
     30: {'caption': 'A ten-minute walk が主語、どう訳す?🔍\n人ではない主語(無生物主語)は「〜すれば」「〜のおかげで」と条件・原因に直すと自然。英語らしい発想を1文で。\n正しい訳は 1 か 2 か、コメントで👇\n\n#英文読解 #無生物主語 #和訳のコツ #大学受験英語 #英検準1級',
          'comment': '✅ 正解は 1\nThis photo always reminds me of my school days.\nこの写真を見ると、いつも学生時代を思い出す。\n\n━━ 詳しい解説 ━━\n① remind 人 of 〜 =「人に〜を思い出させる」。\n② 主語の This photo を「この写真を見ると」と条件に直すと自然。\n\n✗ 2 は remind を「知らせる」と読んだワナ。\n\n📝 動画の英文\nA ten-minute walk will take you to the station.\n10分歩けば、駅に着きます。'},
 })
+
+import daily as _dy  # scripts_daily/seidoku_*.py の台本(1日分ずつ小さいファイルで足す)
+_d = _dy.load("seidoku")
+LESSONS += _d["LESSONS"]
+DISP.update(_d["DISP"])
+TEXTS.update(_d["TEXTS"])
