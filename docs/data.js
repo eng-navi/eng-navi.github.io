@@ -4313,5 +4313,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 226,
+    "category": "時制",
+    "question": "The new branch ( ) next month in Osaka.",
+    "options": [
+      "opened",
+      "will open"
+    ],
+    "answer": 2,
+    "translation": "新しい支店は来月大阪にオープンする。",
+    "explanation": "next month(来月)という未来を表す語句があるので、未来の形を選びます。\n時を表す語句が、時制を決める手がかりになります。\n\nしたがって、②will open が正解。",
+    "audio": "audio/q226.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
