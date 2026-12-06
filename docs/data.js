@@ -4389,5 +4389,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 230,
+    "category": "動名詞",
+    "question": "I'm really looking forward to ( ) you at the party.",
+    "options": [
+      "seeing",
+      "see"
+    ],
+    "answer": 1,
+    "translation": "パーティーで会えるのを本当に楽しみにしています。",
+    "explanation": "「〜するのを楽しみに待つ」は〈look forward to + 動名詞〉で表します。\nこの to は不定詞ではなく前置詞なので、うしろには動名詞がきます。\n\nしたがって、①seeing が正解。",
+    "audio": "audio/q230.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
