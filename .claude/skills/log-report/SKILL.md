@@ -28,16 +28,7 @@ description: 本人の「英語の勉強ログ」の毎日の報告。「ログ�
 4. 見せるのは「eng_navi の文/quizify の文/画像のパス」の3つだけ。
 
 ## 「OK」「投稿して」「発信して」と言われたとき
-**`log_post.py` があれば:** `python3 log_post.py out/log_drafts/<日付>.post.json` を実行し、結果を1〜2行で伝える。
-(プレビューのときに、eng_navi の文・quizify の文・画像のパスを `<日付>.post.json` に保存しておく)
-
-**まだなければ、先に1回だけ作る(本人に「最初の1回だけ作ります」と伝えてから)。仕様:**
-- 入力:`{"date","eng":eng_navi の文,"quizify":言いかえ文,"image":画像のパス}`
-- Threads:
-  - eng_navi:threads.py の `load_env()` と `publish(text, topic_tag=...)`(threads.py:108 に使い方の例がある)で、topic_tag="英語の勉強ログ"
-  - quizify:鍵は QUIZIFY_THREADS_USER_ID / QUIZIFY_THREADS_ACCESS_TOKEN(quizify_threads.py の `use_account()` を参考に)。トピックは付けなくてよい
-- ストーリー(画像):インスタの API は公開 URL の画像しか受け付けない → 画像を `docs/stories/log/<日付>.png` にコピー → commit/push → URL(https://eng-navi.github.io/stories/log/<日付>.png)が開けるまで待つ → 各アカウントで `media_type=STORIES, image_url=…` を作成して公開。post.py の `api()`・`wait_until_ready()`・`post_story()`(動画用、post.py:196)の書き方をまねる。
-- 対象アカウント(.env の鍵の頭):IG_(eng_navi)・QUIZIFY_IG_・EAR_IG_(耳トレ)・EASY_IG_(やさしい英文読解)・GEO_IG_(差がつく英文読解)。VOX_/IVY_/MANGA_/SCI_/SEA_ は止めたアカウントなので入れない(入れるか迷ったら本人に聞く)。
-- 1つ失敗してもほかは続け、最後に「成功/失敗」を一覧で出す。同じ日を2回出さないよう、出したものは log_post_done.json に記録する。
-- 最初はストーリー1アカウント(eng_navi)だけで試し、本人の OK のあと全部に。
-- 作ったら、この節を「log_post.py を実行」だけに短くし、commit/push。X(Buffer)はつないでから足す。
+- `python3 log_post.py out/log_drafts/<日付>.post.json` を実行し、結果を1〜2行で伝える。
+- プレビューのときに `<日付>.post.json`(date・eng・quizify・image、ツリーの日は reply / reply_quizify)を保存しておく。
+- 出す先:Threads eng_navi・quizify(トピック #英語の勉強ログ)/X @daily_eigo_log(2つ目の Buffer・本文の最後に #英語の勉強ログ)/ストーリー5つ(eng_navi・quizify・差がつく・耳トレ・やさしい)。止めたアカウント(VOX/IVY/MANGA/SCI/SEA)には出さない。
+- 出したものは log_post_done.json に記録され、もう一度実行しても同じ先には出ない(失敗した先だけやり直せる)。
