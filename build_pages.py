@@ -224,7 +224,7 @@ def build(site, quizzes):
     today = date.today().isoformat()
     urls = [f"{SITE_URL}/", f"{SITE_URL}/q/"] + [f"{SITE_URL}/q/{n}/" for n in nos]
     # フレーズ集・4コマのページも載せる
-    for sub in ("list", "manga"):
+    for sub in ("list", "manga", "log"):
         if (site / sub / "index.html").exists():
             urls.append(f"{SITE_URL}/{sub}/")
         urls += [f"{SITE_URL}/{sub}/{d.name}/" for d in sorted((site / sub).glob("*/")) if (d / "index.html").exists()]
