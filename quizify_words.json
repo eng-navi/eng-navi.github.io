@@ -1415,27 +1415,6 @@
    "source": null
   },
   {
-   "word": "thaw",
-   "no": 376,
-   "status": "投稿済み",
-   "date": "2026-12-05",
-   "source": null
-  },
-  {
-   "word": "obstacle",
-   "no": 377,
-   "status": "投稿済み",
-   "date": "2026-12-05",
-   "source": null
-  },
-  {
-   "word": "impractical",
-   "no": 378,
-   "status": "投稿済み",
-   "date": "2026-12-05",
-   "source": null
-  },
-  {
    "word": "obsolete",
    "no": 340,
    "status": "投稿済み",
@@ -1688,6 +1667,27 @@
    "source": null
   },
   {
+   "word": "thaw",
+   "no": 376,
+   "status": "投稿済み",
+   "date": "2026-12-05",
+   "source": null
+  },
+  {
+   "word": "obstacle",
+   "no": 377,
+   "status": "投稿済み",
+   "date": "2026-12-05",
+   "source": null
+  },
+  {
+   "word": "impractical",
+   "no": 378,
+   "status": "投稿済み",
+   "date": "2026-12-05",
+   "source": null
+  },
+  {
    "word": "mainstream",
    "no": 379,
    "status": "予定",
@@ -1832,6 +1832,153 @@
    "no": 399,
    "status": "予定",
    "date": "2026-12-05",
+   "source": null
+  },
+  {
+   "word": "frustrated",
+   "no": 400,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "underrate",
+   "no": 401,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "merge",
+   "no": 402,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "distract",
+   "no": 403,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "browse",
+   "no": 404,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "circulation",
+   "no": 405,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "admission",
+   "no": 406,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "digestion",
+   "no": 407,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "alteration",
+   "no": 408,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "violation",
+   "no": 409,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "suspend",
+   "no": 410,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "transaction",
+   "no": 411,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "coverage",
+   "no": 412,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "incentive",
+   "no": 413,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "diagnose",
+   "no": 414,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "hesitant",
+   "no": 415,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "downturn",
+   "no": 416,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "evacuate",
+   "no": 417,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "assert",
+   "no": 418,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "hygiene",
+   "no": 419,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "breakthrough",
+   "no": 420,
+   "status": "予定",
+   "date": "2026-12-06",
    "source": null
   }
  ],
@@ -2922,20 +3069,6 @@
    "source": null
   },
   {
-   "word": "be appropriate for A",
-   "no": 231,
-   "status": "投稿済み",
-   "date": "2026-12-06",
-   "source": null
-  },
-  {
-   "word": "in public",
-   "no": 232,
-   "status": "投稿済み",
-   "date": "2026-12-06",
-   "source": null
-  },
-  {
    "word": "in contrast to A",
    "no": 233,
    "status": "予定",
@@ -3017,6 +3150,118 @@
    "no": 244,
    "status": "予定",
    "date": "2026-12-05",
+   "source": null
+  },
+  {
+   "word": "be appropriate for A",
+   "no": 231,
+   "status": "投稿済み",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "in public",
+   "no": 232,
+   "status": "投稿済み",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "manage to do",
+   "no": 245,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "make an attempt to do",
+   "no": 246,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "associate A with B",
+   "no": 247,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "identify A as B",
+   "no": 248,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "earn a living",
+   "no": 249,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "seek advice from A",
+   "no": 250,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "reflect on A",
+   "no": 251,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "adapt to A",
+   "no": 252,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "respond to A",
+   "no": 253,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "exchange A for B",
+   "no": 254,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "attract attention",
+   "no": 255,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "on display",
+   "no": 256,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "remove A from B",
+   "no": 257,
+   "status": "予定",
+   "date": "2026-12-06",
+   "source": null
+  },
+  {
+   "word": "free of charge",
+   "no": 258,
+   "status": "予定",
+   "date": "2026-12-06",
    "source": null
   }
  ]
