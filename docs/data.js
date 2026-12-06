@@ -4351,5 +4351,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 228,
+    "text": "You can't keep turning a blind eye to the dishes piling up in the sink.",
+    "target": "turning a blind eye to",
+    "glossary": [
+      "turn a blind eye to X：Xを見て見ぬふりをする",
+      "pile up：たまる、積み重なる",
+      "sink：(台所の)流し"
+    ],
+    "translation": "流しにたまっていくお皿を、ずっと見て見ぬふりはできないよ。",
+    "explanation": "turn a blind eye to は「〜に見えないほうの目を向ける」、つまり「わかっているのに見ないふりをする」という意味です。\nここでは、洗い物がたまっているのに気づかないふりを続けている相手に、ひとこと言っている場面です。",
+    "audio": "audio/q228.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
