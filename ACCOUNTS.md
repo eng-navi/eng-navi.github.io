@@ -54,7 +54,7 @@
 - **本の表紙はスクショを使ってよい**(引用の範囲・2026-11-29 ユーザー)。assets/books/<key>.png に保存して、次回からも使う(本の中身のページは今まで通り使わない)。
 - **本の紹介リールは `.venv-tts/bin/python promo_book.py <key>`**(2026-11-29 ユーザー:文字だけはダメ。スピークの紹介リールと同じ作り=Otani の声1.6倍+字幕ポン+英文を Liam が読む+最初の約2秒で曲の盛り上がりに合わせてフック+効果音+PR札)。promo_review.py(文字だけ)は使わない。**最後の案内は「プロフィールのリンク」ではなくハイライト**(2026-11-30 ユーザー):スピークと同じプロフィールの見本+赤い丸+指でタップ。本の場面からは右下に「ハイライト『英文が読める本』にまとめています」の札を出し続ける。ハイライト名は本ごとに promo_book.HL(リーディング教本=英文が読める本。各アカウントに同じ名前で作ってある)。アカウントごとに `promo_book.py <key> seidoku.lab yasashii.dokkai quizify_english eng_navi` で名前を変えて書き出す。中身は note のインタビューから。図解は note_images.py の PNG を使い回す。
 - 写真は CC0(Openverse の StockSnap。ブラウザの UA+referer で取得)、キャプションにクレジット。
-- 音楽は Uppbeat(キャプションに「Music: 曲名 / 作者 — Music from #Uppbeat (free for Creators!)」)。曲は assets/bgm/。
+- 音楽は Uppbeat(キャプションに「Music: 曲名 / 作者 — Music from #Uppbeat (free for Creators!)」)。曲は assets/bgm/(19曲・2026-12-06 にダウンロードから集約)。一覧は assets/bgm/README.md、聞き比べは `open assets/bgm/index.html`(クレジットのコピーボタンつき)。
 - **試し作りは Kokoro(無料・クレジット0)**(2026-11-30 ユーザー):新しい形・テスト版・台本の流れの確認は `TTS_DRAFT=1`(または `--draft`)をつけて作る。声は全部 Mac の中の Kokoro(日本語 jf_alpha・英語 af/bf/am/bm)、キャッシュは cache/draft_tts、書き出しは「〜_draft.mp4」(予約には使わない・YouTube の説明欄も上書きしない)。OK が出てから本番を ElevenLabs で作る。
 - ElevenLabs:クレジットが切れたら止めてユーザーに言う。勝手に別の声に替えない。声の大きさはそろえる(loudnorm/alimiter、歪ませない)。
 - 日本語ナレーションは eleven_v3、英文は eleven_multilingual_v2。**日本語の速さは全アカウント 1.45倍**(2026-11-28 ユーザー「この速さで」。grammar_reel.JA_TEMPO)。
