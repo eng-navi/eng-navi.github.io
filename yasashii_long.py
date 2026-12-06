@@ -1,19 +1,12 @@
-"""やさしい英文読解(@yasashii.dokkai)のリールを、YouTube の横長の解説動画(1テーマ1本)にまとめる。
-作りは seidoku_long.py と同じ(リールの声を使い回す)。テーマごとの台本は THEMES に書く。
+"""やさしい英文読解(@yasashii.dokkai)の YouTube 解説版(横長・1テーマ1本)の台本(THEMES)。
+作るのは reading_long.py(差がつく英文読解と共通):
 
-    python3 yasashii_long.py test svoc --draft    # 1問だけの試し版(Kokoro)→ out/yt_explain/yasashii_svoc_test_draft.mp4
-    python3 yasashii_long.py build svoc           # 本番 → out/yt_explain/yasashii_svoc.mp4 と .txt・サムネ
+    python3 reading_long.py yasashii test svoc --draft   # 1問だけの試し版(Kokoro)
+    python3 reading_long.py yasashii build svoc          # 本番 → out/yt_explain/yasashii_svoc.mp4 と .txt・サムネ
+    python3 reading_long.py yasashii txt svoc            # 説明欄(.txt)とサムネだけ作り直す(動画は作らない)
 """
-import subprocess
 import sys
-from pathlib import Path
 
-import grammar_reel as gr
-import yasashii_reel as yr  # sr.sentence_card を二重の札の版にする
-import seidoku_long as sl
-import yt_explain as ye
-
-ROOT = Path(__file__).parent
 DISP = {"エスブイシー": "SVC", "エスブイオーオー": "SVOO", "エスブイオーシー": "SVOC", "オー": "O", "シー": "C",
         "ジス・オールド・ボックス": "This old box", "ア・ナイス・テーブル": "a nice table", "メイク": "make",
         "ショウ・ミー・ザ・ウェイ": "show me the way", "ショウ": "show", "キープ・ザ・ドア・クローズド": "keep the door closed",
@@ -217,27 +210,7 @@ DISP.update({"ヒズ・プラン・イズ": "His plan is", "トゥー・スタ�
              "エクスプレインド・トゥー・アス": "explained to us", "トゥー・アス": "to us"})
 
 
-def setup(key):
-    T = THEMES[key]
-    ye.DISP.update(DISP)
-    sl.lesson = lambda no: next(x for x in yr.LESSONS if x["no"] == no)
-    sl.APP_SAY = T["app"]
-    sl.INTRO, sl.SUMMARY, sl.SUMMARY_SAY, sl.END_HOOK = T["intro"], T["summary"], T["summary_say"], T["end_hook"]
-    sl.LABEL, sl.HINT, sl.SUM_TITLE, sl.MID_SAY = T["label"], T["hint"], T["sum_title"], T["mid"]
-    sl.META, sl.PERSON, sl.SEED, sl.ANS_LINES = T["meta"], T["person"], "yasashii_long_", True
-    return T
 
-
-if __name__ == "__main__":
-    cmd, key = sys.argv[1], sys.argv[2]
-    T = setup(key)
-    if cmd == "test":
-        S, _ = sl.build(T["nos"][-1:])
-        out = ye.render(S, ye.OUT / f"yasashii_{key}_test.mp4")
-    else:
-        nos = T["nos"]
-        S, chapters = sl.build(nos, mid_after=round(len(nos) * 0.6))
-        out = ye.render(S, ye.OUT / f"yasashii_{key}.mp4")
-        if not gr.DRAFT: sl.write_txt(f"yasashii_{key}", chapters, sum(x[0] for x in S))
-    print(subprocess.run([str(ROOT / ".venv-tts/bin/python"), str(ROOT / "yomi_check.py"), str(out.with_suffix(".voice.json")), "--quiet"],
-                         capture_output=True, text=True).stdout.strip())
+if __name__ == "__main__":  # 前の呼び方(python3 yasashii_long.py test svoc)も使えるように
+    import reading_long
+    reading_long.main(["yasashii"] + sys.argv[1:])
