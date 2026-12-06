@@ -49,6 +49,7 @@ def sentence_card(base, t, lines, show, labels=None, y=650, d=0.1, title="英文
     done, yy = set(), 96 + top
     for li, segs in enumerate(lines):
         x = 64
+        right_b = right_t = -1e9  # この行で最後に置いた札の右端(下・上)。重なるときは右へずらす
         for si, (s, tag) in enumerate(segs):
             main, sub = parts(tag)
             s = vis(s, tag)
@@ -67,12 +68,14 @@ def sentence_card(base, t, lines, show, labels=None, y=650, d=0.1, title="英文
                     lab = labels.get(main, main)
                     lw, lh = gr.text_w(lf, lab) + 36, 46
                     lx, ly = x + lead + (w - lead) / 2 - lw / 2, yy + size * 1.5
+                    lx = max(lx, right_b + 8); right_b = lx + lw
                     g.rounded_rectangle([lx, ly, lx + lw, ly + lh], lh // 2, fill=GREEN + (255,))
                     g.text((lx + lw / 2, ly + lh / 2), lab, font=lf, fill=(255, 255, 255, 255), anchor="mm")
             if sub and f"in:{main}" in show:  # カタマリの中の札(上・オレンジ)
                 lab = labels.get(sub, sub)
                 lw, lh = gr.text_w(sf, lab) + 26, 38
                 lx, ly = x + lead + (w - lead) / 2 - lw / 2, yy - top - 6
+                lx = max(lx, right_t + 8); right_t = lx + lw
                 g.rounded_rectangle([lx, ly, lx + lw, ly + lh], lh // 2, fill=(255, 255, 255, 255), outline=SUB + (255,), width=3)
                 g.text((lx + lw / 2, ly + lh / 2), lab, font=sf, fill=SUB + (255,), anchor="mm")
             x += w
@@ -504,6 +507,16 @@ def render(no):
 import daily as _dy  # scripts_daily/yasashii_*.py の台本
 _d = _dy.load("yasashii")
 LESSONS += _d["LESSONS"]
+
+
+def _no_sub(v):  # ₁ ₂ はフォントにない(□になる)ので 1 2 に
+    if isinstance(v, str): return v.replace("₁", "1").replace("₂", "2")
+    if isinstance(v, dict): return {_no_sub(k): _no_sub(x) for k, x in v.items()}
+    if isinstance(v, (list, tuple, set)): return type(v)(_no_sub(x) for x in v)
+    return v
+
+
+LESSONS[:] = [_no_sub(L) for L in LESSONS]
 sr.DISP.update(_d["DISP"])
 
 

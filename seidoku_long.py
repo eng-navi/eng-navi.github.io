@@ -56,6 +56,14 @@ SUMMARY = [("What / How / Whether 〜", "長い主語(〜こと・〜か)", "Wha
            ("the idea that 〜", "同格の that(という)", "The idea that robots …")]
 SUMMARY_SAY = "まとめです。長い英文は、まず、*主語と動詞*をさがす。主語が長いとき、文の頭に飾りがあるとき、主語と動詞のあいだに説明があるとき。この3つを見分けられれば、訳しにくい英文も、*型で読めます*。"
 END_HOOK = "構文の型が見えると、長い英文も、こわくなくなります。"
+# 別のシリーズ(yasashii_long.py など)が差し替えられるように(既定値は今の差がつく英文読解と同じ)
+LABEL = "英文読解・大学受験・英検準1級"
+HINT = "*主語* と *動詞* はどこ?"
+SUM_TITLE = "まとめ|長い英文の読み方"
+MID_SAY = "ここまでで、型は見えてきましたか?問題で読めても、*自分で長い英文を読む*と、まだ止まる。そこは、*一冊を通して型を体に入れる*と、ぐっと楽になります。"
+PERSON = 2
+ANS_LINES = False  # True:応用の正解の訳を選択肢の行ごとに(変なところで折り返さない)
+SEED = "seidoku_long_"
 
 
 META = dict(
@@ -81,12 +89,12 @@ def write_txt(key, chapters, total):
     V = META
     desc = (f"📚 英文読解の復習・音声つきのページ(無料)はこちら👇\nhttps://eng-navi.github.io/?utm_source=youtube\n\n"
             f"{V['overview'].strip()}\n\n"
-            f"{yt_cta.flow(V['book'], V['topic'], seed='seidoku_long_' + key, moment=V['moment'])}\n\n▼ チャプター\n{chap}\n\n"
+            f"{yt_cta.flow(V['book'], V['topic'], seed=SEED + key, moment=V['moment'])}\n\n▼ チャプター\n{chap}\n\n"
             f"{gr.TRACKS[0]['credit']}\n\n{V['hashtags']}")
     txt = ye.OUT / f"{key}.txt"
     txt.write_text(f"タイトル:\n{V['title']}\n\nタイトル案B(ずらし):\n{V['title_b']}\n\n説明欄:\n{desc}\n\n"
                    f"タグ(詳細設定の「タグ」にそのまま貼る):\n{V['tags']}\n\n固定コメント(投稿後にコメントして「固定」):\n{yt_cta.pinned(V['topic'])}\n")
-    yt_thumb.make(*V["thumb"], yt_thumb.PEOPLE[2], ye.OUT / f"{key}_thumb.jpg")
+    yt_thumb.make(*V["thumb"], yt_thumb.PEOPLE[PERSON], ye.OUT / f"{key}_thumb.jpg")
     print(txt, stamp(total))
 
 
@@ -123,7 +131,7 @@ def build(nos, mid_after=None):
         sr.sentence_card(b, t, L["lines"], show, L["labels"], y=170, d=d, size=size)
 
     l1, l2, say = INTRO
-    label = "英文読解・大学受験・英検準1級"
+    label = LABEL
     pw = 140 + int(gr.jp(34).getlength(label))
     scene(lambda b, t, D: (ye.header(b, t, l1, l2, y=280, s1=64, s2=110), ye.step_pill(b, t, "英", label, x=(W - pw) / 2, y=600)),
           [("ja", say)], chap="はじめに")
@@ -133,7 +141,7 @@ def build(nos, mid_after=None):
         qa = f"第{i}問。この英文、やくせますか?"
         tip = sr.dur("ja", qa) + 0.6 + sr.dur("m", L["en"]) + 0.4
         scene(lambda b, t, D, L=L, i=i, tip=tip: (ye.step_pill(b, t, f"Q{i}", "問題"), sent(b, t, L, set()),
-                                                  ye.right_card(b, t, "考えるヒント", [("*主語* と *動詞* はどこ?", 50, True)], x=1060, y=170, w=780, d=0.4),
+                                                  ye.right_card(b, t, "考えるヒント", [(HINT, 50, True)], x=1060, y=170, w=780, d=0.4),
                                                   ye.pause_tip(b, t, D, d=tip, x=1110, y=420)),
               [("ja", qa), ("gap", "0.6"), ("m", L["en"]), ("gap", "3.2")], chap=f"第{i}問 {L['theme']}")
         for sno, name, s1, s2, show, ssay in L["steps"]:
@@ -153,14 +161,14 @@ def build(nos, mid_after=None):
         a = q["answer"]
         expl = lambda b, t, D, q=q, i=i, a=a: (
             ye.step_pill(b, t, f"Q{i}", "応用の答え"), sr.quiz_card(b, 99, q["en"], q["chs"], y=170, d=0.0),
-            ye.right_card(b, t, "正解", [(f"正解は *{a}*", 52, True), ("".join(q["chs"][a - 1]), 38, False)], x=1060, y=170, w=780))
+            ye.right_card(b, t, "正解", [(f"正解は *{a}*", 52, True)] + ([(r, 38, False) for r in q["chs"][a - 1]] if ANS_LINES else [("".join(q["chs"][a - 1]), 38, False)]), x=1060, y=170, w=780))
         scene(expl, [("ja", f"正解は、{a}番。"), ("ja", APP_SAY[no])])
         if i == mid_after:
             # 途中の案内:解説の画面のまま、解説の続きとして(商品名は出さない・右上に小さく PR)
             scene(lambda b, t, D, expl=expl: (expl(b, 99, D), ye.next_badge(b, t)),
-                  [("ja", "ここまでで、型は見えてきましたか?問題で読めても、*自分で長い英文を読む*と、まだ止まる。そこは、*一冊を通して型を体に入れる*と、ぐっと楽になります。")])
-    scene(lambda b, t, D: ye.summary_card(b, t, SUMMARY, y=50, title="まとめ|長い英文の読み方"), [("ja", SUMMARY_SAY)], chap="まとめ")
-    scene(lambda b, t, D: (ye.summary_card(b, 99, SUMMARY, y=50, title="まとめ|長い英文の読み方"), ye.next_steps(b, t, D, y=830)),
+                  [("ja", MID_SAY)])
+    scene(lambda b, t, D: ye.summary_card(b, t, SUMMARY, y=50, title=SUM_TITLE), [("ja", SUMMARY_SAY)], chap="まとめ")
+    scene(lambda b, t, D: (ye.summary_card(b, 99, SUMMARY, y=50, title=SUM_TITLE), ye.next_steps(b, t, D, y=830)),
           [("ja", END_HOOK + ye.END_FLOW)], chap="次の一歩")
     return S, chapters
 
