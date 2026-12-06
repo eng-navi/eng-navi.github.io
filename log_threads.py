@@ -1,4 +1,4 @@
-"""英検1級への道(本人の勉強記録)。
+"""英語の勉強ログ(本人の毎日の勉強記録)。
 eng_navi の Threads から TAG を付けた投稿を集めて log_posts.json にため、
 docs/log/(新しい順の1ページ)と docs/log/<年>-w<週>/(週ごと)を書き出す。
 
@@ -20,9 +20,9 @@ DATA = ROOT / "log_posts.json"
 OUT = ROOT / "docs" / "log"
 API = "https://graph.threads.net/v1.0"
 JST = timezone(timedelta(hours=9))
-TAG = "英検1級への道"          # Threads のトピック(#英検1級への道)
+TAG = "英語の勉強ログ"          # Threads のトピック(#英語の勉強ログ)
 START = "2026-12-06"            # 記録を始めた日(Day の数え方の起点)
-GOAL = "TOEIC 900 から、英検準1級 → 英検1級へ"
+GOAL = "TOEIC 900 の運営者が、毎日の英語の勉強を記録しています"
 # 今使っている教材:(名前, 一言, リンク)。リンクは Amazon のストーリー用トラッキングID か /go/?from=log
 MATERIALS = []
 e = html.escape
@@ -143,17 +143,17 @@ def build():
         f'<a href="/log/{k}/">{md(week_range(k)[0])}〜{md(week_range(k)[1])}</a>' for k in sorted(weeks, reverse=True))
     for k, ps in weeks.items():
         mon, sun = week_range(k)
-        title = f"英検1級への道|{mon.year}年{md(mon)}〜{md(sun)}の勉強記録(TOEIC900から)"
-        body = (f'<p class="lead"><a href="/log/">← 英検1級への道(すべての記録)</a></p><h1>{e(title)}</h1>'
+        title = f"英語の勉強ログ|{mon.year}年{md(mon)}〜{md(sun)}の記録(TOEIC900から)"
+        body = (f'<p class="lead"><a href="/log/">← 英語の勉強ログ(すべての記録)</a></p><h1>{e(title)}</h1>'
                 f'<p class="lead">{e(GOAL)}。この週の記録 {len(ps)} 件。</p>{posts_html(ps)}{materials_html()}{FOOT}')
         (OUT / k).mkdir(exist_ok=True)
-        (OUT / k / "index.html").write_text(page(title, f"{md(mon)}〜{md(sun)}の英検1級の勉強記録。やった量・点数・使った教材。", body))
+        (OUT / k / "index.html").write_text(page(title, f"{md(mon)}〜{md(sun)}の英語の勉強記録。やった量・点数・使った教材。", body))
     latest = posts[0]["time"][:10] if posts else START
-    intro = (f'<h1>英検1級への道</h1><p class="lead">{e(GOAL)}。運営者が毎日の勉強を記録しています'
+    intro = (f'<h1>英語の勉強ログ</h1><p class="lead">{e(GOAL)}'
              f'(Day {day_no(latest)}・新しい順)。</p>')
     weeks_box = f'<div class="weeks">{week_links}</div>' if week_links else ""
     feed = posts_html(posts) or '<div class="empty">ここに毎日の記録がたまっていきます。</div>'
-    (OUT / "index.html").write_text(page("英検1級への道|TOEIC900からの勉強記録", "TOEIC900から英検準1級・1級を目指す毎日の勉強記録。やった量・点数・使っている教材。",
+    (OUT / "index.html").write_text(page("英語の勉強ログ|TOEIC900からの毎日の勉強記録", "TOEIC900の運営者が毎日の英語の勉強を記録。やった量・点数・使っている教材。",
                                          intro + weeks_box + materials_html() + feed + FOOT))
     print(f"log: {len(posts)}件 / {len(weeks)}週")
 

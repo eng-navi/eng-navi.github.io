@@ -178,7 +178,7 @@ jobs:
         env:
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-      - name: 英検1級への道(Threads の記録 → /log/)
+      - name: 英語の勉強ログ(Threads の記録 → /log/)
         if: always()
         run: |
           git pull -q --rebase --autostash || true
@@ -186,7 +186,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain log_posts.json docs/log)" ]; then
-            git add log_posts.json docs/log && git commit -q -m "英検1級への道の記録を更新" && git pull -q --rebase --autostash && git push -q
+            git add log_posts.json docs/log && git commit -q -m "英語の勉強ログを更新" && git pull -q --rebase --autostash && git push -q
           fi
         env:
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}

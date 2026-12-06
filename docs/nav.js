@@ -13,7 +13,7 @@
     { href: "/reading/", label: "TOEIC読解", note: "Part7を30秒で" },
     { href: "/study/", label: "英語の勉強法", note: "覚え方・続け方・順番" },
     { group: "運営者の記録" },
-    { href: "/log/", label: "英検1級への道", note: "TOEIC900からの毎日の勉強記録" },
+    { href: "/log/", label: "英語の勉強ログ", note: "運営者の毎日の勉強記録" },
     { group: "おすすめ" },
     { href: "/go/#tango", label: "おすすめ教材・サービス", note: "単語・文法・TOEIC・英会話・留学", pr: true },
   ];
