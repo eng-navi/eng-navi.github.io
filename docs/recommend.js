@@ -145,8 +145,6 @@ window.REVIEWS = {
 // until を過ぎると自動で出なくなる。checked は最後に Amazon・A8 で確認した日(値段は日付つきで表示する)。
 // 確認したら checked を更新する。Claude は作業のたびに、確認から3日以上たったものをリマインドする
 window.SALES = {
-  horikoshi: { text: "Kindle版が今だけ半額", until: "2026-11-05", checked: "2026-10-25" },
-  brushup: { text: "Kindle版が今だけ26%OFF", until: "2026-10-31", checked: "2026-10-25" },
   // 終了日の発表がないキャンペーンは until: null(日付は出さない)。fine は吹き出しの下に小さく出す注意書き
   speak: { text: "今なら1ヶ月180円で使い放題", until: null, checked: "2026-11-22", fine: "お試し後は年額プランに自動更新(終了24時間前まで解約OK)" },
   progrit: { text: "条件を満たすと受講料2.2万円オフ", until: null, checked: "2026-11-28", fine: "カウンセリング当日の申込・紹介・乗り換え・学生のいずれか(併用不可)" },
