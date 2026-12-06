@@ -848,5 +848,55 @@
    "torabit",
    "realize"
   ]
+ },
+ "seidoku_long_seidoku_that": {
+  "matsu": "liberty",
+  "take": "realize",
+  "ume": "sankei",
+  "extra": [
+   "torabit",
+   "qqenglish",
+   "yellow_reading"
+  ]
+ },
+ "seidoku_long_seidoku_participle": {
+  "matsu": "progrit",
+  "take": "yellow_reading",
+  "ume": "speak",
+  "extra": [
+   "sankei",
+   "torabit",
+   "hajime_dokkai"
+  ]
+ },
+ "seidoku_long_seidoku_comparison": {
+  "matsu": "liberty",
+  "take": "hajime_dokkai",
+  "ume": "torabit",
+  "extra": [
+   "sankei",
+   "yumekana",
+   "yazawa_7h"
+  ]
+ },
+ "seidoku_long_seidoku_relative": {
+  "matsu": "progrit",
+  "take": "yazawa_7h",
+  "ume": "nativecamp",
+  "extra": [
+   "sankei",
+   "audible",
+   "reading"
+  ]
+ },
+ "seidoku_long_seidoku_inversion": {
+  "matsu": "liberty",
+  "take": "reading",
+  "ume": "sankei",
+  "extra": [
+   "nativecamp",
+   "studysapuri",
+   "horikoshi"
+  ]
  }
 }
