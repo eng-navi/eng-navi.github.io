@@ -798,5 +798,55 @@
    "qqenglish",
    "reading"
   ]
+ },
+ "yasashii_long_yasashii_svoc": {
+  "matsu": "progrit",
+  "take": "reading",
+  "ume": "nativecamp",
+  "extra": [
+   "sankei",
+   "torabit",
+   "horikoshi"
+  ]
+ },
+ "yasashii_long_yasashii_subject": {
+  "matsu": "liberty",
+  "take": "horikoshi",
+  "ume": "sankei",
+  "extra": [
+   "torabit",
+   "nativecamp",
+   "brushup"
+  ]
+ },
+ "yasashii_long_yasashii_verbs": {
+  "matsu": "progrit",
+  "take": "brushup",
+  "ume": "speak",
+  "extra": [
+   "sankei",
+   "torabit",
+   "crack10"
+  ]
+ },
+ "yasashii_long_yasashii_to": {
+  "matsu": "liberty",
+  "take": "crack10",
+  "ume": "torabit",
+  "extra": [
+   "sankei",
+   "speak",
+   "classic_basic"
+  ]
+ },
+ "yasashii_long_yasashii_conj": {
+  "matsu": "progrit",
+  "take": "classic_basic",
+  "ume": "nativecamp",
+  "extra": [
+   "sankei",
+   "torabit",
+   "realize"
+  ]
  }
 }
