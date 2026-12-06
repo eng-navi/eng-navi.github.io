@@ -4370,5 +4370,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 229,
+    "category": "不定詞",
+    "question": "All visitors are supposed ( ) at the front desk before entering the lab.",
+    "options": [
+      "to sign in",
+      "signing in"
+    ],
+    "answer": 1,
+    "translation": "研究室に入る前に、来訪者は全員、受付で記帳することになっている。",
+    "explanation": "空所の前の are supposed に注目します。\n〈be supposed to + 動詞の原形〉で「〜することになっている」という決まりや予定を表します。\n\nsuppose のうしろに動名詞はきません。\n\nしたがって、①to sign in が正解。",
+    "audio": "audio/q229.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
