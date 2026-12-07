@@ -4408,5 +4408,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 231,
+    "text": "Nothing went according to plan on our first family camping trip, but we laughed the whole time.",
+    "target": "went according to plan",
+    "glossary": [
+      "go according to plan：計画どおりに進む",
+      "camping trip：キャンプ旅行",
+      "the whole time：ずっと"
+    ],
+    "translation": "初めての家族キャンプは何ひとつ計画どおりにいかなかったけど、ずっと笑っていた。",
+    "explanation": "go according to plan は「計画どおりに進む」という意味です。\nここでは Nothing が主語なので「何ひとつ計画どおりにいかなかった」となります。\nうまくいかなかったのに楽しかった、という対比がポイントです。",
+    "audio": "audio/q231.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
