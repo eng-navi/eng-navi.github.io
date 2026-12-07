@@ -6,6 +6,7 @@ docs/log/(新しい順の1ページ)と docs/log/<年>-w<週>/(週ごと)を書�
   python3 log_threads.py build    # ページだけ作り直す
 """
 import html
+import re
 import json
 import os
 import sys
@@ -25,6 +26,46 @@ START = "2026-12-06"            # 記録を始めた日(Day の数え方の起�
 GOAL = "TOEIC 900 の運営者が、毎日の英語の勉強を記録しています"
 # 今使っている教材:(名前, 一言, リンク)。リンクは Amazon のストーリー用トラッキングID か /go/?from=log
 MATERIALS = []
+# ログの本文に出てきたら青いリンクにする教材(言い方のゆれも拾う)。日ごとの下にも「この日に使った教材」でまとめる。
+# url は docs/recommend.js の ITEMS と同じもの。pixel は A8 の表示計測。
+AMZ = "https://www.amazon.co.jp/dp/{}?tag=mokumoku70e-22&linkCode=ll2&linkId={}&language=ja_JP&ref_=as_li_ss_tl"
+A8 = "https://px.a8.net/svt/ejp?a8mat={}"
+LINKS = [
+    (["英語のハノン", "ハノン", "Hanon", "HANON"], "英語のハノン 初級",
+     AMZ.format("B09NY53725", "aaa9fc05b00ffc5bcfd72de9d08bdca0"), "", "わかる文法を「口から出る」ところまで落とし込むドリル"),
+    (["カランメソッド", "カラメソッド", "QQ English", "QQイングリッシュ", "QQ"], "QQ English(カランメソッド)",
+     A8.format("3BDOYJ+662QYQ+4HHM+614CY"), "https://www12.a8.net/0.gif?a8mat=3BDOYJ+662QYQ+4HHM+614CY",
+     "質問にすぐ英語で答えるくり返しで、話す・聞く力を伸ばす"),
+    (["スピーク", "Speak", "SPEAK"], "スピーク(AI英会話アプリ)",
+     A8.format("45KI4S+B1PKVM+5PZU+5YRHE"), "https://www10.a8.net/0.gif?a8mat=45KI4S+B1PKVM+5PZU+5YRHE",
+     "AIを相手に声に出して英会話の練習。1日5分から"),
+]
+_WORDS = sorted(((w, i) for i, (ws, *_r) in enumerate(LINKS) for w in ws), key=lambda x: -len(x[0]))
+_RE = re.compile("|".join(re.escape(html.escape(w)) for w, _ in _WORDS))
+_IDX = {html.escape(w): i for w, i in _WORDS}
+
+
+def link_text(text):
+    """本文をエスケープし、教材名を青いリンクにする。使った教材の番号も返す。"""
+    used = []
+
+    def rep(m):
+        i = _IDX[m.group(0)]
+        if i not in used:
+            used.append(i)
+        return f'<a class="mat" href="{html.escape(LINKS[i][2])}" rel="sponsored nofollow" target="_blank">{m.group(0)}</a>'
+    return _RE.sub(rep, html.escape(text)), used
+
+
+def day_materials(used):
+    if not used:
+        return ""
+    items = "".join(
+        f'<li><a class="mat" href="{html.escape(LINKS[i][2])}" rel="sponsored nofollow" target="_blank">{html.escape(LINKS[i][1])}</a>'
+        f'<span>{html.escape(LINKS[i][4])}</span>'
+        + (f'<img src="{html.escape(LINKS[i][3])}" width="1" height="1" alt="">' if LINKS[i][3] else "") + '</li>'
+        for i in used)
+    return f'<div class="mats"><b>この日に使った教材</b> <em>PR</em><ul>{items}</ul></div>'
 e = html.escape
 
 
@@ -93,6 +134,11 @@ h2{font-size:17px;margin:28px 0 6px;color:#45613f}.lead{color:#6a6f69;font-size:
 .post small{display:block;color:#8a8f88;font-size:12px;margin-top:6px;white-space:normal}.post small a{color:#8a8f88}
 .box{background:#e9efe6;border-radius:12px;padding:12px 16px;margin-top:18px;font-size:14px}.box a{color:#45613f;font-weight:700}
 .weeks a{display:inline-block;background:#fffdf8;border:1px solid #e3ddd0;border-radius:999px;padding:4px 12px;margin:4px 4px 0 0;color:#1b211d;text-decoration:none;font-size:14px}
+a.mat{color:#1d6fd8;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+a.mat:hover{background:#e3efff;border-radius:4px}
+.mats{background:#eef4ff;border:1px solid #cfe0fb;border-radius:12px;padding:10px 16px;margin-top:10px;font-size:14px}
+.mats em{font-style:normal;font-size:11px;color:#6a6f69;border:1px solid #c9ccc8;border-radius:4px;padding:0 4px}
+.mats ul{margin:4px 0 0;padding-left:18px}.mats span{display:block;color:#6a6f69;font-size:12px;line-height:1.6}
 .empty{color:#6a6f69;background:#fffdf8;border:1px dashed #d5cfc2;border-radius:14px;padding:16px;margin-top:12px}"""
 
 
@@ -115,9 +161,13 @@ def posts_html(posts):
     for day in sorted(days, reverse=True):
         d = datetime.strptime(day, "%Y-%m-%d")
         out.append(f'<h2>{d.year}/{md(d)}(Day {day_no(day)})</h2>')
+        used = []
         for p in sorted(days[day], key=lambda p: p["time"]):
             link = f' ・ <a href="{e(p["url"])}" rel="nofollow">Threads</a>' if p["url"] else ""
-            out.append(f'<div class="post">{e(p["text"])}<small>{p["time"][11:]}{link}</small></div>')
+            body, u = link_text(p["text"])
+            used += [i for i in u if i not in used]
+            out.append(f'<div class="post">{body}<small>{p["time"][11:]}{link}</small></div>')
+        out.append(day_materials(used))
     return "".join(out)
 
 
