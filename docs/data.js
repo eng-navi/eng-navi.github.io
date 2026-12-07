@@ -4446,5 +4446,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 233,
+    "category": "動名詞",
+    "question": "It is no use ( ) about things you cannot change.",
+    "options": [
+      "worrying",
+      "worry"
+    ],
+    "answer": 1,
+    "translation": "変えられないことを心配してもむだだ。",
+    "explanation": "〈It is no use + 動名詞〉で「〜してもむだだ」という意味です。\nuse のうしろは動名詞の形になります。\n\nしたがって、①worrying が正解。",
+    "audio": "audio/q233.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
