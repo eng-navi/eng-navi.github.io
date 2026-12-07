@@ -4427,5 +4427,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 232,
+    "category": "代名詞",
+    "question": "Ms. Grant asked us to send the files to ( ) by Friday.",
+    "options": [
+      "she",
+      "her"
+    ],
+    "answer": 2,
+    "translation": "グラントさんは、金曜日までにファイルを自分に送るよう私たちに頼んだ。",
+    "explanation": "空所の前は前置詞の to です。\n前置詞のうしろには、代名詞の目的格がきます。\nshe は主格なので入りません。\n\nしたがって、②her が正解。",
+    "audio": "audio/q232.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
