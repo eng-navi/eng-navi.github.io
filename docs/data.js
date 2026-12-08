@@ -4502,5 +4502,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 236,
+    "category": "不定詞",
+    "question": "This box is too heavy for me ( ).",
+    "options": [
+      "to carry",
+      "carrying"
+    ],
+    "answer": 1,
+    "translation": "この箱は重すぎて私には運べない。",
+    "explanation": "〈too + 形容詞 + to + 動詞の原形〉で「〜すぎて…できない」という意味です。\nfor me は不定詞の意味上の主語です。\n\nしたがって、①to carry が正解。",
+    "audio": "audio/q236.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
