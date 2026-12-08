@@ -4465,5 +4465,23 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 234,
+    "text": "There's only so much you can do in one weekend, so just pick two rooms to clean.",
+    "target": "There's only so much you can do",
+    "glossary": [
+      "there is only so much S can do：Sにできることは限られている",
+      "pick：〜を選ぶ"
+    ],
+    "translation": "1回の週末でできることは限られているから、掃除する部屋は2つだけ選びなよ。",
+    "explanation": "There's only so much you can do は「できることには限りがある」という意味です。\nso much は「たくさん」ではなく「ある程度まで」というニュアンスです。\n全部やろうとする相手に、無理しないでと言っている場面です。",
+    "audio": "audio/q234.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
