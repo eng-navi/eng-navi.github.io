@@ -4483,5 +4483,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 235,
+    "category": "関係詞",
+    "question": "The candidate ( ) application impressed us will be interviewed tomorrow.",
+    "options": [
+      "who",
+      "whose"
+    ],
+    "answer": 2,
+    "translation": "応募書類で私たちに好印象を与えた候補者は、明日面接を受ける。",
+    "explanation": "空所のうしろに application という名詞があり、「その候補者の応募書類」という関係になっています。\n名詞の持ち主を表すときは、所有格の関係代名詞 whose を使います。\n\nしたがって、②whose が正解。",
+    "audio": "audio/q235.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
