@@ -4560,5 +4560,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 239,
+    "category": "動名詞",
+    "question": "She had difficulty ( ) a parking space downtown.",
+    "options": [
+      "finding",
+      "to find"
+    ],
+    "answer": 1,
+    "translation": "彼女は繁華街で駐車場所を見つけるのに苦労した。",
+    "explanation": "〈have difficulty (in) + 動名詞〉で「〜するのに苦労する」という意味です。\nもとは in があった形なので、うしろは動名詞になります。\n\nしたがって、①finding が正解。",
+    "audio": "audio/q239.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
