@@ -4541,5 +4541,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 238,
+    "category": "接続詞",
+    "question": "The new model is not only lighter ( ) cheaper than the old one.",
+    "options": [
+      "and also",
+      "but also"
+    ],
+    "answer": 2,
+    "translation": "新しいモデルは古いものより軽いだけでなく、安くもある。",
+    "explanation": "前にある not only に注目します。\n〈not only A but also B〉で「AだけでなくBも」というセットの表現です。\n\nしたがって、②but also が正解。",
+    "audio": "audio/q238.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
