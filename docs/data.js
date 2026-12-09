@@ -4521,5 +4521,25 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 237,
+    "text": "My laptop crashed an hour before the deadline, so I had to write my essay over from scratch.",
+    "target": "over from scratch",
+    "glossary": [
+      "crash：(パソコンが)動かなくなる",
+      "deadline：締め切り",
+      "from scratch：ゼロから、一から",
+      "over：もう一度"
+    ],
+    "translation": "締め切りの1時間前にパソコンが落ちて、レポートを一から書き直すはめになった。",
+    "explanation": "from scratch は「何もないところから、一から」という意味です。\nover と組み合わせて write ... over from scratch で「一から書き直す」となります。\n締め切り直前という最悪のタイミングが、この表現の重さを伝えています。",
+    "audio": "audio/q237.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
