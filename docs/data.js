@@ -4579,5 +4579,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 240,
+    "text": "By the third hour of the traffic jam, patience was in short supply in our car.",
+    "target": "in short supply",
+    "glossary": [
+      "traffic jam：渋滞",
+      "patience：忍耐、我慢",
+      "in short supply：不足している"
+    ],
+    "translation": "渋滞が3時間目に入るころには、車の中ではみんなの我慢が限界に近づいていた。",
+    "explanation": "in short supply は「供給が少ない、不足している」という意味です。\nふつうは水や食料に使いますが、ここでは patience(我慢)に使っています。\n「我慢が品切れ寸前」というユーモアのある言い方です。",
+    "audio": "audio/q240.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
