@@ -4617,5 +4617,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 242,
+    "category": "不定詞",
+    "question": "He left home early so as ( ) late for the interview.",
+    "options": [
+      "to not be",
+      "not to be"
+    ],
+    "answer": 2,
+    "translation": "彼は面接に遅れないように早く家を出た。",
+    "explanation": "「〜しないように」は〈so as not to + 動詞の原形〉で表します。\n不定詞を否定する not は、to の直前に置きます。\n\nしたがって、②not to be が正解。",
+    "audio": "audio/q242.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
