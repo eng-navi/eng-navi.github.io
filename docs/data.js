@@ -4598,5 +4598,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 241,
+    "category": "前置詞",
+    "question": "The manager attributes the sales increase ( ) the new ad campaign.",
+    "options": [
+      "to",
+      "for"
+    ],
+    "answer": 1,
+    "translation": "マネージャーは、売上の増加を新しい広告キャンペーンのおかげだと考えている。",
+    "explanation": "〈attribute A to B〉で「AをBのおかげ(せい)だと考える」という意味です。\nattribute は to とセットで使います。\n\nしたがって、①to が正解。",
+    "audio": "audio/q241.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
