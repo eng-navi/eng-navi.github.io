@@ -4636,5 +4636,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 243,
+    "text": "Out of curiosity, I pressed the red button, and every light in the room went out.",
+    "target": "Out of curiosity",
+    "glossary": [
+      "out of curiosity：好奇心から",
+      "press：〜を押す",
+      "go out：(明かりが)消える"
+    ],
+    "translation": "好奇心から赤いボタンを押したら、部屋の電気が全部消えた。",
+    "explanation": "out of curiosity は「好奇心から」という意味です。\nこの out of は「〜が原因で、〜から」という理由を表します。\nout of habit(癖で)、out of kindness(親切心から)も同じ使い方です。",
+    "audio": "audio/q243.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
