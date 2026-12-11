@@ -4655,5 +4655,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 244,
+    "category": "接続詞",
+    "question": "You can pay ( ) by credit card or in cash.",
+    "options": [
+      "both",
+      "either"
+    ],
+    "answer": 2,
+    "translation": "クレジットカードか現金のどちらかで支払えます。",
+    "explanation": "うしろにある or に注目します。\n〈either A or B〉で「AかBのどちらか」というセットの表現です。\nboth は and とセットで使います。\n\nしたがって、②either が正解。",
+    "audio": "audio/q244.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
