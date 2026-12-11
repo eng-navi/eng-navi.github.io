@@ -4674,5 +4674,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 245,
+    "category": "不定詞",
+    "question": "She seems ( ) ill last week, but she looks fine now.",
+    "options": [
+      "to have been",
+      "to be"
+    ],
+    "answer": 1,
+    "translation": "彼女は先週具合が悪かったようだが、今は元気そうだ。",
+    "explanation": "seems は現在ですが、具合が悪かったのは last week(過去)です。\n文の動詞より前のことを表すときは、完了不定詞〈to have + 過去分詞〉を使います。\n\nしたがって、①to have been が正解。",
+    "audio": "audio/q245.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
