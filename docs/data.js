@@ -4731,5 +4731,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 248,
+    "category": "動名詞",
+    "question": "My parents objected to ( ) abroad alone.",
+    "options": [
+      "study",
+      "my studying"
+    ],
+    "answer": 2,
+    "translation": "両親は私がひとりで留学することに反対した。",
+    "explanation": "〈object to + 動名詞〉で「〜することに反対する」という意味です。\nこの to は前置詞なので、うしろは動名詞になります。\nmy は動名詞の意味上の主語です。\n\nしたがって、②my studying が正解。",
+    "audio": "audio/q248.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
