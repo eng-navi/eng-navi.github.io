@@ -4693,5 +4693,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 246,
+    "text": "We couldn't agree on a movie, so we decided to leave it at that and just order pizza.",
+    "target": "leave it at that",
+    "glossary": [
+      "agree on A：Aについて意見が一致する",
+      "leave it at that：それくらいにしておく",
+      "order：〜を注文する"
+    ],
+    "translation": "見る映画が決まらなかったので、それ以上は話すのをやめて、ピザを頼むことにした。",
+    "explanation": "leave it at that は「それくらいにしておく、それ以上は言わない」という意味です。\nit は特定のものを指すのではなく、その場の話し合いを指しています。\n決まらない話し合いを打ち切る場面でよく使われます。",
+    "audio": "audio/q246.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
