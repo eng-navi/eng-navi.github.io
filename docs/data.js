@@ -4712,5 +4712,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 247,
+    "category": "代名詞",
+    "question": "The interns organized the welcome party by ( ).",
+    "options": [
+      "themselves",
+      "them"
+    ],
+    "answer": 1,
+    "translation": "インターンたちは自分たちだけで歓迎会を準備した。",
+    "explanation": "〈by oneself〉で「自分たちだけで、独力で」という意味です。\n主語は The interns なので、再帰代名詞 themselves を使います。\n\nしたがって、①themselves が正解。",
+    "audio": "audio/q247.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
