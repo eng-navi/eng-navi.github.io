@@ -120,6 +120,7 @@
 ## @mimitore.english「聞き取れる英語耳トレ」(リスニング専門・2026-11-29〜)
 - トークン EAR_IG_*(.env と Secrets 登録済み・毎週延長に追加)。動画 `listening_reel.py N`(差がつく英文読解の見た目・TOEIC Part 2 から)、投稿 `listening_post.py`(予約表 mimitore_schedule.json・記録 mimitore_posted.json・動画は docs/mimitore/。listening_* の名前はクイズファイと紛らわしいので使わない)。CI は post.yml の「聞き取れる英語耳トレ」。
 - 流れ:問いかけ → 音声だけ(チップが光る・読み上げ中の目印・ゲージ)→ 正解 → ポイント → ワナ → 応用問題(音声だけ・話者を変える・答えはコメント)。解説は日本語の声と英語のネイティブの声を切りかえる。3色(TOEIC Part 2=青/英検=緑/Part 3・4=オレンジ)を予定。
+- **紹介の回(Audible・2026-12-13 ユーザー OK):** 番号は No.901〜(本編とぶつけない・台本は scripts_daily/mimitore_promo.py)。台本の `promo` に scenes(研究=クラッシェン教授〈南カリフォルニア大学〉+ Chang & Millett 2014〈ELT Journal・オックスフォード大学出版局〉/耳のならし方)と hl(最後にプロフィールの見本+ハイライトに赤い丸+指でタップ)を書く。研究は確認できた本当のものだけ(スタンフォードなど確認できない名前は使わない)。ハイライト名は仮に「耳ならし洋書」。全アカウントで同じ流れにする予定(各アカウント5〜7本に1回)。予約は A8 の Instagram 掲載可とキャンペーンの中身を確認してから。
 - Secrets の登録は `bash set_secret.sh 名前1 名前2`(.env から読む。コマンドのコピーで " が全角になる事故を防ぐ)。
 
 ## @yasashii.dokkai「やさしい英文読解」(2026-11-29〜)

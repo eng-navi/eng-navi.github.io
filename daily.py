@@ -29,7 +29,7 @@ def sample(acc):
     pp = lambda name, v: print(f"{name} = " + pprint.pformat(v, width=150, sort_dicts=False) + "\n")
     if acc == "mimitore":
         import listening_reel as r, listening_post as p
-        n = max(r.QS); pp("QS", {n: r.QS[n]}); pp("TEXTS", {n: p.TEXTS[n]})
+        n = max(k for k in r.QS if k < 900); pp("QS", {n: r.QS[n]}); pp("TEXTS", {n: p.TEXTS[n]})
     elif acc == "yasashii":
         import yasashii_reel as r, yasashii_post as p
         L = max(r.LESSONS, key=lambda x: x["no"]); pp("LESSONS", [L]); pp("TEXTS", {L["no"]: p.TEXTS[L["no"]]})
