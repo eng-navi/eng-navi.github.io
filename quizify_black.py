@@ -498,6 +498,10 @@ def caption_text(items, intro, tags):
     return "\n".join(out + [sp, "保存して、あとで復習してね📌", sp, tags])
 
 
+REELS += [
+    {'intro': '問題に立ち向かう3語🧩\n今日は「取り組む」「統合する」「並外れた」です。', 'tags': '#英検準1級 #英単語 #ビジネス英語', 'items': [(421, 'tackle', '(問題に)取り組む', '取り組む', '私たちはごみの問題に取り組んでいる。', 'We are tackling the problem of waste.', ['tackle a problem の形', 'deal with より積極的な響き', 'ラグビーの「タックル」も同じ語']), (422, 'integrate', '統合する、溶けこませる', '統合する', '2つの部署は1つに統合された。', 'The two departments were integrated into one.', ['integrate A into B の形', '名詞 integration は「統合」', '社会に「溶けこむ」の意味にも']), (423, 'exceptional', '並外れた、例外的な', '並外れた', '彼女は並外れた記憶力を持っている。', 'She has an exceptional memory.', ['名詞 exception は「例外」', 'with the exception of A で「Aを除いて」', 'excellent より「めったにない」感じ'])]},
+]
+
 if __name__ == "__main__":
     import sys
     import quizify_words as qw

@@ -569,6 +569,10 @@ def caption(reel):
     return "\n".join([reel["intro"], accent_line(reel["items"]), "\u3000\u3000", reel["tags"], answer_text(reel["items"])])
 
 
+REELS += [
+    {'intro': '🎧 1回で聞き取れるか、試してみよう。\n今日は「どこにある?の質問」と「ホテルの延泊」です。', 'tags': '#TOEICリスニング #TOEIC対策 #英語耳', 'items': [(241, None, 'Where can I find the printer ink?', 'プリンターのインクはどこにありますか。', 'プリンターの紙はどこにありますか。', 'A', ['Where can I find ～?：〜はどこにありますか', 'printer ink：プリンターのインク', 'find：見つける']), (242, None, "Man: I'd like to stay one more night. Is my room still available? Woman: Let me check. Yes, you can keep the same room. Man: Great. Then I'll check out on Sunday.", '男性:もう1泊したいのですが。部屋はまだ空いていますか。女性:確認します。はい、同じお部屋のままで大丈夫です。男性:よかった。では土曜にチェックアウトします。', '男性:もう1泊したいのですが。部屋はまだ空いていますか。女性:確認します。はい、同じお部屋のままで大丈夫です。男性:よかった。では日曜にチェックアウトします。', 'B', ['stay one more night：もう1泊する', 'available：空いている', 'check out：チェックアウトする'])]},
+]
+
 if __name__ == "__main__":
     import sys
     mr.load_env()

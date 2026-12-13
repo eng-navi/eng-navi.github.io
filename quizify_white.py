@@ -377,6 +377,10 @@ def caption_text(items, intro, tags):
     return "\n".join(out + [sp, "保存して、あとで復習してね📌", sp, tags])
 
 
+REELS += [
+    {'intro': '証拠と中身の2つ🔍\n今日は「証拠を示す」「Aに含まれている」です。', 'tags': '#英検2級 #英単語 #共通テスト', 'items': [(259, 'provide evidence', '証拠を示す', '証拠を示す', '彼は自分の考えを支える証拠を示した。', 'He provided evidence to support his idea.', ['evidence は数えられない(an はつけない)', 'evidence for A で「Aの証拠」', 'provide A with B の形も大切']), (260, 'be included in A', 'Aに含まれている', 'に含まれている', '朝食は料金に含まれている。', 'Breakfast is included in the price.', ['前置詞は in', '前置詞 including A は「Aを含めて」', 'exclude は反対の「除く」'])]},
+]
+
 if __name__ == "__main__":
     import sys
     import quizify_words as qw

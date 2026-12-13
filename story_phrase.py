@@ -81,6 +81,7 @@ STORIES = [
     ("better_safe_than_sorry", "Better safe than sorry.", "念のため、ね", "Take an umbrella. Better safe than sorry.", "かさ持って行きなよ。念のためね", "後悔するより用心しておこう、の意味"),
     ("easy_does_it", "Easy does it.", "ゆっくり、慎重にね", "Easy does it. That box is full of glasses.", "ゆっくりね。その箱、グラスがいっぱいだから", "あわてる人にかけるひとこと"),
     ("count_on_me", "You can count on me.", "まかせて", "Need help with the party? You can count on me.", "パーティーの手伝い?まかせて", "count on =「たよりにする」"),
+    ("you_made_my_day", "You made my day.", "おかげで最高の一日になったよ", "Thanks for the flowers. You made my day.", "お花ありがとう。おかげで最高の一日になったよ", "うれしいことをしてもらったときのひとこと"),
 ]
 
 
