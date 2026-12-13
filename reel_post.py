@@ -11,11 +11,12 @@ ROOT = Path(__file__).parent
 SITE = os.environ.get("SITE_URL", "https://eng-navi.github.io")
 SCHEDULE, LOG = ROOT / "reel_schedule.json", ROOT / "reel_posted.json"
 SLOTS = {"toeic": ["10:00", "18:30", "22:00"], "eiken": ["09:30", "18:00", "21:30"]}
-ENV = {"toeic": "IVY", "eiken": "SEA"}
+ENV = {"toeic": "IVY", "eiken": "SEA", "eng_navi": ""}  # eng_navi=紹介の回(Audible など・901〜)。鍵は IG_*(接頭なし)
 TAGS = {"toeic": "#TOEIC #TOEICリーディング #Part7 #TOEIC勉強 #英語学習", "eiken": "#英検 #英検準1級 #英検2級 #英検対策 #英語長文"}
 
 def use(kind):
     post.load_env(); e = ENV[kind]
+    if not e: return  # eng_navi はそのまま IG_USER_ID / IG_ACCESS_TOKEN
     os.environ["IG_USER_ID"] = os.environ[f"{e}_IG_USER_ID"]; os.environ["IG_ACCESS_TOKEN"] = os.environ[f"{e}_IG_ACCESS_TOKEN"]
 
 def texts(kind, no, credit):
@@ -46,6 +47,20 @@ def add(kind, no, at):
     items.sort(key=lambda s: s["at"]); SCHEDULE.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n")
     return [str(dst), str(SCHEDULE)]
 
+def add_promo(kind, no, at):
+    """紹介の回(901〜):scripts_daily/<kind>_promo.py の TEXTS と promo_reel.py の動画で予約(リールのタブだけ・YouTube/TikTok なし)"""
+    import daily
+    T = daily.load(kind)["TEXTS"][int(no)]
+    src = ROOT / "out" / "promo" / f"{kind}_{int(no):03d}.mp4"
+    starts = json.loads(src.with_suffix(".starts.json").read_text())
+    dst = ROOT / "docs" / "reels" / src.name; dst.parent.mkdir(parents=True, exist_ok=True); shutil.copy(src, dst)
+    key = f"{kind}_{int(no):03d}"
+    items = [s for s in mp.load(SCHEDULE, []) if s["key"] != key]
+    items.append({"key": key, "kind": kind, "at": at, "video": f"{SITE}/reels/{dst.name}", "caption": post.keep_blank_lines(T["caption"]),
+                  "comment": post.keep_blank_lines(T["comment"]), "thumb_ms": int((starts[1] + 1.2) * 1000)})  # カバー=「この英文、訳せる?」の画面
+    items.sort(key=lambda s: s["at"]); SCHEDULE.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n")
+    return [str(dst), str(SCHEDULE)]
+
 def publish(s):
     use(s["kind"]); user = os.environ["IG_USER_ID"]
     c = post.api("POST", f"{user}/media", media_type="REELS", video_url=s["video"], caption=s["caption"], share_to_feed="false",
@@ -68,6 +83,7 @@ def run(kind):
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "add": mp.push(add(sys.argv[2], sys.argv[3], sys.argv[4]), f"{sys.argv[2]}リール No.{sys.argv[3]} を予約")
+    elif cmd == "addpromo": mp.push(add_promo(sys.argv[2], sys.argv[3], sys.argv[4]), f"{sys.argv[2]} 紹介リール No.{sys.argv[3]} を予約")
     elif cmd == "plan":
         kind, a, b, day = sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), datetime.strptime(sys.argv[5], "%Y-%m-%d"); paths = []
         for k, no in enumerate(range(a, b + 1)):
