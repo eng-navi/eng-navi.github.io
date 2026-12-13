@@ -193,7 +193,7 @@ def extra_posts(item):
     if kind == "reel5":
         return reel5_post(item)
     if kind.startswith("list5_"):
-        return list5_posts(kind[6:], idx)
+        return list5_posts(kind[6:], idx, item.get("words"))
     if kind == "quote":
         return quote_post(idx)
     if kind == "phrase":
@@ -283,9 +283,22 @@ def pool(src):
     return out
 
 
-def list5_posts(src, idx):
-    p = pool(src)
-    items = [p[(idx * 5 + i) % len(p)] for i in range(5)]
+WORDS = ROOT / "quizify_threads_words.json"  # 5選の新しい単語(2026-12-13〜)
+USED = ROOT / "quizify_threads_used.json"    # 5選で使った語。二度と選ばない
+SLOTS = [("07:00", "black"), ("12:00", "white"), ("18:30", "listening"), ("21:00", "black")]
+
+
+def word_items(src):
+    return [dict(word=w, mean=m_, en=e_, ja=j) for w, m_, e_, j in json.loads(WORDS.read_text())[src]]
+
+
+def list5_posts(src, idx, words=None):
+    if words:  # 予約に単語が書いてある回(くり返しなし)
+        book = {x["word"].lower(): x for x in pool(src) + word_items(src)}
+        items = [book[w.lower()] for w in words]
+    else:
+        p = pool(src)
+        items = [p[(idx * 5 + i) % len(p)] for i in range(5)]
     title, hook = LIST_TITLES[src][idx % len(LIST_TITLES[src])]
     emo = EMO[idx % 5: idx % 5 + 5]
     head = f"{hook}\n\n【{title}】\n\n" + "\n".join(f"{emo[i]} {it['word']} = {it['mean'][:20]}" for i, it in enumerate(items))
@@ -299,6 +312,32 @@ def list5_posts(src, idx):
     if len(reply) + len(tail) > 500:
         reply = reply[: 500 - len(tail) - 1].rsplit("\n\n", 1)[0]
     return [(head, {}), reply + tail]
+
+
+def plan5(start, end):
+    """start〜end(日付)の5選を、まだ使っていない語だけで予約する。足りなければ何も変えずに止まる"""
+    used = json.loads(USED.read_text())
+    done = json.loads(LOG.read_text())
+    q = [x for x in json.loads(QUEUE.read_text())
+         if not (x["kind"].startswith("list5_") and x["key"] not in done and start <= x["at"][:10] <= end)]
+    nxt = {s: max([x.get("idx", -1) for x in q if x["kind"] == f"list5_{s}"] + [-1]) + 1 for s in ("black", "white", "listening")}
+    free = {s: [x["word"] for x in word_items(s) if x["word"].lower() not in {u.lower() for u in used[s]}] for s in nxt}
+    d, new = datetime.strptime(start, "%Y-%m-%d"), []
+    while d.strftime("%Y-%m-%d") <= end:
+        for t, s in SLOTS:
+            if len(free[s]) < 5:
+                sys.exit(f"✗ {s} の未使用の語が足りません({d:%m/%d} {t})。quizify_threads_words.json に足してください")
+            words, free[s] = free[s][:5], free[s][5:]
+            new.append(dict(key=f"v6_list5_{s}_{nxt[s]}", at=f"{d:%Y-%m-%d} {t}", kind=f"list5_{s}", idx=nxt[s], words=words))
+            used[s] += words
+            nxt[s] += 1
+        d += timedelta(days=1)
+    for x in new:
+        (h, _), r = list5_posts(x["kind"][6:], x["idx"], x["words"])
+        assert len(h) <= 500 and len(r) <= 500, x["key"]
+    QUEUE.write_text(json.dumps(sorted(q + new, key=lambda x: x["at"]), ensure_ascii=False, indent=1) + "\n")
+    USED.write_text(json.dumps(used, ensure_ascii=False, indent=1) + "\n")
+    print(f"✓ {len(new)}本を予約({start}〜{end})。残りの未使用:" + " / ".join(f"{s} {len(v)}語" for s, v in free.items()))
 
 
 def post_extra(item):
@@ -344,7 +383,9 @@ def run():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["showx"]:
+    if sys.argv[1:2] == ["plan5"]:
+        plan5(sys.argv[2], sys.argv[3])
+    elif sys.argv[1:2] == ["showx"]:
         for x in json.loads(QUEUE.read_text())[: int(sys.argv[2]) if len(sys.argv) > 2 else 3]:
             (h, e), r = extra_posts(x)
             print("=====", x["at"], x["kind"], "\n" + h, e, "\n--- 返信 ---\n" + r)

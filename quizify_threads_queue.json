@@ -1096,171 +1096,419 @@
   "idx": 72
  },
  {
-  "key": "v5_list5_black_73",
+  "key": "v6_list5_black_73",
   "at": "2026-12-13 07:00",
   "kind": "list5_black",
-  "idx": 73
+  "idx": 73,
+  "words": [
+   "incessantly",
+   "permeate",
+   "protagonist",
+   "amenable",
+   "intoxicated"
+  ]
  },
  {
-  "key": "v5_list5_white_39",
+  "key": "v6_list5_white_39",
   "at": "2026-12-13 12:00",
   "kind": "list5_white",
-  "idx": 39
+  "idx": 39,
+  "words": [
+   "prevent A from Ving",
+   "know A from B",
+   "deprive A of B",
+   "share A with B",
+   "warn A of B"
+  ]
  },
  {
-  "key": "v5_list5_listening_39",
+  "key": "v6_list5_listening_39",
   "at": "2026-12-13 18:30",
   "kind": "list5_listening",
-  "idx": 39
+  "idx": 39,
+  "words": [
+   "run late",
+   "out of stock",
+   "place an order",
+   "fill in for A",
+   "look into A"
+  ]
  },
  {
-  "key": "v5_list5_black_74",
+  "key": "v6_list5_black_74",
   "at": "2026-12-13 21:00",
   "kind": "list5_black",
-  "idx": 74
+  "idx": 74,
+  "words": [
+   "encapsulate",
+   "wretched",
+   "viable",
+   "envisage",
+   "contraption"
+  ]
  },
  {
-  "key": "v5_list5_black_75",
+  "key": "v6_list5_black_75",
   "at": "2026-12-14 07:00",
   "kind": "list5_black",
-  "idx": 75
+  "idx": 75,
+  "words": [
+   "anachronistic",
+   "anthem",
+   "optimal",
+   "debunk",
+   "sluggish"
+  ]
  },
  {
-  "key": "v5_list5_white_40",
+  "key": "v6_list5_white_40",
   "at": "2026-12-14 12:00",
   "kind": "list5_white",
-  "idx": 40
+  "idx": 40,
+  "words": [
+   "excuse A for B",
+   "regard A as B",
+   "expose A to B",
+   "add A to B",
+   "turn A into B"
+  ]
  },
  {
-  "key": "v5_list5_listening_40",
+  "key": "v6_list5_listening_40",
   "at": "2026-12-14 18:30",
   "kind": "list5_listening",
-  "idx": 40
+  "idx": 40,
+  "words": [
+   "get back to A",
+   "be booked up",
+   "sign up for A",
+   "drop off A",
+   "in advance"
+  ]
  },
  {
-  "key": "v5_list5_black_76",
+  "key": "v6_list5_black_76",
   "at": "2026-12-14 21:00",
   "kind": "list5_black",
-  "idx": 76
+  "idx": 76,
+  "words": [
+   "rein",
+   "extant",
+   "forgo",
+   "proxy",
+   "vibrant"
+  ]
  },
  {
-  "key": "v5_list5_black_77",
+  "key": "v6_list5_black_77",
   "at": "2026-12-15 07:00",
   "kind": "list5_black",
-  "idx": 77
+  "idx": 77,
+  "words": [
+   "staunch",
+   "relocate",
+   "magnify",
+   "edible",
+   "revise"
+  ]
  },
  {
-  "key": "v5_list5_white_41",
+  "key": "v6_list5_white_41",
   "at": "2026-12-15 12:00",
   "kind": "list5_white",
-  "idx": 41
+  "idx": 41,
+  "words": [
+   "contribute to A",
+   "depend on A",
+   "deal with A",
+   "result in A",
+   "focus on A"
+  ]
  },
  {
-  "key": "v5_list5_listening_41",
+  "key": "v6_list5_listening_41",
   "at": "2026-12-15 18:30",
   "kind": "list5_listening",
-  "idx": 41
+  "idx": 41,
+  "words": [
+   "at no extra charge",
+   "a full refund",
+   "the main entrance",
+   "a business trip",
+   "meet a deadline"
+  ]
  },
  {
-  "key": "v5_list5_black_78",
+  "key": "v6_list5_black_78",
   "at": "2026-12-15 21:00",
   "kind": "list5_black",
-  "idx": 78
+  "idx": 78,
+  "words": [
+   "submit",
+   "surrender",
+   "soak",
+   "commission",
+   "drain"
+  ]
  },
  {
-  "key": "v5_list5_black_79",
+  "key": "v6_list5_black_79",
   "at": "2026-12-16 07:00",
   "kind": "list5_black",
-  "idx": 79
+  "idx": 79,
+  "words": [
+   "scenic",
+   "intermediate",
+   "shrink",
+   "resume",
+   "encounter"
+  ]
  },
  {
-  "key": "v5_list5_white_42",
+  "key": "v6_list5_white_42",
   "at": "2026-12-16 12:00",
   "kind": "list5_white",
-  "idx": 42
+  "idx": 42,
+  "words": [
+   "account for A",
+   "interact with A",
+   "be ashamed of A",
+   "be anxious about A",
+   "be concerned about A"
+  ]
  },
  {
-  "key": "v5_list5_listening_42",
+  "key": "v6_list5_listening_42",
   "at": "2026-12-16 18:30",
   "kind": "list5_listening",
-  "idx": 42
+  "idx": 42,
+  "words": [
+   "run out of A",
+   "take over A",
+   "go over A",
+   "be short-staffed",
+   "a job opening"
+  ]
  },
  {
-  "key": "v5_list5_black_80",
+  "key": "v6_list5_black_80",
   "at": "2026-12-16 21:00",
   "kind": "list5_black",
-  "idx": 80
+  "idx": 80,
+  "words": [
+   "retail",
+   "withstand",
+   "halt",
+   "flaw",
+   "publicity"
+  ]
  },
  {
-  "key": "v5_list5_black_81",
+  "key": "v6_list5_black_81",
   "at": "2026-12-17 07:00",
   "kind": "list5_black",
-  "idx": 81
+  "idx": 81,
+  "words": [
+   "sacrifice",
+   "voucher",
+   "fluid",
+   "perception",
+   "concede"
+  ]
  },
  {
-  "key": "v5_list5_white_43",
+  "key": "v6_list5_white_43",
   "at": "2026-12-17 12:00",
   "kind": "list5_white",
-  "idx": 43
+  "idx": 43,
+  "words": [
+   "be likely to do",
+   "be willing to do",
+   "be about to do",
+   "be eager to do",
+   "make out"
+  ]
  },
  {
-  "key": "v5_list5_listening_43",
+  "key": "v6_list5_listening_43",
   "at": "2026-12-17 18:30",
   "kind": "list5_listening",
-  "idx": 43
+  "idx": 43,
+  "words": [
+   "hand in A",
+   "put together A",
+   "a parking permit",
+   "a guided tour",
+   "the registration fee"
+  ]
  },
  {
-  "key": "v5_list5_black_82",
+  "key": "v6_list5_black_82",
   "at": "2026-12-17 21:00",
   "kind": "list5_black",
-  "idx": 82
+  "idx": 82,
+  "words": [
+   "reconcile",
+   "exempt",
+   "stroll",
+   "intact",
+   "conform"
+  ]
  },
  {
-  "key": "v5_list5_black_83",
+  "key": "v6_list5_black_83",
   "at": "2026-12-18 07:00",
   "kind": "list5_black",
-  "idx": 83
+  "idx": 83,
+  "words": [
+   "sway",
+   "hasty",
+   "rotate",
+   "decisive",
+   "trivial"
+  ]
  },
  {
-  "key": "v5_list5_white_44",
+  "key": "v6_list5_white_44",
   "at": "2026-12-18 12:00",
   "kind": "list5_white",
-  "idx": 44
+  "idx": 44,
+  "words": [
+   "fill out",
+   "turn down",
+   "look up",
+   "as far as",
+   "be subject to A"
+  ]
  },
  {
-  "key": "v5_list5_listening_44",
+  "key": "v6_list5_listening_44",
   "at": "2026-12-18 18:30",
   "kind": "list5_listening",
-  "idx": 44
+  "idx": 44,
+  "words": [
+   "a customer survey",
+   "work overtime",
+   "be closed for renovation",
+   "come up with A",
+   "keep A posted"
+  ]
  },
  {
-  "key": "v5_list5_black_84",
+  "key": "v6_list5_black_84",
   "at": "2026-12-18 21:00",
   "kind": "list5_black",
-  "idx": 84
+  "idx": 84,
+  "words": [
+   "detain",
+   "vicious",
+   "revolve",
+   "summon",
+   "corrupt"
+  ]
  },
  {
-  "key": "v5_list5_black_85",
+  "key": "v6_list5_black_85",
   "at": "2026-12-19 07:00",
   "kind": "list5_black",
-  "idx": 85
+  "idx": 85,
+  "words": [
+   "stale",
+   "proclaim",
+   "cherish",
+   "fictitious",
+   "rash"
+  ]
  },
  {
-  "key": "v5_list5_white_45",
+  "key": "v6_list5_white_45",
   "at": "2026-12-19 12:00",
   "kind": "list5_white",
-  "idx": 45
+  "idx": 45,
+  "words": [
+   "be particular about A",
+   "be native to A",
+   "demand for A",
+   "in detail",
+   "be aware of A"
+  ]
  },
  {
-  "key": "v5_list5_listening_45",
+  "key": "v6_list5_listening_45",
   "at": "2026-12-19 18:30",
   "kind": "list5_listening",
-  "idx": 45
+  "idx": 45,
+  "words": [
+   "be on leave",
+   "a shipping delay",
+   "the board meeting",
+   "a reference letter",
+   "cut costs"
+  ]
  },
  {
-  "key": "v5_list5_black_86",
+  "key": "v6_list5_black_86",
   "at": "2026-12-19 21:00",
   "kind": "list5_black",
-  "idx": 86
+  "idx": 86,
+  "words": [
+   "serene",
+   "ransom",
+   "witty",
+   "thaw",
+   "obstacle"
+  ]
+ },
+ {
+  "key": "v6_list5_black_87",
+  "at": "2026-12-20 07:00",
+  "kind": "list5_black",
+  "idx": 87,
+  "words": [
+   "impractical",
+   "mainstream",
+   "accommodate",
+   "expertise",
+   "erupt"
+  ]
+ },
+ {
+  "key": "v6_list5_white_46",
+  "at": "2026-12-20 12:00",
+  "kind": "list5_white",
+  "idx": 46,
+  "words": [
+   "have access to A",
+   "be worth doing",
+   "treat A as B",
+   "view A as B",
+   "be supposed to do"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_46",
+  "at": "2026-12-20 18:30",
+  "kind": "list5_listening",
+  "idx": 46,
+  "words": [
+   "a trial period",
+   "be eligible for A",
+   "in person",
+   "take inventory",
+   "a round-trip ticket"
+  ]
+ },
+ {
+  "key": "v6_list5_black_88",
+  "at": "2026-12-20 21:00",
+  "kind": "list5_black",
+  "idx": 88,
+  "words": [
+   "classify",
+   "fundamental",
+   "venue",
+   "optional",
+   "leak"
+  ]
  }
 ]
