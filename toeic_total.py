@@ -107,7 +107,7 @@ QZ = {
                        [("ja", "女性のひとこと。"), ("uk_f", "is too small for thirty people."),
                         ("ja", "30人には*狭すぎる*。部屋の大きさが問題です。")]),
                      Q("How many people are expected?", ["Thirty", "Thirteen", "Three", "Forty"], 0, "人数",
-                       [("ja", "同じ文の最後。"), ("uk_f", "for thirty people."),
+                       [("ja", "同じ文の、おわり。"), ("uk_f", "for thirty people."),
                         ("ja", "*30人*。30と13は、音がにているので要注意です。")]),
                      Q("What does the man suggest?", ["Using a different space", "Inviting fewer people", "Changing the date", "Meeting online"], 1, "提案",
                        [("ja", "男性のひとこと。"), ("us_m2", "Then let's book the hall on the first floor instead."),
@@ -119,7 +119,7 @@ QZ = {
                  ja=["公園の近くのシェアサイクルの駐輪場がいっぱいで、自転車を返せないんだ。", "市役所の裏にも、もう1つ駐輪場があるよ。", "たいてい、空きがたくさんあるよ。"],
                  qs=[Q("What is the man's problem?", ["He cannot return a bike", "He lost his bike", "His bike is broken", "He cannot find the park"], 0, "問題点",
                        [("ja", "男性のひとこと。"), ("us_m2", "so I can't return my bike."),
-                        ("ja", "駐輪場が*いっぱい*で、自転車を*返せない*。困りごとは、文の後半です。")]),
+                        ("ja", "とめる場所が*いっぱい*で、自転車を*返せない*。困りごとは、文の後半です。")]),
                      Q("Where is the other station?", ["Behind city hall", "Near the park", "Next to a train station", "In front of a library"], 1, "場所",
                        [("ja", "女性のひとこと。"), ("uk_f", "There's another station behind city hall."),
                         ("ja", "*市役所のうしろ*。公園の近くは、*いっぱいだった*場所です。")]),
@@ -135,7 +135,7 @@ QZ = {
                        [("ja", "最初の文。"), ("uk_m", "This is the building management office."),
                         ("ja", "*ビルの管理事務所*から。修理をする人ではありません。")]),
                      Q("What will happen this afternoon?", ["The air conditioning will be turned off", "The building will close", "A party will be held", "The fifth floor will be cleaned"], 1, "予定",
-                       [("ja", "2文目。"), ("uk_m", "The air conditioning on the third floor will be shut down"),
+                       [("ja", "ふたつめの文。"), ("uk_m", "The air conditioning on the third floor will be shut down"),
                         ("ja", "エアコンが*止まる*。それを、*切られる*と言いかえたのが正解です。")]),
                      Q("What are listeners told they can do?", ["Use rooms on another floor", "Leave work early", "Work from home", "Get a free drink"], 2, "代わりの案",
                        [("ja", "最後の文。"), ("uk_m", "the conference rooms on the fifth floor will be available."),
@@ -146,14 +146,14 @@ QZ = {
                          ("us_f2", "話し手", "Service is expected to resume early tomorrow morning.")],
                  ja=["こんばんは。シティ・ラジオの交通情報です。", "強い風のため、中央駅と空港のあいだのブルーラインは、運転を見合わせています。", "運転の再開は、明日の朝早くの見込みです。"],
                  qs=[Q("Why has the Blue Line been suspended?", ["Strong winds", "Heavy rain", "A power failure", "Track repairs"], 1, "理由",
-                       [("ja", "2文目の最初。"), ("us_f2", "Because of strong winds"),
+                       [("ja", "ふたつめの文の、はじめ。"), ("us_f2", "Because of strong winds"),
                         ("ja", "*強い風*のため。雨の話は、出てきません。")]),
                      Q("Which section is affected?", ["Central Station to the airport", "City Radio to the airport", "Downtown only", "Between two airports"], 0, "区間",
-                       [("ja", "同じ文の後半。"), ("us_f2", "between Central Station and the airport"),
+                       [("ja", "同じ文の、おわりのほう。"), ("us_f2", "between Central Station and the airport"),
                         ("ja", "*中央駅と空港のあいだ*。2つの場所の名前を、セットで聞き取ろう。")]),
                      Q("When is service expected to start again?", ["Tomorrow morning", "Tonight", "Tomorrow afternoon", "Next week"], 2, "再開",
                        [("ja", "最後の文。"), ("us_f2", "Service is expected to resume early tomorrow morning."),
-                        ("ja", "リジュームは、*再開する*。*明日の朝*です。")])]),
+                        ("ja", "運転の*再開*は、*あしたの朝*です。")])]),
     "q166": dict(part="TOEIC Part 4|工場見学", qv="uk_f", chap="チョコレート工場の見学|Part 4 ガイドの話",
                  dialog=[("uk_m", "話し手", "Welcome to our factory tour."),
                          ("uk_m", "話し手", "Today, you'll see how we make our chocolate, from the beans to the final package."),
@@ -163,7 +163,7 @@ QZ = {
                        [("ja", "最初の文。"), ("uk_m", "Welcome to our factory tour."),
                         ("ja", "*工場の見学*。最初のひとことで、場所が決まります。")]),
                      Q("What product is mentioned?", ["Chocolate", "Coffee", "Bread", "Tea"], 1, "製品",
-                       [("ja", "2文目。"), ("uk_m", "you'll see how we make our chocolate"),
+                       [("ja", "ふたつめの文。"), ("uk_m", "you'll see how we make our chocolate"),
                         ("ja", "*チョコレート*。豆、と聞いて、コーヒーを選ばないように。")]),
                      Q("What are the listeners asked to do?", ["Wear something on their heads", "Take photos", "Wash their hands", "Stay in pairs"], 2, "お願い",
                        [("ja", "最後の文。"), ("uk_m", "please wear the hair nets we handed out"),
@@ -176,10 +176,10 @@ QZ = {
                  ja=["今日は、お集まりいただきありがとうございます。", "うれしいお知らせです。新しいアプリが、最初の1週間で5万回以上ダウンロードされました。",
                      "お祝いに、来週の金曜日、チームで夕食会を開きます。", "参加できる人は、水曜日までにメアリーに知らせてください。"],
                  qs=[Q("What is the speaker happy about?", ["The success of an app", "A new office", "A sales award", "A new team member"], 1, "話題",
-                       [("ja", "2文目。"), ("au_m", "our new app was downloaded over fifty thousand times in its first week."),
+                       [("ja", "ふたつめの文。"), ("au_m", "our new app was downloaded over fifty thousand times in its first week."),
                         ("ja", "アプリが*5万回以上*ダウンロード。それを、*アプリの成功*とまとめたのが正解です。")]),
                      Q("What will happen next Friday?", ["A team dinner", "A product launch", "A training session", "A client visit"], 2, "予定",
-                       [("ja", "3文目。"), ("au_m", "we'll have a team dinner next Friday."),
+                       [("ja", "みっつめの文。"), ("au_m", "we'll have a team dinner next Friday."),
                         ("ja", "*チームの夕食会*です。")]),
                      Q("What should listeners do by Wednesday?", ["Contact a coworker", "Download an app", "Pay a fee", "Choose a restaurant"], 3, "お願い",
                        [("ja", "最後の文。"), ("au_m", "Please let Mary know by Wednesday"),
@@ -195,7 +195,7 @@ CONV = {
           [("ja", "最初の女性のひとこと。"), ("uk_f", "the client now wants the brochure by Thursday instead of Friday."),
            ("ja", "金曜から木曜へ、*1日早く*。締め切りが早まった、と言いかえたのが正解です。")]),
         Q("What does Ken say about the photos?", ["They have not been edited", "They were sent to the client", "They are too small", "They were taken on Friday"], 1, "現状",
-          [("ja", "ケンのひとこと。"), ("m", "The photos haven't been edited yet."),
+          [("ja", "男性、ケンのひとこと。"), ("m", "The photos haven't been edited yet."),
            ("ja", "写真は、*まだ編集されていない*。金曜は、もとの締め切りの曜日です。")]),
         ORIG("申し出")]),
     9: dict(chap="コピー機の紙づまり|Part 3 発言の意図", qs=[
@@ -274,7 +274,7 @@ CONV = {
           [("ja", "理由は、最初の文の最後。"), ("uk_m", "because of the holiday."),
            ("ja", "*祝日のため*、です。")]),
         Q("What is said about the pharmacy counter?", ["It will keep its usual hours", "It will close at noon", "It has moved", "It is offering a discount"], 1, "例外",
-          [("ja", "2文目は、*ただし*、の話。"), ("uk_m", "The pharmacy counter, however, will stay open until nine p.m. as usual."),
+          [("ja", "ふたつめの文は、*ただし*、の話。"), ("uk_m", "The pharmacy counter, however, will stay open until nine p.m. as usual."),
            ("ja", "薬局は、*いつも通り*夜9時まであいています。それを、*ふだんの営業時間*と言いかえたのが正解です。")])]),
     "q150": QZ["q150"],
     15: dict(chap="カフェの休業と無料のコーヒー|Part 4 お知らせ", qs=[
@@ -282,13 +282,13 @@ CONV = {
           [("ja", "最初の文。"), ("uk_m", "Our café on the third floor is closed today"),
            ("ja", "カフェは*3階*。1階は、*案内所*がある階です。数字が2つ出たら、なんの場所かを聞き分けよう。")]),
         Q("Why is the café closed today?", ["It is being repaired", "It is a holiday", "It is moving", "It ran out of coffee"], 0, "理由",
-          [("ja", "同じ文の最後。"), ("uk_m", "closed today for repairs."),
+          [("ja", "同じ文の、おわり。"), ("uk_m", "closed today for repairs."),
            ("ja", "*修理のため*。コーヒーがなくなった、は、聞こえた単語のワナです。")]),
         ORIG("もらえるもの")]),
     24: dict(chap="歯医者の予約の変更|Part 4 電話のメッセージ", qs=[
         ORIG("目的"),
         Q("Why does the appointment need to be changed?", ["The doctor is ill", "The clinic is closed for repairs", "The patient is busy", "A machine is broken"], 1, "理由",
-          [("ja", "2文目の前半。"), ("us_f2", "Unfortunately, the doctor is sick"),
+          [("ja", "ふたつめの文の、はじめのほう。"), ("us_f2", "Unfortunately, the doctor is sick"),
            ("ja", "先生が*病気*。正解は、同じ意味の、べつの単語で言いかえています。")]),
         Q("What is the listener asked to do?", ["Return a call", "Come in early", "Send an e-mail", "Bring a document"], 2, "お願い",
           [("ja", "最後のひとこと。"), ("us_f2", "Please call us back to confirm."),
@@ -299,7 +299,7 @@ CONV = {
           [("ja", "最初の文。"), ("uk_m", "passengers on Flight 208 to Singapore."),
            ("ja", "行き先は、*シンガポール*。便の番号と行き先は、最初のひとことで出ます。")]),
         Q("When will boarding begin?", ["In ten minutes", "In five minutes", "In two hours", "In twenty minutes"], 1, "時間",
-          [("ja", "2文目。"), ("uk_m", "Boarding will begin in ten minutes at Gate 5."),
+          [("ja", "ふたつめの文。"), ("uk_m", "Boarding will begin in ten minutes at Gate 5."),
            ("ja", "搭乗は*10分後*。5は、*ゲートの番号*です。")]),
         ORIG("お願い")]),
     "q166": QZ["q166"],
@@ -308,7 +308,7 @@ CONV = {
           [("ja", "最初の文。"), ("us_m2", "this is Radio Bay with your weather update."),
            ("ja", "*天気の情報*です。トークの話題は、最初の文でつかもう。")]),
         Q("What might happen this afternoon?", ["Some roads may flood", "A bridge will close", "Trains will be delayed", "The power will go out"], 1, "予想",
-          [("ja", "2文目。"), ("us_m2", "Heavy rain is expected this afternoon, and some roads may flood."),
+          [("ja", "ふたつめの文。"), ("us_m2", "Heavy rain is expected this afternoon, and some roads may flood."),
            ("ja", "大雨で、*道路が水につかる*かもしれない。聞こえた通りの選択肢が正解です。")]),
         ORIG("提案")]),
     "q172": QZ["q172"],
@@ -317,7 +317,7 @@ CONV = {
           [("ja", "最初の文。"), ("uk_f", "I'm Sophie, your guide today."),
            ("ja", "話し手は、*ツアーのガイド*。船長は、船の話からのワナです。")]),
         Q("Where will the listeners have lunch?", ["Near a lighthouse", "On the boat", "At a hotel", "In a museum"], 1, "場所",
-          [("ja", "2文目の後半。"), ("uk_f", "and then have lunch by the lighthouse."),
+          [("ja", "ふたつめの文の、おわりのほう。"), ("uk_f", "and then have lunch by the lighthouse."),
            ("ja", "お昼は、*灯台のそば*。バイは、ここでは、*そばに*という意味です。")]),
         ORIG("最初にすること")]),
 }
@@ -599,16 +599,34 @@ def render(S, out):
     starts, a = [], 0.0
     for D, _, _ in S: starts.append(a); a += D
     tr = gr.TRACKS[0]
-    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-",
-           "-stream_loop", "-1", "-i", str(ROOT / "assets" / "bgm" / tr["file"])]
-    cond = "+".join(f"between(t,{max(0, s - 0.3):.2f},{e + 0.3:.2f})" for s, e in speak) or "0"
-    fc = f"[1:a]volume=0.07,volume='if({cond},{gr.DUCK_GAIN},1)':eval=frame,afade=t=out:st={total - 1}:d=1[m];"; mix = "[m]"
-    for i, (t0, mp3) in enumerate(clips):
-        cmd += ["-i", str(mp3)]
-        fc += f"[{2 + i}:a]loudnorm=I=-18:TP=-3:LRA=7,aresample=44100,adelay={int(t0 * 1000)}:all=1[v{i}];"; mix += f"[v{i}]"
-    fc += f"{mix}amix=inputs={1 + len(clips)}:normalize=0,alimiter=limit=0.9[a]"
-    cmd += ["-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-t", f"{total}", "-c:v", "libx264", "-pix_fmt", "yuv420p",
-            "-crf", "20", "-c:a", "aac", "-b:a", "160k", str(out)]
+    # BGM は先に1本の wav にして、英語の声のあいだを下げておく(区間が数百あると ffmpeg の式が長すぎて止まるため)
+    import numpy as np, soundfile as sf
+    bgm_wav = ye.OUT / f"{out.stem}_bgm.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-i", str(ROOT / "assets" / "bgm" / tr["file"]), "-t", f"{total}",
+                    "-ac", "2", "-ar", "44100", str(bgm_wav)], check=True)
+    a, sr0 = sf.read(bgm_wav)
+    env = np.ones(len(a))
+    for s, e in speak:
+        env[int(max(0, s - 0.3) * sr0):int((e + 0.3) * sr0)] = gr.DUCK_GAIN
+    k = int(0.04 * sr0); env = np.convolve(env, np.ones(k) / k, mode="same")  # 切りかえを少しなめらかに
+    fo = int(sr0); env[-fo:] *= np.linspace(1, 0, fo)
+    sf.write(bgm_wav, a * 0.07 * env[:, None], sr0)
+    # 声も先に1本に混ぜる(1本ずつ -18 LUFS にそろえる処理は今までと同じ。入力が数百あると ffmpeg がメモリ不足で止まるため)
+    ncache = ROOT / "cache" / "loudnorm18"; ncache.mkdir(parents=True, exist_ok=True)
+    mix_a = a * 0.07 * env[:, None]
+    for t0, mp3 in clips:
+        nw = ncache / (Path(mp3).stem + ".wav")
+        if not nw.exists():
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp3), "-af", "loudnorm=I=-18:TP=-3:LRA=7,aresample=44100",
+                            "-ac", "2", "-ar", "44100", str(nw)], check=True)
+        v, _ = sf.read(nw)
+        if v.ndim == 1: v = np.stack([v, v], 1)
+        i0 = int(t0 * sr0); i1 = min(len(mix_a), i0 + len(v))
+        mix_a[i0:i1] += v[:i1 - i0]
+    sf.write(bgm_wav, mix_a, sr0, subtype="FLOAT")
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-", "-i", str(bgm_wav),
+           "-filter_complex", "[1:a]alimiter=limit=0.9[a]", "-map", "0:v", "-map", "[a]", "-t", f"{total}", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+           "-crf", "20", "-c:a", "aac", "-b:a", "160k", str(out)]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     base = ye.bg()
     for fi in range(int(total * FPS)):
