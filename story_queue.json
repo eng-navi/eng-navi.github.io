@@ -190,5 +190,33 @@
   {
     "key": "running_late",
     "at": "2026-12-12 18:00"
+  },
+  {
+    "key": "long_time_no_see",
+    "at": "2026-12-13 18:00"
+  },
+  {
+    "key": "all_set",
+    "at": "2026-12-14 18:00"
+  },
+  {
+    "key": "play_it_by_ear",
+    "at": "2026-12-15 18:00"
+  },
+  {
+    "key": "its_a_deal",
+    "at": "2026-12-16 18:00"
+  },
+  {
+    "key": "better_safe_than_sorry",
+    "at": "2026-12-17 18:00"
+  },
+  {
+    "key": "easy_does_it",
+    "at": "2026-12-18 18:00"
+  },
+  {
+    "key": "count_on_me",
+    "at": "2026-12-19 18:00"
   }
 ]

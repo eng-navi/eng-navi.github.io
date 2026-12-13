@@ -74,6 +74,13 @@ STORIES = [
     ("speak_of_the_devil", "Speak of the devil.", "うわさをすれば", "Speak of the devil, here comes Ken!", "うわさをすれば、ケンが来た!", "悪口じゃなくても使えるよ"),
     ("not_my_cup_of_tea", "It's not my cup of tea.", "わたしの好みじゃない", "Horror movies aren't my cup of tea.", "ホラー映画は好みじゃないんだ", "「紅茶」じゃなく、好みの話"),
     ("running_late", "I'm running late.", "ちょっと遅れそう", "I'm running late. I'll be there in ten minutes.", "ちょっと遅れそう。10分で着くよ", "走ってなくても使えるよ"),
+    ("long_time_no_see", "Long time no see.", "久しぶり!", "Long time no see! You look great.", "久しぶり!元気そうだね", "友だち同士のくだけたあいさつ"),
+    ("all_set", "I'm all set.", "準備できたよ", "Tickets, passport, charger... I'm all set!", "チケット、パスポート、充電器…準備できた!", "お店で「もう大丈夫です」の意味にも"),
+    ("play_it_by_ear", "Let's play it by ear.", "その場で決めよう", "Not sure about the weather. Let's play it by ear.", "天気がわからないし、その場で決めよう", "楽譜なしで弾く=ぶっつけ本番から"),
+    ("its_a_deal", "It's a deal.", "それで決まり!", "You cook, and I'll wash the dishes. — It's a deal.", "きみが作って、ぼくが洗う。— それで決まり!", "取り引きじゃなくても使えるよ"),
+    ("better_safe_than_sorry", "Better safe than sorry.", "念のため、ね", "Take an umbrella. Better safe than sorry.", "かさ持って行きなよ。念のためね", "後悔するより用心しておこう、の意味"),
+    ("easy_does_it", "Easy does it.", "ゆっくり、慎重にね", "Easy does it. That box is full of glasses.", "ゆっくりね。その箱、グラスがいっぱいだから", "あわてる人にかけるひとこと"),
+    ("count_on_me", "You can count on me.", "まかせて", "Need help with the party? You can count on me.", "パーティーの手伝い?まかせて", "count on =「たよりにする」"),
 ]
 
 
