@@ -305,6 +305,41 @@ def pr_tag(base, x=960, y=60):
     g.text((x - w + 18, y + 7), "PR", font=f, fill=(90, 90, 95))
 
 
+def hl_cover():
+    """ハイライトの丸の中の絵(ヘッドホン+洋書)。会社のロゴは使わない"""
+    im = Image.new("RGB", (300, 300), BLUE); g = ImageDraw.Draw(im)
+    headphones(g, 150, 120, 80, (255, 255, 255))
+    g.text((150, 235), "洋書", font=gr.jp(60), fill=(255, 255, 255), anchor="mm")
+    return im
+
+
+def hl_scene(S, hl):
+    """最後:プロフィールの見本 → ハイライトに赤い丸 → 指でタップ(promo_book と同じ見本の絵)"""
+    t0 = gr.JA_TEMPO
+    import promo_speak as ps  # 読み込むと JA_TEMPO が 1.6 になるので戻す
+    gr.JA_TEMPO = t0
+    tot = say_dur(hl["say"])
+    cov = hl_cover()
+
+    def cta(bb, t):
+        sr.headline(bb, t, hl.get("l1", "お得なリンクは"), f"*ハイライト「{hl['label']}」*")
+        lay, (hx, hy) = ps.profile_mock(None, max(0, min(1, (t - 0.6) / 0.6)), 0, label=hl["label"], cover_img=cov, account=hl["account"])
+        sr.appear(bb, lay, W // 2 - 450, 700, t, 0.1)
+        if t > 1.3:
+            g = ImageDraw.Draw(bb)
+            ox, oy = W / 2 - 450 + hx, 700 + hy
+            bob = 18 * math.sin((t - 1.3) * 8)
+            fx, fy = ox + 125, oy + 20 + bob
+            g.ellipse([fx - 34, fy - 34, fx + 34, fy + 34], fill=(255, 220, 190), outline=(60, 60, 60), width=5)
+            g.rounded_rectangle([fx - 22, fy + 20, fx + 22, fy + 150], 20, fill=(255, 220, 190), outline=(60, 60, 60), width=5)
+            if (t - 1.3) % 0.8 < 0.25:
+                r = 60 + 200 * ((t - 1.3) % 0.8)
+                g.ellipse([ox - r, oy - r, ox + r, oy + r], outline=(222, 60, 48), width=6)
+        pr_tag(bb)
+        phrase_sub(bb, t, hl["sub"], tot)
+    sr.scene(S, cta, hl["say"], ("→", "ハイライト"))
+
+
 def build(L):
     Q = QS[L["no"]]
     if Q.get("type") == "dialog":
@@ -346,17 +381,18 @@ def build(L):
             phrase_sub(bb, t, text_of(parts), tot)
         sr.scene(S, content, parts, (no, "ポイント" if no == "02" else "ワナ"))
 
-    # 紹介(Audible など・解説の続き。2026-12-13 テスト):Q["promo"] = {head, rows, say, end_say, end_sub}
+    # 紹介(Audible など・解説の続き。2026-12-13):Q["promo"] = {scenes:[{head, title, rows, say, rail}], end_say, end_sub, hl:{label, account, say, sub}}
     pm = Q.get("promo")
     if pm:
-        ptot = say_dur(pm["say"])
+        for k, sc in enumerate(pm["scenes"]):
+            ptot = say_dur(sc["say"])
 
-        def promo(bb, t):
-            sr.headline(bb, t, *pm["head"])
-            sr.text_card(bb, t, pm["rows"], y=650, title=pm.get("title", "耳の慣らし方"), size=42)
-            pr_tag(bb)
-            phrase_sub(bb, t, text_of(pm["say"]), ptot)
-        sr.scene(S, promo, pm["say"], ("04", pm.get("rail", "耳ならし")))
+            def promo(bb, t, sc=sc, ptot=ptot):
+                sr.headline(bb, t, *sc["head"])
+                sr.text_card(bb, t, sc["rows"], y=650, title=sc.get("title", ""), size=sc.get("size", 40))
+                pr_tag(bb)
+                phrase_sub(bb, t, text_of(sc["say"]), ptot)
+            sr.scene(S, promo, sc["say"], (f"{4 + k:02d}", sc.get("rail", "耳ならし")))
 
     # 最後に応用問題:音声だけ(本編と国・男女を変える)→「どれ?答えと解説はコメント欄」
     ap = Q["app"]
@@ -381,6 +417,8 @@ def build(L):
             phrase_sub(bb, t - end_t, end_sub, sr.dur("ja", pa[-1][1]))
         if pm: pr_tag(bb)
     sr.scene(S, app, pa, ("Q", "応用問題"))
+    if pm and pm.get("hl"):
+        hl_scene(S, pm["hl"])
     return "seidoku", S
 
 
