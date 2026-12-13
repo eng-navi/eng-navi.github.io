@@ -16,8 +16,10 @@ P = ROOT / "assets" / "thumb_people"
 OUT = ROOT / "out" / "yt_compile"
 W, H = 1280, 720
 PEOPLE = [("person1", False), ("person2", False), ("person3", False), ("person4", False), ("person5", True), ("person6", True), ("person7", False),
-          # 2026-12-13 追加(assets/eiken_photos・toeic_photos の CC0 から):金髪の女性・眼鏡の女の子・眼鏡で読書・帽子の女性・書く男性(person11 のカフェは切り抜きが汚いので使わない)
-          ("person9", False), ("person10", True), ("person12", True), ("person8", False), ("person13", False)]
+          # 2026-12-13 追加:Openverse(StockSnap・CC0)の大人の写真。出どころは assets/thumb_people/CREDITS.txt
+          # (前に英検・TOEIC で使った写真 person8〜13 は「前に見た」と言われたので外した)
+          ("person14", False), ("person18", False), ("person15", False), ("person20", True), ("person16", False), ("person19", True),
+          ("person17", True), ("person21", False), ("person22", False), ("person23", False), ("person24", False), ("person25", False)]
 LOG = ROOT / "thumb_people_log.json"  # {人物: [使った動画, ...]}
 
 
