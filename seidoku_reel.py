@@ -499,14 +499,21 @@ def build(L):
         sentence_card(bb, t, L["lines"], ALL, L["labels"], y=630, d=0.1, size=42),
         text_card(bb, t, L["ja"], y=1170, size=42, d=0.35)),
         [("ja", L["ja_say"])], (n, "和訳"))
+    pm = L.get("promo")  # 紹介の回(Audible など・解説の続き。2026-12-13。promo_parts.py)
+    if pm:
+        import promo_parts as pp
+        pp.scenes(S, pm, start=len(L["steps"]) + 2)
     q = L["q"]
     # 和訳のあと:つなぎの一言 → 少し間 → 応用の英文 → 問いかけ
     scene(S, lambda bb, t: (
         headline(bb, t, "同じ形で、", "*正しい訳は?*"),
         quiz_card(bb, t, q["en"], q["chs"], d=0.2),
-        cta(bb, t, d=2.0)),
+        cta(bb, t, d=2.0),
+        pm and pp.pr_tag(bb)),
         [("ja", "では、同じ形で、応用問題。この英文の、ただしいやくは?"), ("gap", "0.5"), ("f", " ".join(q["en"])),
-         ("gap", "0.3"), ("ja", "1と2、どっち?答えと解説は、コメント欄にあるよ。")], ("Q", "クイズ"))
+         ("gap", "0.3"), ("ja", (pm or {}).get("end_say", "1と2、どっち?答えと解説は、コメント欄にあるよ。"))], ("Q", "クイズ"))
+    if pm and pm.get("hl"):
+        pp.hl_scene(S, pm["hl"])
     return "seidoku", S
 
 

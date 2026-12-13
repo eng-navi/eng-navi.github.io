@@ -1,0 +1,115 @@
+"""Audible などの紹介の後半(共通):研究 → 耳のならし方 → ハイライトへの案内。2026-12-13
+
+耳トレ No.901(listening_reel.py の promo / hl_scene)と同じ見た目を、差がつく・やさしい(seidoku_reel.build)でも使う。
+listening_reel.py は読み込むと声や BGM の設定が変わるので、部品だけここに写した(耳トレの出力は変えない)。
+色は sr.BLUE(そのアカウントの色)を使う。
+
+台本(L["promo"] / Q["promo"])の形:
+  {scenes: [{head, title, rows, say, rail, size?}], hl: {label, account, say, sub, l1?}}
+"""
+import math
+import re
+
+from PIL import Image, ImageDraw
+
+import grammar_reel as gr
+import seidoku_reel as sr
+
+W = gr.W
+
+
+def text_of(parts):
+    out = ""
+    for k, x in parts:
+        if k == "gap": continue
+        out += (x.rstrip(".?") + "、") if k != "ja" else x
+    return out
+
+
+def say_dur(parts):
+    return sum(sr.dur(k, x) + 0.08 for k, x in parts)
+
+
+def phrase_sub(base, t, text, total, y=1560):
+    """字幕:ひとこと(、。?まで)ずつ。*語* を含むひとことは青(listening_reel.phrase_sub と同じ)"""
+    ps = [x for x in re.split(r"(?<=[、。?])", text) if x.strip()]
+    n = sum(len(p.replace("*", "")) for p in ps); acc, cur, t0 = 0.08, ps[-1], 0
+    for p in ps:
+        if t < acc + total * len(p.replace("*", "")) / n: cur, t0 = p, acc; break
+        acc += total * len(p.replace("*", "")) / n
+    f = gr.jp(46)
+    plain = cur.replace("*", "").rstrip("、")
+    words, lines, line = re.findall(r"[A-Za-z0-9'’]+[.,?!]?\s*|\s+|.", plain), [], ""
+    for w_ in words:
+        if f.getlength(line + w_) > 880 and line.strip():
+            lines.append(line.strip()); line = w_.lstrip()
+        else:
+            line += w_
+    lines.append(line.strip())
+    em = "*" in cur
+    lay = Image.new("RGBA", (W, 80 * len(lines) + 20), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+    for i, ln in enumerate(lines):
+        g.text((W / 2 + 20, 40 + 80 * i), ln, font=f, fill=(sr.BLUE if em else sr.INK) + (255,), anchor="mm")
+    sr.appear(base, lay, 0, y - 40, t, t0, dur=0.25, rise=10)
+
+
+def pr_tag(base, x=960, y=60):
+    f = gr.jp(30)
+    w = gr.text_w(f, "PR") + 36
+    g = ImageDraw.Draw(base)
+    g.rounded_rectangle([x - w, y, x, y + 50], 12, fill=(255, 255, 255), outline=(150, 150, 155), width=2)
+    g.text((x - w + 18, y + 7), "PR", font=f, fill=(90, 90, 95))
+
+
+def headphones(g, cx, cy, s, col):
+    g.arc([cx - s, cy - s, cx + s, cy + s], 200, 340, fill=col, width=int(s * 0.16))
+    for sx in (-1, 1):
+        g.rounded_rectangle([cx + sx * s * 0.95 - s * 0.22, cy - s * 0.05, cx + sx * s * 0.95 + s * 0.22, cy + s * 0.7], s * 0.12, fill=col)
+
+
+def hl_cover():
+    """ハイライトの丸の中の絵(ヘッドホン+洋書)。会社のロゴは使わない"""
+    im = Image.new("RGB", (300, 300), sr.BLUE); g = ImageDraw.Draw(im)
+    headphones(g, 150, 120, 80, (255, 255, 255))
+    g.text((150, 235), "洋書", font=gr.jp(60), fill=(255, 255, 255), anchor="mm")
+    return im
+
+
+def scenes(S, pm, start=4):
+    """研究・耳のならし方の場面(解説の続き。画面に小さく PR)"""
+    for k, sc in enumerate(pm["scenes"]):
+        ptot = say_dur(sc["say"])
+
+        def promo(bb, t, sc=sc, ptot=ptot):
+            sr.headline(bb, t, *sc["head"])
+            sr.text_card(bb, t, sc["rows"], y=650, title=sc.get("title", ""), size=sc.get("size", 40))
+            pr_tag(bb)
+            phrase_sub(bb, t, text_of(sc["say"]), ptot)
+        sr.scene(S, promo, sc["say"], (f"{start + k:02d}", sc.get("rail", "耳ならし")))
+
+
+def hl_scene(S, hl):
+    """最後:プロフィールの見本 → ハイライトに赤い丸 → 指でタップ"""
+    t0 = gr.JA_TEMPO
+    import promo_speak as ps  # 読み込むと JA_TEMPO が 1.6 になるので戻す
+    gr.JA_TEMPO = t0
+    tot = say_dur(hl["say"])
+    cov = hl_cover()
+
+    def cta(bb, t):
+        sr.headline(bb, t, hl.get("l1", "お得なリンクは、ハイライト"), f"*「{hl['label']}」*")  # 1行だと左右いっぱいになるので2行に
+        lay, (hx, hy) = ps.profile_mock(None, max(0, min(1, (t - 0.6) / 0.6)), 0, label=hl["label"], cover_img=cov, account=hl["account"])
+        sr.appear(bb, lay, W // 2 - 450, 700, t, 0.1)
+        if t > 1.3:
+            g = ImageDraw.Draw(bb)
+            ox, oy = W / 2 - 450 + hx, 700 + hy
+            bob = 18 * math.sin((t - 1.3) * 8)
+            fx, fy = ox + 125, oy + 20 + bob
+            g.ellipse([fx - 34, fy - 34, fx + 34, fy + 34], fill=(255, 220, 190), outline=(60, 60, 60), width=5)
+            g.rounded_rectangle([fx - 22, fy + 20, fx + 22, fy + 150], 20, fill=(255, 220, 190), outline=(60, 60, 60), width=5)
+            if (t - 1.3) % 0.8 < 0.25:
+                r = 60 + 200 * ((t - 1.3) % 0.8)
+                g.ellipse([ox - r, oy - r, ox + r, oy + r], outline=(222, 60, 48), width=6)
+        pr_tag(bb)
+        phrase_sub(bb, t, hl["sub"], tot)
+    sr.scene(S, cta, hl["say"], ("→", "ハイライト"))
