@@ -102,8 +102,10 @@ def lesson(no):
     return next(x for x in sr.LESSONS if x["no"] == no)
 
 
-def build(nos, mid_after=None):
+def build(nos, mid_after=None, chap_fn=None, ctas=None):
+    """chap_fn(i, L) → チャプター名(既定は「第i問 テーマ」)。ctas={i: [声, ...]} で i 問目の応用の答えのあとに案内(既定は mid_after に MID_SAY)"""
     S, chapters = [], []
+    if ctas is None: ctas = {mid_after: [MID_SAY]} if mid_after else {}
 
     def scene(content, parts, default=2.0, outro=0.3, chap=None):
         ds = [float(x) if k == "gap" else sr.dur(k, x) for k, x in parts]
@@ -143,7 +145,7 @@ def build(nos, mid_after=None):
         scene(lambda b, t, D, L=L, i=i, tip=tip: (ye.step_pill(b, t, f"Q{i}", "問題"), sent(b, t, L, set()),
                                                   ye.right_card(b, t, "考えるヒント", [(HINT, 50, True)], x=1060, y=170, w=780, d=0.4),
                                                   ye.pause_tip(b, t, D, d=tip, x=1110, y=420)),
-              [("ja", qa), ("gap", "0.6"), ("m", L["en"]), ("gap", "3.2")], chap=f"第{i}問 {L['theme']}")
+              [("ja", qa), ("gap", "0.6"), ("m", L["en"]), ("gap", "3.2")], chap=chap_fn(i, L) if chap_fn else f"第{i}問 {L['theme']}")
         for sno, name, s1, s2, show, ssay in L["steps"]:
             scene(lambda b, t, D, L=L, i=i, sno=sno, name=name, s1=s1, s2=s2, show=show: (
                 ye.step_pill(b, t, f"Q{i}", f"{sno} {name}"), sent(b, t, L, show, d=0.0),
@@ -163,10 +165,11 @@ def build(nos, mid_after=None):
             ye.step_pill(b, t, f"Q{i}", "応用の答え"), sr.quiz_card(b, 99, q["en"], q["chs"], y=170, d=0.0),
             ye.right_card(b, t, "正解", [(f"正解は *{a}*", 52, True)] + ([(r, 38, False) for r in q["chs"][a - 1]] if ANS_LINES else [("".join(q["chs"][a - 1]), 38, False)]), x=1060, y=170, w=780))
         scene(expl, [("ja", f"正解は、{a}番。"), ("ja", APP_SAY[no])])
-        if i == mid_after:
-            # 途中の案内:解説の画面のまま、解説の続きとして(商品名は出さない・右上に小さく PR)
-            scene(lambda b, t, D, expl=expl: (expl(b, 99, D), ye.next_badge(b, t)),
-                  [("ja", MID_SAY)])
+        for say in ctas.get(i, []):
+            # 途中の案内:解説の画面のまま、解説の続きとして(右上に小さく PR)。(声, 追加の描画) なら画面に足す
+            say, extra = say if isinstance(say, tuple) else (say, None)
+            scene(lambda b, t, D, expl=expl, extra=extra: (expl(b, 99, D), ye.next_badge(b, t), extra and extra(b, t, D)),
+                  [("ja", say)])
     scene(lambda b, t, D: ye.summary_card(b, t, SUMMARY, y=50, title=SUM_TITLE), [("ja", SUMMARY_SAY)], chap="まとめ")
     scene(lambda b, t, D: (ye.summary_card(b, 99, SUMMARY, y=50, title=SUM_TITLE), ye.next_steps(b, t, D, y=830)),
           [("ja", END_HOOK + ye.END_FLOW)], chap="次の一歩")
