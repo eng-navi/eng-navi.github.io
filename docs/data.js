@@ -4788,5 +4788,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 251,
+    "category": "動名詞",
+    "question": "When it comes to ( ) Thai food, my brother is the best in our family.",
+    "options": [
+      "cook",
+      "cooking"
+    ],
+    "answer": 2,
+    "translation": "タイ料理を作ることにかけては、兄が家族でいちばんだ。",
+    "explanation": "〈when it comes to + 名詞・動名詞〉で「〜することになると、〜にかけては」という意味です。\nこの to は前置詞なので、うしろに動詞の原形は置けません。\n\nしたがって、②cooking が正解。",
+    "audio": "audio/q251.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
