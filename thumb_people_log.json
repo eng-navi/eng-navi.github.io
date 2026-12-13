@@ -1,0 +1,39 @@
+{
+ "person1": [
+  "seidoku_that",
+  "yt_explain(過去分)",
+  "theme_tense"
+ ],
+ "person2": [
+  "seidoku_participle",
+  "yasashii(5問目)",
+  "theme_passive",
+  "seidoku_total(旧)"
+ ],
+ "person3": [
+  "seidoku_comparison",
+  "seidoku_01_15",
+  "theme_prep_conj"
+ ],
+ "person4": [
+  "seidoku_relative",
+  "yasashii(1問目)",
+  "theme_grammar_mix"
+ ],
+ "person5": [
+  "seidoku_inversion",
+  "yasashii(2問目)",
+  "eng_navi_1-150"
+ ],
+ "person6": [
+  "yasashii(5問目)",
+  "eng_navi_101-200"
+ ],
+ "person7": [
+  "yasashii(3問目)",
+  "listening_145-185"
+ ],
+ "person9": [
+  "seidoku_total"
+ ]
+}

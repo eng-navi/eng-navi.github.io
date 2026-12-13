@@ -115,7 +115,7 @@ def write_txt(chapters, total):
     txt = ye.OUT / f"{KEY}.txt"
     txt.write_text(f"タイトル:\n{V['title']}\n\nタイトル案B(ずらし):\n{V['title_b']}\n\n説明欄:\n{desc}\n\n"
                    f"タグ(任意。パソコンの YouTube Studio →「すべて表示」→「タグ」欄に。説明欄には貼らない=キーワードの詰め込みになる):\n{V['tags']}\n\n固定コメント(投稿後にコメントして「固定」):\n{yt_cta.pinned(V['topic'])}\n")
-    yt_thumb.make(*V["thumb"], yt_thumb.PEOPLE[sl.PERSON], ye.OUT / f"{KEY}_thumb.jpg")
+    yt_thumb.make(*V["thumb"], yt_thumb.pick(KEY), ye.OUT / f"{KEY}_thumb.jpg")
     print(txt, stamp(total))
 
 

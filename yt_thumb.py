@@ -15,7 +15,22 @@ ROOT = Path(__file__).parent
 P = ROOT / "assets" / "thumb_people"
 OUT = ROOT / "out" / "yt_compile"
 W, H = 1280, 720
-PEOPLE = [("person1", False), ("person2", False), ("person3", False), ("person4", False), ("person5", True), ("person6", True), ("person7", False)]
+PEOPLE = [("person1", False), ("person2", False), ("person3", False), ("person4", False), ("person5", True), ("person6", True), ("person7", False),
+          # 2026-12-13 追加(assets/eiken_photos・toeic_photos の CC0 から):金髪の女性・眼鏡の女の子・眼鏡で読書・帽子の女性・書く男性(person11 のカフェは切り抜きが汚いので使わない)
+          ("person9", False), ("person10", True), ("person12", True), ("person8", False), ("person13", False)]
+LOG = ROOT / "thumb_people_log.json"  # {人物: [使った動画, ...]}
+
+
+def pick(key):
+    """使った回数が少ない人から選ぶ(同じ動画を作り直すときは同じ人)。2026-12-13 ユーザー:いろんな人を、かぶらないように"""
+    import json
+    log = json.loads(LOG.read_text()) if LOG.exists() else {}
+    for name, used in log.items():
+        if key in used: return next(p for p in PEOPLE if p[0] == name)
+    p = min(PEOPLE, key=lambda x: (len(log.get(x[0], [])), PEOPLE.index(x)))
+    log.setdefault(p[0], []).append(key)
+    LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1))
+    return p
 
 
 def jp(s, w=900):
