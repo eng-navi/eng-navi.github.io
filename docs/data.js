@@ -4769,5 +4769,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 250,
+    "category": "動詞",
+    "question": "All employees must ( ) to the safety rules in the factory.",
+    "options": [
+      "adhere",
+      "follow"
+    ],
+    "answer": 1,
+    "translation": "全従業員は、工場の安全規則を守らなければならない。",
+    "explanation": "空所のうしろに to があります。\nadhere は〈adhere to A〉で「Aを守る、Aに従う」という自動詞です。\nfollow も「従う」ですが、他動詞なので to はつきません。\n\nしたがって、①adhere が正解。",
+    "audio": "audio/q250.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
