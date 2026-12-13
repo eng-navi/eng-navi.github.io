@@ -107,11 +107,12 @@ def line(k, it, sl, pk):
     """背中を押す一文の材料。媒体ごとに言い回しは書き下ろす(同じ文の使い回しはしない)"""
     s = sl.get(k)
     if s and not (s["until"] and s["until"] < TODAY.isoformat()):
-        end = f"{md(s['until'])}まで" if s["until"] else "終了日は未発表"
+        # 投稿はずっと残るので、終了日・「あと◯日」は書かない(2026-12-14 ユーザー)。「今だけ」+確認日だけ
         tag = "Kindle版・" if it["book"] else ""
+        t = s["text"].removeprefix("今なら")
         return {
-            "声": f"今なら{s['text'].removeprefix('今なら')}。" + (f"{int(s['until'][5:7])}月{int(s['until'][8:])}日までなので、" if s["until"] else "いつまで続くかわからないので、") + "気になっていた人は今のうちに。",
-            "説明欄・キャプション": f"🎁 {s['text']}({tag}{md(s['checked'])}時点・{end}{'・' + s['fine'] if s['fine'] else ''})",
+            "声": f"今だけ、{t}。気になっていた人は今のうちに。",
+            "説明欄・キャプション": f"🎁 今だけ {t}({tag}{md(s['checked'])}時点{'・' + s['fine'] if s['fine'] else ''})",
         }
     perk = pk.get(k) or (pk.get("_amazon") if it["book"] else None)
     if not perk:
