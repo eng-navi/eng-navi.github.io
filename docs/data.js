@@ -4750,5 +4750,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 249,
+    "text": "After the night shift, she was in no condition to drive, so she took a taxi home.",
+    "target": "in no condition to drive",
+    "glossary": [
+      "night shift：夜勤",
+      "be in no condition to do：〜できる状態ではない",
+      "take a taxi：タクシーに乗る"
+    ],
+    "translation": "夜勤明けの彼女は運転できる状態ではなかったので、タクシーで帰った。",
+    "explanation": "be in no condition to do は「〜できる状態ではない」という意味です。\nno がついているので、「運転できない」と否定の意味になります。\n疲れや体調のせいでできない、という場面でよく使います。",
+    "audio": "audio/q249.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
