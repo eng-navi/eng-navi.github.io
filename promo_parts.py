@@ -96,13 +96,15 @@ def hl_scene(S, hl):
     tot = say_dur(hl["say"])
     cov = hl_cover()
 
+    my = 800 if hl.get("deal") else 700  # 「今だけ」の札があるときは見本を少し下に
+
     def cta(bb, t):
         sr.headline(bb, t, hl.get("l1", "お得なリンクは、ハイライト"), f"*「{hl['label']}」*")  # 1行だと左右いっぱいになるので2行に
         lay, (hx, hy) = ps.profile_mock(None, max(0, min(1, (t - 0.6) / 0.6)), 0, label=hl["label"], cover_img=cov, account=hl["account"])
-        sr.appear(bb, lay, W // 2 - 450, 700, t, 0.1)
+        sr.appear(bb, lay, W // 2 - 450, my, t, 0.1)
         if t > 1.3:
             g = ImageDraw.Draw(bb)
-            ox, oy = W / 2 - 450 + hx, 700 + hy
+            ox, oy = W / 2 - 450 + hx, my + hy
             bob = 18 * math.sin((t - 1.3) * 8)
             fx, fy = ox + 125, oy + 20 + bob
             g.ellipse([fx - 34, fy - 34, fx + 34, fy + 34], fill=(255, 220, 190), outline=(60, 60, 60), width=5)
@@ -110,6 +112,23 @@ def hl_scene(S, hl):
             if (t - 1.3) % 0.8 < 0.25:
                 r = 60 + 200 * ((t - 1.3) % 0.8)
                 g.ellipse([ox - r, oy - r, ox + r, oy + r], outline=(222, 60, 48), width=6)
+        if hl.get("deal"): deal_badge(bb, t, *hl["deal"])
         pr_tag(bb)
-        phrase_sub(bb, t, hl["sub"], tot)
+        phrase_sub(bb, t, hl["sub"], tot, y=1660 if hl.get("deal") else 1560)
     sr.scene(S, cta, hl["say"], ("→", "ハイライト"))
+
+
+RED = (222, 48, 48)
+
+
+def deal_badge(base, t, big, small, y=625, d=0.3):
+    """「今だけ」の赤い札(見出しとプロフィールの見本のあいだ)。big=大きい一言、small=期限・条件(日付つき)"""
+    fb, fs = gr.jp(54), gr.jp(28, bold=False)
+    w = max(gr.text_w(fb, big), gr.text_w(fs, small)) + 100
+    lay = Image.new("RGBA", (w, 150), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+    g.rounded_rectangle([0, 0, w - 1, 149], 30, fill=RED + (255,))
+    g.text((w / 2, 52), big, font=fb, fill=(255, 255, 255, 255), anchor="mm")
+    g.text((w / 2, 117), small, font=fs, fill=(255, 235, 235, 255), anchor="mm")
+    k = 1 + 0.04 * math.sin(max(0, t - d) * 6)  # 少しだけ脈打つ
+    lay = lay.resize((int(w * k), int(150 * k)))
+    sr.appear(base, lay, int(W / 2 - lay.width / 2), y - (lay.height - 150) // 2, t, d, rise=20)

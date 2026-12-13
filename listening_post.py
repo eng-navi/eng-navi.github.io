@@ -992,7 +992,7 @@ def add(no, at):
     key = f"mimitore_{no:03d}"
     items = [s for s in mp.load(SCHEDULE, []) if s["key"] != key]
     items.append({"key": key, "at": at, "video": f"{SITE}/mimitore/{dst.name}", "caption": TEXTS[no]["caption"],
-                  "comment": TEXTS[no]["comment"], "thumb_ms": int((starts[1] + 1.2) * 1000)})  # カバー=「聞き取れる?」の画面  # カバー=問題の画面(「この英文、訳せる?」)
+                  "comment": TEXTS[no]["comment"], "thumb_ms": int((starts[1] + 1.2) * 1000), **({"promo": True} if no >= 900 else {})})  # カバー=「聞き取れる?」の画面  # カバー=問題の画面(「この英文、訳せる?」)
     items.sort(key=lambda s: s["at"])
     SCHEDULE.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n")
     print("追加:", key, at, "→ docs/mimitore と mimitore_schedule.json を push してから投稿")
@@ -1002,12 +1002,13 @@ def publish(s):
     use()
     user = os.environ["IG_USER_ID"]
     c = post.api("POST", f"{user}/media", media_type="REELS", video_url=s["video"], caption=post.keep_blank_lines(s["caption"]),
-                 share_to_feed="true", thumb_offset=str(s.get("thumb_ms", 12000)))["id"]
+                 share_to_feed="false" if s.get("promo") else "true", thumb_offset=str(s.get("thumb_ms", 12000)))["id"]  # 紹介の回(901〜)はリールのタブだけ(グリッドの並びを守る)
     post.wait_until_ready(c)
     mid = post.api("POST", f"{user}/media_publish", creation_id=c)["id"]
     post.api("POST", f"{mid}/comments", message=post.keep_blank_lines(s["comment"]))
-    import youtube_buffer  # 同じ動画を YouTube ショートにも(答えは説明欄に。失敗してもインスタは止めない)
-    youtube_buffer.send(s["video"], s["caption"] + "\n\n" + s["comment"], topic="mimitore", n=sum(map(ord, s["key"])))
+    if not s.get("promo"):  # 紹介の回は YouTube に送らない(ハイライトへの案内が YouTube では通じないため)
+        import youtube_buffer  # 同じ動画を YouTube ショートにも(答えは説明欄に。失敗してもインスタは止めない)
+        youtube_buffer.send(s["video"], s["caption"] + "\n\n" + s["comment"], topic="mimitore", n=sum(map(ord, s["key"])))
     link = post.api("GET", mid, fields="permalink").get("permalink", "")
     log = mp.load(LOG, {})
     log[s["key"]] = {"media_id": mid, "permalink": link, "posted_at": datetime.now(post.JST).isoformat(timespec="seconds")}

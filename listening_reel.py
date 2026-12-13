@@ -418,7 +418,8 @@ def build(L):
         if pm: pr_tag(bb)
     sr.scene(S, app, pa, ("Q", "応用問題"))
     if pm and pm.get("hl"):
-        hl_scene(S, pm["hl"])
+        import promo_parts as pp  # 最後の場面は全アカウント共通(「今だけ」の札つき・2026-12-13)
+        pp.hl_scene(S, pm["hl"])
     return "seidoku", S
 
 

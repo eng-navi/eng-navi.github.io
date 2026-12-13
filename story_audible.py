@@ -11,7 +11,7 @@ ROOT = Path(__file__).parent
 F = ROOT / "assets" / "fonts"
 OUT = ROOT / "out" / "story_audible"
 W, H = 1080, 1920
-ZONE = (140, 1240, 940, 1420)  # リンクのスタンプを置く場所
+ZONE = (140, 1415, 940, 1570)  # リンクのスタンプを置く場所
 
 
 def f(name, s):
@@ -51,40 +51,60 @@ def pr(g, col=(120, 120, 120), bg=None):
     ctext(g, y1 + 25, "PR", JP(30), col, x1 - 46)
 
 
-def zone(im, acc, ink, card=(255, 255, 255), lead="いまお得なキャンペーン中", sub="くわしくは、下のリンクから"):
-    """リンクを置く枠:上に一言+下向き矢印、枠は太い点線+うしろに光"""
+RED = (214, 40, 40)
+DEAL = ("最初の3か月 月額99円", "12/23まで+500円分のAmazonギフトカード特典", "※ 12/13時点・適用条件あり。くわしくはリンク先で")  # Amazon の Audible ページで確認(2026-12-13)
+
+
+def deal_card(im, y=1085):
+    """背中を押す「今だけ」の札(赤い地・白の特大の値段・期限)。2026-12-13 ユーザー:今だけ安いを強く"""
+    g = ImageDraw.Draw(im)
+    x0, x1, h = 90, W - 90, 250
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([x0, y + 14, x1, y + h + 14], 44, fill=(0, 0, 0, 70))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    g = ImageDraw.Draw(im)
+    g.rounded_rectangle([x0, y, x1, y + h], 44, fill=RED)
+    # 左上に「今だけ」のスタンプ(白い丸・少し傾ける)
+    st = Image.new("RGBA", (190, 190), (0, 0, 0, 0)); sg = ImageDraw.Draw(st)
+    sg.ellipse([4, 4, 186, 186], fill=(255, 214, 64), outline=(255, 255, 255), width=8)
+    sg.text((95, 95), "今だけ", font=JPB(46), fill=RED, anchor="mm")
+    im.alpha_composite(st.rotate(14, resample=Image.BICUBIC), (x0 - 50, y - 58))
+    g = ImageDraw.Draw(im)
+    big = JPB(92 if JPB(92).getlength(DEAL[0]) < x1 - x0 - 60 else 78)
+    ctext(g, y + 105, DEAL[0], big, (255, 255, 255))
+    ctext(g, y + 200, DEAL[1], JP(34), (255, 236, 236))
+
+
+def zone(im, acc, ink, card=(255, 255, 255), lead=None, sub=None):
+    """「今だけ」の札 → 下向き矢印 → リンクを置く枠(太い点線+うしろに光)"""
+    deal_card(im)
     g = ImageDraw.Draw(im)
     x0, y0, x1, y1 = ZONE
-    ctext(g, y0 - 150, lead, JPB(52), acc)
-    ctext(g, y0 - 85, sub, JPM(36), ink)
     # 光(ぼかした色の板)
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(glow).rounded_rectangle([x0 - 20, y0 - 20, x1 + 20, y1 + 20], 60, fill=acc + (110,))
+    ImageDraw.Draw(glow).rounded_rectangle([x0 - 20, y0 - 20, x1 + 20, y1 + 20], 60, fill=RED + (110,))
     im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(28)))
     g = ImageDraw.Draw(im)
     g.rounded_rectangle([x0, y0, x1, y1], 50, fill=card)
-    # 点線の枠
-    per = 2 * (x1 - x0 + y1 - y0)
     dash = 26
     for x in range(x0 + 50, x1 - 50, dash * 2):
-        g.line([(x, y0), (x + dash, y0)], fill=acc, width=6)
-        g.line([(x, y1), (x + dash, y1)], fill=acc, width=6)
+        g.line([(x, y0), (x + dash, y0)], fill=RED, width=6)
+        g.line([(x, y1), (x + dash, y1)], fill=RED, width=6)
     for y in range(y0 + 50, y1 - 50, dash * 2):
-        g.line([(x0, y), (x0, y + dash)], fill=acc, width=6)
-        g.line([(x1, y), (x1, y + dash)], fill=acc, width=6)
+        g.line([(x0, y), (x0, y + dash)], fill=RED, width=6)
+        g.line([(x1, y), (x1, y + dash)], fill=RED, width=6)
     for cx, cy, a in [(x0 + 50, y0 + 50, 180), (x1 - 50, y0 + 50, 270), (x1 - 50, y1 - 50, 0), (x0 + 50, y1 - 50, 90)]:
-        g.arc([cx - 50, cy - 50, cx + 50, cy + 50], a, a + 90, fill=acc, width=6)
-    ctext(g, (y0 + y1) // 2, "ここをタップ", JPB(58), acc)
-    # 下向きの矢印(枠の上)と、指さし(枠の右下)
+        g.arc([cx - 50, cy - 50, cx + 50, cy + 50], a, a + 90, fill=RED, width=6)
+    ctext(g, (y0 + y1) // 2, "ここをタップ", JPB(58), RED)
     for k, dy in enumerate((0, 26)):
         ax, ay = W // 2, y0 - 46 + dy
-        g.line([(ax - 26, ay - 14), (ax, ay + 8), (ax + 26, ay - 14)], fill=acc + ((255,) if k else (150,)), width=8, joint="curve")
+        g.line([(ax - 26, ay - 14), (ax, ay + 8), (ax + 26, ay - 14)], fill=RED + ((255,) if k else (150,)), width=8, joint="curve")
     hx, hy = x1 - 40, y1 + 20
     g.ellipse([hx - 30, hy - 30, hx + 30, hy + 30], fill=(255, 222, 196), outline=ink, width=5)
     g.rounded_rectangle([hx - 20, hy + 18, hx + 20, hy + 120], 18, fill=(255, 222, 196), outline=ink, width=5)
     for r in (62, 88):
-        g.arc([hx - r, hy - r, hx + r, hy + r], 200, 320, fill=acc, width=5)
-    ctext(g, y1 + 190, "※ 料金・期間はリンク先で確認してね", JPM(30), ink)
+        g.arc([hx - r, hy - r, hx + r, hy + r], 200, 320, fill=RED, width=5)
+    ctext(g, y1 + 160, DEAL[2], JPM(30), ink)
 
 
 def grid(bg, line, step=54):
@@ -135,7 +155,7 @@ def v2():  # 夜の紺 × 金(寝る前の15分)
 def v3():  # クリーム × セリフ体(研究の言葉)
     CR, INK, RD = (247, 241, 228), (40, 36, 30), (176, 64, 48)
     im = Image.new("RGBA", (W, H), CR + (255,)); g = ImageDraw.Draw(im)
-    g.rectangle([60, 180, W - 60, H - 180], outline=(210, 198, 176), width=3)
+    g.rectangle([60, 180, W - 60, H - 120], outline=(210, 198, 176), width=3)
     pr(g, (150, 130, 110))
     ctext(g, 330, "Input Hypothesis", SERIF(60), RD)
     g.text((110, 360), "“", font=f("Cardo-Bold.ttf", 220), fill=(220, 206, 180))

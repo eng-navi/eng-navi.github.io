@@ -42,6 +42,7 @@ def run():
     done_today = sum(1 for e in st["log"] if e["at"].startswith(today))
     due = sum(1 for s in SLOTS if s <= now.strftime("%H:%M"))
     posted = sorted(int(k.split("_")[1]) for k in json.loads((ROOT / "seidoku_posted.json").read_text()))
+    posted = [n for n in posted if n < 900]  # 紹介の回(901〜)は TikTok に出さない・番号順を乱さない
     nxt = next((n for n in posted if n > st["last"]), None)
     if nxt is None:
         print(f"TikTok(seidoku):インスタに追いついています(最後 {st['last']})"); return False
