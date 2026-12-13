@@ -71,7 +71,8 @@ def books():
 
 def deals():
     """キャンペーン(recommend.js の SALES=セール、PERKS=無料体験)。ユーザーがくれた情報は正しいものとして使う。
-    YouTube の説明欄・動画の案内を書く前に必ずこれを見る。選んだおすすめにキャンペーンがなければ、公式サイトを見て SALES に足す(確認日つき)。"""
+    YouTube の説明欄・動画の案内を書く前に必ずこれを見る。選んだおすすめにキャンペーンがなければ、公式サイトを見て SALES に足す(確認日つき)。
+    調べ方・記録は deal_check.py(古いものに ⚠・set/ok/off で記録・line で一文の材料)。"""
     import re as _re, datetime as _dt
     js = open(__file__.replace("yt_cta.py", "docs/recommend.js"), encoding="utf-8").read()
     out = {}
@@ -80,6 +81,8 @@ def deals():
         k, text, until, checked, fine = m.groups()
         if until != "null" and until.strip('"') < _dt.date.today().isoformat():
             continue
+        if (_dt.date.today() - _dt.date.fromisoformat(checked)).days >= 3:
+            import sys as _s; print(f"⚠ セール {k} の確認が {checked}(3日以上前)。python3 deal_check.py {k} で調べ直す", file=_s.stderr)
         mm, dd = checked[5:7].lstrip("0"), checked[8:].lstrip("0")
         out[k] = f"{text}({mm}/{dd}時点{'・' + fine if fine else ''})"
     perks = js[js.index("window.PERKS"):]
