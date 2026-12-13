@@ -296,6 +296,15 @@ def script_card(base, t, Q, y=620, d=0.1, show_ans=True, hl=None):
     return y + h + 40
 
 
+def pr_tag(base, x=960, y=60):
+    """右上の小さな PR(紹介の場面だけ)"""
+    f = gr.jp(30)
+    w = gr.text_w(f, "PR") + 36
+    g = ImageDraw.Draw(base)
+    g.rounded_rectangle([x - w, y, x, y + 50], 12, fill=(255, 255, 255), outline=(150, 150, 155), width=2)
+    g.text((x - w + 18, y + 7), "PR", font=f, fill=(90, 90, 95))
+
+
 def build(L):
     Q = QS[L["no"]]
     if Q.get("type") == "dialog":
@@ -337,6 +346,18 @@ def build(L):
             phrase_sub(bb, t, text_of(parts), tot)
         sr.scene(S, content, parts, (no, "ポイント" if no == "02" else "ワナ"))
 
+    # 紹介(Audible など・解説の続き。2026-12-13 テスト):Q["promo"] = {head, rows, say, end_say, end_sub}
+    pm = Q.get("promo")
+    if pm:
+        ptot = say_dur(pm["say"])
+
+        def promo(bb, t):
+            sr.headline(bb, t, *pm["head"])
+            sr.text_card(bb, t, pm["rows"], y=650, title=pm.get("title", "耳の慣らし方"), size=42)
+            pr_tag(bb)
+            phrase_sub(bb, t, text_of(pm["say"]), ptot)
+        sr.scene(S, promo, pm["say"], ("04", pm.get("rail", "耳ならし")))
+
     # 最後に応用問題:音声だけ(本編と国・男女を変える)→「どれ?答えと解説はコメント欄」
     ap = Q["app"]
     pa = [("ja", "最後に*応用問題*。同じ発想で、聞き取れるかな?"), ("gap", "0.4"), ap["q"], ("gap", "0.6")]
@@ -345,7 +366,10 @@ def build(L):
         am.append(0.08 + say_dur(pa))
         pa += [(ap["ov"], f"{'ABC'[i]}. {o}"), ("gap", "0.5")]
     end_t = am[2] + sr.dur(ap["ov"], f"C. {ap['opts'][2]}") + 0.6
-    pa += [("ja", "エー、ビー、シー、どれ?答えと解説は、コメント欄にあるよ。")]
+    end_say, end_sub = "エー、ビー、シー、どれ?答えと解説は、コメント欄にあるよ。", "(A)、(B)、(C)、どれ?*答えと解説は、コメント欄にあるよ。*"
+    if pm and pm.get("end_say"):
+        end_say, end_sub = pm["end_say"], pm["end_sub"]
+    pa += [("ja", end_say)]
 
     def app(bb, t):
         sr.headline(bb, t, "同じ発想で、", "*聞き取れる?*")
@@ -354,7 +378,8 @@ def build(L):
         if t < am[0]:
             phrase_sub(bb, t, "最後に*応用問題*。同じ発想で、聞き取れるかな?", sr.dur("ja", pa[0][1]))
         elif t >= end_t:
-            phrase_sub(bb, t - end_t, "(A)、(B)、(C)、どれ?*答えと解説は、コメント欄にあるよ。*", sr.dur("ja", pa[-1][1]))
+            phrase_sub(bb, t - end_t, end_sub, sr.dur("ja", pa[-1][1]))
+        if pm: pr_tag(bb)
     sr.scene(S, app, pa, ("Q", "応用問題"))
     return "seidoku", S
 
