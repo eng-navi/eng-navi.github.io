@@ -4845,5 +4845,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 254,
+    "category": "不定詞",
+    "question": "He rushed to the bakery, ( ) find that it had already closed.",
+    "options": [
+      "only to",
+      "so as to"
+    ],
+    "answer": 1,
+    "translation": "彼はパン屋に急いだが、もう閉まっていた。",
+    "explanation": "〈, only to do〉で「(〜したが)結局…しただけだった」という残念な結果を表します。\nso as to do は「〜するために」という目的なので、閉まっていたことを見つけるために急いだ、となり意味が通りません。\n\nしたがって、①only to が正解。",
+    "audio": "audio/q254.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
