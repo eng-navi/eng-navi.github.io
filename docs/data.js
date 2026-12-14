@@ -4807,5 +4807,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 252,
+    "text": "If the trains are this crowded, you'd be better off walking to the office.",
+    "target": "you'd be better off walking",
+    "glossary": [
+      "crowded：混んでいる",
+      "be better off doing：〜した方がよい(得だ)",
+      "walk to A：Aまで歩いて行く"
+    ],
+    "translation": "電車がこんなに混んでいるなら、会社まで歩いた方がいいよ。",
+    "explanation": "be better off doing は「〜した方がよい、〜した方が得だ」という意味です。\nyou'd は you would の短縮で、「(もし〜なら)〜だろう」という仮定の気持ちが入ります。\n比べてみて、そちらの方がましだ、とすすめる場面でよく使います。",
+    "audio": "audio/q252.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
