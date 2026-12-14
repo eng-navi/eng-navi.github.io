@@ -47,7 +47,7 @@ const ITEMS = {
   qqenglish: { name: "QQ English(カランメソッド)", note: "カランメソッドの正式認定校。質問にすぐ英語で答えるくり返しで、話す・聞く力を一気に伸ばす", ...A8("3BDOYJ+662QYQ+4HHM+614CY", "www12") },
   nativecamp: { name: "ネイティブキャンプ(オンライン英会話)", note: "予約なしで、話したいときにすぐレッスン。7日間無料で試せます", ...A8("3BDOYJ+6NCBIA+35VG+64JTE", "www13") },
   sankei: { name: "産経オンライン英会話Plus", note: "日本人講師も選べる。無料体験レッスン4回つき", ...A8("3H3U53+6W9TKY+2TV8+HWXLE", "www15") },
-  audible: { name: "Audible(オーディオブック)", note: "洋書の朗読を聞き流して、英語の耳をつくる。30日間無料体験", ...A8("4B1K5S+AJUM9U+5TB0+5YRHE", "www10") },
+  audible: { name: "Audible(オーディオブック)", note: "洋書の朗読を聞き流して、英語の耳をつくる。30日間無料体験", url: "https://link.amazon/B0ijzurA9" },
   dive: { name: "リゾートバイト ダイブ", note: "住み込みで働きながら、英語を使う職場もさがせる", ...A8("4BEOXU+8C4SI+4Z92+626XU", "www15") },
   oversight: { name: "大学入試英単語 OVERSIGHT", note: "「見たことはあるのに訳せない」300語をクイズ形式で", url: AMAZON("B0H2BMN624", "c9b5d7da796b8d08904c91469500b648") },
 };
