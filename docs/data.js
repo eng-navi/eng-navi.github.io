@@ -4826,5 +4826,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 253,
+    "category": "代名詞",
+    "question": "Mr. Lee visited three factories during ( ) stay in Vietnam.",
+    "options": [
+      "his",
+      "him"
+    ],
+    "answer": 1,
+    "translation": "リーさんはベトナム滞在中に3つの工場を訪れた。",
+    "explanation": "空所のうしろに名詞 stay があります。\n名詞の前に置いて「〜の」を表すのは所有格です。\nduring his stay で「彼の滞在中に」となります。\n\nしたがって、①his が正解。",
+    "audio": "audio/q253.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
