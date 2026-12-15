@@ -1510,5 +1510,369 @@
    "optional",
    "leak"
   ]
+ },
+ {
+  "key": "v6_list5_black_89",
+  "at": "2026-12-21 07:00",
+  "kind": "list5_black",
+  "idx": 89,
+  "words": [
+   "Why don't we ~?",
+   "be about to do",
+   "If you don't mind,",
+   "remind A of B",
+   "by the time SV"
+  ]
+ },
+ {
+  "key": "v6_list5_white_47",
+  "at": "2026-12-21 12:00",
+  "kind": "list5_white",
+  "idx": 47,
+  "words": [
+   "up to A",
+   "in front of A",
+   "expand",
+   "spread",
+   "feature"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_47",
+  "at": "2026-12-21 18:30",
+  "kind": "list5_listening",
+  "idx": 47,
+  "words": [
+   "book a table",
+   "because of A",
+   "than planned",
+   "by noon",
+   "Would A work for you?"
+  ]
+ },
+ {
+  "key": "v6_list5_black_90",
+  "at": "2026-12-21 21:00",
+  "kind": "list5_black",
+  "idx": 90,
+  "words": [
+   "cannot help doing",
+   "have no choice but to do",
+   "should have done",
+   "against a backdrop of A",
+   "It was not until A that B"
+  ]
+ },
+ {
+  "key": "v6_list5_black_91",
+  "at": "2026-12-22 07:00",
+  "kind": "list5_black",
+  "idx": 91,
+  "words": [
+   "as far as I remember",
+   "be enthralled by A",
+   "have something to do with A",
+   "act out",
+   "air out"
+  ]
+ },
+ {
+  "key": "v6_list5_white_48",
+  "at": "2026-12-22 12:00",
+  "kind": "list5_white",
+  "idx": 48,
+  "words": [
+   "indicate",
+   "postpone",
+   "conduct",
+   "accomplish",
+   "prove"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_48",
+  "at": "2026-12-22 18:30",
+  "kind": "list5_listening",
+  "idx": 48,
+  "words": [
+   "perfect for A",
+   "starting next month",
+   "free delivery",
+   "need help with A",
+   "call back"
+  ]
+ },
+ {
+  "key": "v6_list5_black_92",
+  "at": "2026-12-22 21:00",
+  "kind": "list5_black",
+  "idx": 92,
+  "words": [
+   "play a crucial role",
+   "blast off",
+   "deride A as B",
+   "reproach A for B",
+   "come down with A"
+  ]
+ },
+ {
+  "key": "v6_list5_black_93",
+  "at": "2026-12-23 07:00",
+  "kind": "list5_black",
+  "idx": 93,
+  "words": [
+   "cross out",
+   "thanks to A",
+   "dispose of A",
+   "drop out of A",
+   "deviate from A"
+  ]
+ },
+ {
+  "key": "v6_list5_white_49",
+  "at": "2026-12-23 12:00",
+  "kind": "list5_white",
+  "idx": 49,
+  "words": [
+   "represent",
+   "observe",
+   "recognize",
+   "emphasize",
+   "achieve"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_49",
+  "at": "2026-12-23 18:30",
+  "kind": "list5_listening",
+  "idx": 49,
+  "words": [
+   "welcome aboard",
+   "stay seated",
+   "feel free to do",
+   "Is it possible to do?",
+   "sales results"
+  ]
+ },
+ {
+  "key": "v6_list5_black_94",
+  "at": "2026-12-23 21:00",
+  "kind": "list5_black",
+  "idx": 94,
+  "words": [
+   "fall through",
+   "hinge on A",
+   "for all A",
+   "get by",
+   "give off A"
+  ]
+ },
+ {
+  "key": "v6_list5_black_95",
+  "at": "2026-12-24 07:00",
+  "kind": "list5_black",
+  "idx": 95,
+  "words": [
+   "hand out A",
+   "quarantine",
+   "in vain",
+   "lay into A",
+   "lift off"
+  ]
+ },
+ {
+  "key": "v6_list5_white_50",
+  "at": "2026-12-24 12:00",
+  "kind": "list5_white",
+  "idx": 50,
+  "words": [
+   "affect",
+   "reveal",
+   "suggest that S (should) do",
+   "realize one's dream",
+   "for instance"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_50",
+  "at": "2026-12-24 18:30",
+  "kind": "list5_listening",
+  "idx": 50,
+  "words": [
+   "closed for A",
+   "as usual",
+   "for free",
+   "right away",
+   "schedule change"
+  ]
+ },
+ {
+  "key": "v6_list5_black_96",
+  "at": "2026-12-24 21:00",
+  "kind": "list5_black",
+  "idx": 96,
+  "words": [
+   "make it",
+   "on a ~ basis",
+   "on the spot",
+   "auditorium",
+   "characteristic"
+  ]
+ },
+ {
+  "key": "v6_list5_black_97",
+  "at": "2026-12-25 07:00",
+  "kind": "list5_black",
+  "idx": 97,
+  "words": [
+   "impressive",
+   "spacious",
+   "roughly",
+   "legally",
+   "replacement"
+  ]
+ },
+ {
+  "key": "v6_list5_white_51",
+  "at": "2026-12-25 12:00",
+  "kind": "list5_white",
+  "idx": 51,
+  "words": [
+   "perform an experiment",
+   "have an opportunity to do",
+   "a wide range of A",
+   "figure out A",
+   "be determined to do"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_51",
+  "at": "2026-12-25 18:30",
+  "kind": "list5_listening",
+  "idx": 51,
+  "words": [
+   "close early",
+   "inspection",
+   "Where can I find A?",
+   "reschedule",
+   "by e-mail"
+  ]
+ },
+ {
+  "key": "v6_list5_black_98",
+  "at": "2026-12-25 21:00",
+  "kind": "list5_black",
+  "idx": 98,
+  "words": [
+   "departure",
+   "moral",
+   "awful",
+   "unfamiliar",
+   "context"
+  ]
+ },
+ {
+  "key": "v6_list5_black_99",
+  "at": "2026-12-26 07:00",
+  "kind": "list5_black",
+  "idx": 99,
+  "words": [
+   "distract",
+   "browse",
+   "circulation",
+   "admission",
+   "digestion"
+  ]
+ },
+ {
+  "key": "v6_list5_white_52",
+  "at": "2026-12-26 12:00",
+  "kind": "list5_white",
+  "idx": 52,
+  "words": [
+   "be appropriate for A",
+   "in public",
+   "in contrast to A",
+   "be equal to A",
+   "have a habit of doing"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_52",
+  "at": "2026-12-26 18:30",
+  "kind": "list5_listening",
+  "idx": 52,
+  "words": [
+   "plenty of A",
+   "audio guide",
+   "easy to use",
+   "be away",
+   "while I'm gone"
+  ]
+ },
+ {
+  "key": "v6_list5_black_100",
+  "at": "2026-12-26 21:00",
+  "kind": "list5_black",
+  "idx": 100,
+  "words": [
+   "alteration",
+   "considerate",
+   "outweigh",
+   "withdraw",
+   "compensate"
+  ]
+ },
+ {
+  "key": "v6_list5_black_101",
+  "at": "2026-12-27 07:00",
+  "kind": "list5_black",
+  "idx": 101,
+  "words": [
+   "urgency",
+   "ethical",
+   "consensus",
+   "sentimental",
+   "apparent"
+  ]
+ },
+ {
+  "key": "v6_list5_white_53",
+  "at": "2026-12-27 12:00",
+  "kind": "list5_white",
+  "idx": 53,
+  "words": [
+   "be essential to A",
+   "make progress",
+   "keep track of A",
+   "be familiar with A",
+   "survive A"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_53",
+  "at": "2026-12-27 18:30",
+  "kind": "list5_listening",
+  "idx": 53,
+  "words": [
+   "apologize for the inconvenience",
+   "resume",
+   "register for A",
+   "supplier",
+   "commute"
+  ]
+ },
+ {
+  "key": "v6_list5_black_102",
+  "at": "2026-12-27 21:00",
+  "kind": "list5_black",
+  "idx": 102,
+  "words": [
+   "trigger",
+   "deficit",
+   "verify",
+   "frustrated",
+   "underrate"
+  ]
  }
 ]
