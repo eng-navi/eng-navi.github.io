@@ -4901,5 +4901,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 257,
+    "category": "動名詞",
+    "question": "I don't feel like ( ) out tonight. Let's just order delivery.",
+    "options": [
+      "going",
+      "to go"
+    ],
+    "answer": 1,
+    "translation": "今夜は出かける気分じゃない。デリバリーを頼もう。",
+    "explanation": "〈feel like + 動名詞〉で「〜したい気分だ」という意味です。\nこの like は前置詞なので、うしろは動名詞になります。\n\nしたがって、①going が正解。",
+    "audio": "audio/q257.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
