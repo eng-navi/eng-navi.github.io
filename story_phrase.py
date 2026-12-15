@@ -1,6 +1,6 @@
 """フレーズのストーリー(eng_navi):1枚目「この英語、わかる?」(画像)→ 2枚目 答え+例文の動画(🇬🇧女性・男性の音声)。
 
-    .venv-tts/bin/python story_phrase.py build     # STORIES の分を docs/stories/ に書き出す
+    .venv-tts/bin/python story_phrase.py build [key ...]  # STORIES の分(キー指定ならその分だけ)を docs/stories/ に書き出す
     python3 story_phrase.py run                     # 予約(story_queue.json)の時間になった分を投稿(GitHub Actions)
     python3 story_phrase.py list
 
@@ -82,6 +82,13 @@ STORIES = [
     ("easy_does_it", "Easy does it.", "ゆっくり、慎重にね", "Easy does it. That box is full of glasses.", "ゆっくりね。その箱、グラスがいっぱいだから", "あわてる人にかけるひとこと"),
     ("count_on_me", "You can count on me.", "まかせて", "Need help with the party? You can count on me.", "パーティーの手伝い?まかせて", "count on =「たよりにする」"),
     ("you_made_my_day", "You made my day.", "おかげで最高の一日になったよ", "Thanks for the flowers. You made my day.", "お花ありがとう。おかげで最高の一日になったよ", "うれしいことをしてもらったときのひとこと"),
+    ("im_beat", "I'm beat.", "もうくたくた", "Eight hours of shopping? I'm beat.", "8時間も買い物?もうくたくた", "beat =「打つ」じゃなく、ヘトヘトのこと"),
+    ("im_swamped", "I'm swamped.", "忙しくて手がいっぱい", "Can we talk tomorrow? I'm swamped today.", "明日話せる?今日は手がいっぱいで", "仕事がどっと押し寄せたイメージ"),
+    ("bundle_up", "Bundle up.", "あったかくしてね", "It's snowing outside. Bundle up before you go.", "外は雪だよ。出る前にあったかくしてね", "寒い日に家族や友だちにかけるひとこと"),
+    ("make_yourself_at_home", "Make yourself at home.", "くつろいでね", "Come on in! Make yourself at home.", "どうぞ入って!くつろいでね", "家に人を招いたときの定番"),
+    ("the_thought_that_counts", "It's the thought that counts.", "その気持ちがうれしいよ", "You made this card yourself? It's the thought that counts.", "手作りのカード?気持ちがうれしい", "プレゼントをもらったときのひとこと"),
+    ("im_stuffed", "I'm stuffed.", "おなかいっぱい", "No more cake for me, thanks. I'm stuffed.", "ケーキはもう大丈夫、ありがとう。おなかいっぱい", "stuff =「ぎゅうぎゅうに詰める」"),
+    ("i_cant_wait", "I can't wait.", "楽しみすぎる!", "We're going skiing next week? I can't wait!", "来週スキーに行くの?楽しみすぎる!", "「待てない」=待ちきれないほど楽しみ"),
 ]
 
 
@@ -115,7 +122,7 @@ def card(phrase, top, mid, bottom, accent=False):
     return img
 
 
-def build():
+def build(keys=None):
     import numpy as np
     import soundfile as sf
     from kokoro import KPipeline
@@ -124,6 +131,8 @@ def build():
     gap = lambda s: np.zeros(int(SR * s), dtype=np.float32)
     OUT.mkdir(parents=True, exist_ok=True)
     for key, phrase, ja, en, eja, tip in STORIES:
+        if keys and key not in keys:
+            continue
         card(phrase, "この英語、わかる?", ["", "答えは次のストーリーで👉".replace("👉", "→")], "保存して、あとで見返してね").save(OUT / f"{key}_q.png")
         ans = card(phrase, "答え", [f"= {ja}", "", en, f"({eja})"], tip, accent=True)
         audio = np.concatenate([gap(0.5), say(phrase, "bf_emma"), gap(0.6), say(en, "bf_emma"), gap(0.9),
@@ -173,7 +182,7 @@ def run():
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "list"
     if cmd == "build":
-        build()
+        build(sys.argv[2:] or None)  # キーを並べるとその分だけ作る
     elif cmd == "run":
         run()
     else:
