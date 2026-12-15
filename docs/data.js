@@ -4882,5 +4882,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 256,
+    "category": "関係詞",
+    "question": "This is the laptop ( ) I ordered last week.",
+    "options": [
+      "that",
+      "what"
+    ],
+    "answer": 1,
+    "translation": "これが先週私が注文したノートパソコンです。",
+    "explanation": "空所の前に先行詞 the laptop があります。\n先行詞があるときは関係代名詞 that(which)を使います。\nwhat は「〜もの・こと」と先行詞をふくむので、前に名詞があると使えません。\n\nしたがって、①that が正解。",
+    "audio": "audio/q256.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
