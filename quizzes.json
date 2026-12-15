@@ -3833,5 +3833,278 @@
     "translation": "彼女がチームに入ってから、売り上げはほぼ倍になった。",
     "explanation": "主節が have nearly doubled という現在完了です。\n「入ってから今まで」の流れなので、起点を表す Since を使います。\nThough は「〜だけれども」で、意味がつながりません。\n\nしたがって、②Since が正解。",
     "caption": "文の頭、どっち?📈\n主節の時制がヒントです。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #現在完了 #TOEICパート5"
+  },
+  {
+    "no": 293,
+    "category": "動名詞",
+    "question": "My sister is busy ( ) for her final exams.",
+    "options": [
+      "preparing",
+      "to prepare"
+    ],
+    "answer": 1,
+    "translation": "姉は期末試験の準備で忙しい。",
+    "explanation": "「〜するのに忙しい」は〈be busy + doing〉で表します。\nbusy のうしろは to 不定詞ではなく、動名詞(-ing)をとるのがルールです。\n\nしたがって、①preparing が正解。",
+    "caption": "busy のうしろ、どっち?📚\n英検2級でねらわれる動名詞の形です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英検2級 #動名詞 #期末テスト"
+  },
+  {
+    "no": 294,
+    "text": "My cake collapsed in the oven, so I had to start over from scratch.",
+    "target": "start over from scratch",
+    "translation": "ケーキがオーブンの中でつぶれてしまったので、一から作り直すはめになった。",
+    "glossary": [
+      "collapse：つぶれる、くずれる",
+      "start over：やり直す",
+      "from scratch：ゼロから、一から"
+    ],
+    "explanation": "start over from scratch は「一からやり直す」という意味です。\nscratch はもともと競走のスタートラインに引いた線のこと。\nそこから from scratch で「何もないところから」となります。\n料理・仕事・勉強など、積み上げたものが台なしになって最初から、という場面で使います。",
+    "caption": "start over from scratch、意味わかる?🎂\nscratch のイメージがつかめれば読めます。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 295,
+    "category": "数・比較",
+    "question": "( ) participants must wear a name tag during the conference.",
+    "options": [
+      "All",
+      "Every"
+    ],
+    "answer": 1,
+    "translation": "会議のあいだ、参加者は全員名札をつけなければならない。",
+    "explanation": "空所のうしろの participants は複数形です。\nEvery のうしろは単数名詞(every participant)なので、複数形とは合いません。\nAll なら複数名詞をそのまま続けられます。\n\nしたがって、①All が正解。",
+    "caption": "名詞の形に注目、どっち?🎫\nTOEIC Part 5 の定番、数の一致です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #TOEICパート5 #allとeveryの違い"
+  },
+  {
+    "no": 296,
+    "category": "不定詞",
+    "question": "This soup is ( ) hot to eat right now.",
+    "options": [
+      "too",
+      "so"
+    ],
+    "answer": 1,
+    "translation": "このスープは熱すぎて、今は食べられない。",
+    "explanation": "うしろに to eat があるのがヒントです。\n〈too + 形容詞 + to do〉で「…すぎて〜できない」となります。\nso を使うなら so hot that I can't eat it のように that 節が必要です。\n\nしたがって、①too が正解。",
+    "caption": "熱すぎて食べられない…どっち?🍲\nうしろの to eat がヒントです。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英検2級 #不定詞 #tooto構文"
+  },
+  {
+    "no": 297,
+    "text": "My grandmother always turned a blind eye to us eating snacks before dinner.",
+    "target": "turned a blind eye to",
+    "translation": "祖母は、私たちが夕食前にお菓子を食べても、いつも見て見ぬふりをしてくれた。",
+    "glossary": [
+      "turn a blind eye to X：Xを見て見ぬふりをする",
+      "us eating：私たちが食べること(us は eating の意味上の主語)",
+      "snack：おやつ、お菓子"
+    ],
+    "explanation": "turn a blind eye to X は「Xを見て見ぬふりをする」という意味です。\nblind eye は「見えない目」。わざと見えない方の目を向ける、というイメージです。\n悪いことに気づいているのに、あえて注意しない場面で使います。\nここでは、やさしい祖母が大目に見てくれた、という温かい使い方です。",
+    "caption": "turned a blind eye to、意味わかる?🍪\nblind eye がどんな目か想像してみて。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 298,
+    "category": "動名詞",
+    "question": "You can save time by ( ) your tickets online.",
+    "options": [
+      "booking",
+      "book"
+    ],
+    "answer": 1,
+    "translation": "チケットをオンラインで予約すれば、時間を節約できる。",
+    "explanation": "by は前置詞です。\n前置詞のうしろに動詞を置くときは、動名詞(-ing)にします。\nby doing で「〜することによって」となります。\n\nしたがって、①booking が正解。",
+    "caption": "by のうしろ、どっち?🎟️\n前置詞のうしろに来る形がポイント。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #動名詞 #TOEIC文法"
+  },
+  {
+    "no": 299,
+    "category": "動名詞",
+    "question": "This old castle is worth ( ) at least once.",
+    "options": [
+      "visiting",
+      "to visit"
+    ],
+    "answer": 1,
+    "translation": "この古いお城は、一度は訪れる価値がある。",
+    "explanation": "「〜する価値がある」は〈be worth + doing〉で表します。\nworth は前置詞のような働きをするので、うしろは動名詞です。\nまた、主語の castle が visiting の目的語にあたるので、it は置きません。\n\nしたがって、①visiting が正解。",
+    "caption": "worth のうしろ、どっち?🏰\n英検2級でよく出る動名詞の形です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英検2級 #動名詞 #beworthdoing"
+  },
+  {
+    "no": 300,
+    "text": "I couldn't resist the temptation to check my phone during the movie.",
+    "target": "couldn't resist the temptation to",
+    "translation": "映画の途中で、どうしてもスマホを見たくなる誘惑に勝てなかった。",
+    "glossary": [
+      "resist：がまんする、逆らう",
+      "temptation：誘惑",
+      "couldn't resist the temptation to do：〜したい誘惑に勝てなかった"
+    ],
+    "explanation": "couldn't resist the temptation to do は「〜したい誘惑に勝てなかった」という意味です。\nresist は「抵抗する」、temptation は「誘惑」。\nつまり「やってはいけないと分かっていたのに、ついやってしまった」というニュアンスです。\nお菓子・買い物・夜ふかしなど、身近な「つい」によく使います。",
+    "caption": "couldn't resist the temptation to、意味わかる?📱\ntemptation の意味がカギです。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 301,
+    "category": "接続詞",
+    "question": "The committee has not decided ( ) to hold the event indoors or outdoors.",
+    "options": [
+      "whether",
+      "if"
+    ],
+    "answer": 1,
+    "translation": "委員会は、イベントを屋内で開くか屋外で開くか、まだ決めていない。",
+    "explanation": "空所のうしろが to hold … or outdoors の形になっています。\n〈whether to A or B〉で「AするかBするか」を表します。\nif は to 不定詞を直接続けられません。\n\nしたがって、①whether が正解。",
+    "caption": "to の前に置けるのは、どっち?🏟️\nwhether と if の違いが問われています。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #接続詞 #whetherとifの違い"
+  },
+  {
+    "no": 302,
+    "category": "動名詞",
+    "question": "I'm looking forward to ( ) you at the New Year party.",
+    "options": [
+      "seeing",
+      "see"
+    ],
+    "answer": 1,
+    "translation": "新年会で会えるのを楽しみにしています。",
+    "explanation": "look forward to の to は前置詞です。\n前置詞のうしろなので、動詞は動名詞(-ing)にします。\nto のうしろだからといって原形にしないのがポイントです。\n\nしたがって、①seeing が正解。",
+    "caption": "to のうしろ、どっち?🎍\nto のワナに気をつけて。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英検2級 #動名詞 #前置詞のto"
+  },
+  {
+    "no": 303,
+    "text": "We met at a ski lodge ten years ago, and the rest is history.",
+    "target": "the rest is history",
+    "translation": "私たちは10年前にスキー場のロッジで出会った。そのあとのことは、ご存じのとおり。",
+    "glossary": [
+      "ski lodge：スキー場の宿",
+      "the rest：残り、そのあとのこと",
+      "the rest is history：あとはご存じのとおり"
+    ],
+    "explanation": "the rest is history は「あとはご存じのとおり」という意味です。\n直訳は「残りは歴史だ」。そのあとの流れはもうみんなが知っている、ということです。\n出会い・始まりの話をして、結末(結婚した・成功した など)を言わずにしめるときに使います。\nここでは、二人がその後どうなったかを、あえて言わないおしゃれな言い方です。",
+    "caption": "the rest is history、意味わかる?⛷️\n歴史の話ではありません。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 304,
+    "category": "接続詞",
+    "question": "( ) using the copy machine, please follow the instructions on the screen.",
+    "options": [
+      "When",
+      "By"
+    ],
+    "answer": 1,
+    "translation": "コピー機を使うときは、画面の指示にしたがってください。",
+    "explanation": "When using … は When you are using … の you are が省略された形です。\n接続詞のうしろでは、主語と be 動詞を省いて doing を続けられます。\nBy using だと「使うことによって」となり、意味がつながりません。\n\nしたがって、①When が正解。",
+    "caption": "文の頭、どっち?🖨️\n意味が自然につながるのはどちらでしょう。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #TOEICパート5 #接続詞"
+  },
+  {
+    "no": 305,
+    "category": "不定詞",
+    "question": "I left home early so as ( ) miss the first train of the year.",
+    "options": [
+      "not to",
+      "to not"
+    ],
+    "answer": 1,
+    "translation": "今年最初の電車に乗り遅れないように、早めに家を出た。",
+    "explanation": "「〜しないように」は〈so as not to do〉で表します。\nnot は to 不定詞の前に置くのがルールです。\nin order not to do も同じ意味で使えます。\n\nしたがって、①not to が正解。",
+    "caption": "not の位置、どっち?🚃\n不定詞の否定の形を思い出して。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英検2級 #不定詞 #soasnotto"
+  },
+  {
+    "no": 306,
+    "text": "There's only so much you can do in one day, so don't be too hard on yourself.",
+    "target": "There's only so much you can do",
+    "translation": "1日にできることには限りがあるんだから、自分を責めすぎないで。",
+    "glossary": [
+      "there's only so much S can do：Sにできることには限りがある",
+      "be hard on X：Xにきびしくする",
+      "yourself：自分自身"
+    ],
+    "explanation": "There's only so much you can do は「できることには限りがある」という意味です。\nonly so much は「ある程度までしか」。たくさんに見えて、実は量が限られている、という言い方です。\n「全部できなくても仕方ない」となぐさめたり、自分に言い聞かせたりする場面でよく使います。\nうしろの don't be too hard on yourself(自分にきびしくしすぎないで)とセットで覚えると使いやすいです。",
+    "caption": "There's only so much you can do、意味わかる?🌅\nonly so much の意味がわかれば読めます。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 307,
+    "category": "態",
+    "question": "All new employees ( ) a free health checkup every year.",
+    "options": [
+      "are offered",
+      "offer"
+    ],
+    "answer": 1,
+    "translation": "新入社員は全員、毎年無料の健康診断を受けられる。",
+    "explanation": "offer は〈offer 人 もの〉で「人にものを提供する」です。\n主語が「人(employees)」なので、提供される側=受動態にします。\n〈人 + are offered + もの〉の形です。\n\nしたがって、①are offered が正解。",
+    "caption": "主語は「する側」?「される側」?🏥\noffer の語順がヒントです。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #受動態 #TOEIC600点"
+  },
+  {
+    "no": 308,
+    "category": "動名詞",
+    "question": "Do you mind ( ) the window? It's a little hot in here.",
+    "options": [
+      "my opening",
+      "me to open"
+    ],
+    "answer": 1,
+    "translation": "窓を開けてもいいですか?ここ少し暑くて。",
+    "explanation": "mind のうしろは動名詞です(mind to do の形はない)。\n動名詞の前に所有格(my)を置くと、「私が」開けることを表せます。\nこれを動名詞の意味上の主語といいます。\n\nしたがって、①my opening が正解。",
+    "caption": "mind のうしろ、どっち?🪟\nだれが開けるのかにも注目。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英検2級 #動名詞 #意味上の主語"
+  },
+  {
+    "no": 309,
+    "text": "Patience was in short supply after the three-hour delay at the airport.",
+    "target": "in short supply",
+    "translation": "空港で3時間も遅れたあとでは、みんなすっかり我慢の限界だった。",
+    "glossary": [
+      "patience：忍耐、我慢",
+      "in short supply：不足して",
+      "delay：遅れ"
+    ],
+    "explanation": "in short supply は「不足している、品薄の」という意味です。\nもともとは食料・部品などのモノが足りないときに使う言い方です。\nここでは patience(我慢)が「品切れ」になった、というユーモアのある使い方。\nつまり、みんなイライラしていた、ということです。",
+    "caption": "in short supply、意味わかる?✈️\n主語が patience なのがおもしろいところ。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 310,
+    "category": "品詞",
+    "question": "The manager gave a clear ( ) of the new rules.",
+    "options": [
+      "explanation",
+      "explanatory"
+    ],
+    "answer": 1,
+    "translation": "マネージャーは新しいルールをわかりやすく説明した。",
+    "explanation": "〈a + 形容詞 + ( ) + of〉の形です。\n冠詞と形容詞のあとで、of の前に来るのは名詞です。\nexplanatory は「説明的な」という形容詞なので入りません。\n\nしたがって、①explanation が正解。",
+    "caption": "空所の前後に注目、どっち?📋\n品詞問題は前後の形で一瞬で解けます。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #品詞問題 #TOEICパート5"
+  },
+  {
+    "no": 311,
+    "category": "不定詞",
+    "question": "All you have to do is ( ) this button.",
+    "options": [
+      "press",
+      "pressing"
+    ],
+    "answer": 1,
+    "translation": "このボタンを押すだけでいいよ。",
+    "explanation": "〈All you have to do is (to) do〉で「〜しさえすればよい」という意味です。\nis のうしろは to 不定詞か、to を省いた原形にします。\n会話では to を省いた原形がよく使われます。\n\nしたがって、①press が正解。",
+    "caption": "is のうしろ、どっち?🔘\n会話でもよく使う決まった形です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英検2級 #不定詞 #英会話フレーズ"
+  },
+  {
+    "no": 312,
+    "text": "It's a new year, so let's put the past behind us and move forward.",
+    "target": "put the past behind us",
+    "translation": "新しい年なんだから、過去のことは水に流して前に進もう。",
+    "glossary": [
+      "put X behind 人：Xを過去のこととして忘れる",
+      "move forward：前に進む",
+      "a new year：新しい年"
+    ],
+    "explanation": "put the past behind us は「過去を水に流す、過去にとらわれない」という意味です。\n直訳は「過去を自分たちのうしろに置く」。うしろに置いて、もう振り返らないイメージです。\nけんかや失敗のあと、気持ちを切りかえるときによく使います。\nmove forward(前に進む)とセットで使うと、前向きな気持ちがよく伝わります。",
+    "caption": "put the past behind us、意味わかる?🎍\nbehind のイメージがヒントです。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 313,
+    "category": "数・比較",
+    "question": "Of all the candidates, Ms. Kim is the ( ) qualified for the position.",
+    "options": [
+      "most",
+      "more"
+    ],
+    "answer": 1,
+    "translation": "候補者全員の中で、キムさんがその職に最もふさわしい。",
+    "explanation": "文の頭の Of all the candidates(候補者全員の中で)がヒントです。\n範囲の中で一番を表すので、最上級の the most を使います。\nmore は2つを比べる比較級です。\n\nしたがって、①most が正解。",
+    "caption": "the のうしろ、どっち?🏆\n文の頭の Of all がヒントです。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #最上級 #比較"
   }
 ]
