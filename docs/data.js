@@ -4864,5 +4864,23 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 255,
+    "text": "The new station finally opened last week. For people in our town, it was a long time coming.",
+    "target": "a long time coming",
+    "glossary": [
+      "finally：ついに",
+      "a long time coming：長い間待ち望まれていた、ようやく実現した"
+    ],
+    "translation": "新しい駅が先週ついに開業した。町の人たちにとっては、ずっと待ちわびていたことだった。",
+    "explanation": "a long time coming は「ずいぶん時間がかかった、待ちに待った」という意味です。\nit は駅の開業を指し、「来るまでに長い時間がかかったもの」というイメージです。\nようやく実現したうれしさや、遅すぎたという気持ちを表すときに使います。",
+    "audio": "audio/q255.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
