@@ -1874,5 +1874,369 @@
    "frustrated",
    "underrate"
   ]
+ },
+ {
+  "key": "v6_list5_black_103",
+  "at": "2026-12-28 07:00",
+  "kind": "list5_black",
+  "idx": 103,
+  "words": [
+   "merge",
+   "violation",
+   "suspend",
+   "transaction",
+   "coverage"
+  ]
+ },
+ {
+  "key": "v6_list5_white_54",
+  "at": "2026-12-28 12:00",
+  "kind": "list5_white",
+  "idx": 54,
+  "words": [
+   "be independent of A",
+   "be satisfied with A",
+   "attend A",
+   "succeed in doing",
+   "replace A with B"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_54",
+  "at": "2026-12-28 18:30",
+  "kind": "list5_listening",
+  "idx": 54,
+  "words": [
+   "be within walking distance of A",
+   "be scheduled for A",
+   "double-check A",
+   "make copies of A",
+   "a job fair"
+  ]
+ },
+ {
+  "key": "v6_list5_black_104",
+  "at": "2026-12-28 21:00",
+  "kind": "list5_black",
+  "idx": 104,
+  "words": [
+   "incentive",
+   "diagnose",
+   "hesitant",
+   "downturn",
+   "evacuate"
+  ]
+ },
+ {
+  "key": "v6_list5_black_105",
+  "at": "2026-12-29 07:00",
+  "kind": "list5_black",
+  "idx": 105,
+  "words": [
+   "assert",
+   "hygiene",
+   "breakthrough",
+   "tackle",
+   "integrate"
+  ]
+ },
+ {
+  "key": "v6_list5_white_55",
+  "at": "2026-12-29 12:00",
+  "kind": "list5_white",
+  "idx": 55,
+  "words": [
+   "manage to do",
+   "make an attempt to do",
+   "associate A with B",
+   "identify A as B",
+   "earn a living"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_55",
+  "at": "2026-12-29 18:30",
+  "kind": "list5_listening",
+  "idx": 55,
+  "words": [
+   "be assigned to A",
+   "a moving company",
+   "on short notice",
+   "a landlord",
+   "pull over"
+  ]
+ },
+ {
+  "key": "v6_list5_black_106",
+  "at": "2026-12-29 21:00",
+  "kind": "list5_black",
+  "idx": 106,
+  "words": [
+   "exceptional",
+   "epidemic",
+   "accusation",
+   "spoil",
+   "consultation"
+  ]
+ },
+ {
+  "key": "v6_list5_black_107",
+  "at": "2026-12-30 07:00",
+  "kind": "list5_black",
+  "idx": 107,
+  "words": [
+   "immigrate",
+   "exhaust",
+   "upbringing",
+   "neglect",
+   "prescribe"
+  ]
+ },
+ {
+  "key": "v6_list5_white_56",
+  "at": "2026-12-30 12:00",
+  "kind": "list5_white",
+  "idx": 56,
+  "words": [
+   "seek advice from A",
+   "reflect on A",
+   "adapt to A",
+   "respond to A",
+   "exchange A for B"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_56",
+  "at": "2026-12-30 18:30",
+  "kind": "list5_listening",
+  "idx": 56,
+  "words": [
+   "a gift certificate",
+   "be pleased to do",
+   "a press conference",
+   "keep in mind that ~",
+   "turn in A"
+  ]
+ },
+ {
+  "key": "v6_list5_black_108",
+  "at": "2026-12-30 21:00",
+  "kind": "list5_black",
+  "idx": 108,
+  "words": [
+   "informative",
+   "unearth",
+   "prospect",
+   "stem",
+   "obligation"
+  ]
+ },
+ {
+  "key": "v6_list5_black_109",
+  "at": "2026-12-31 07:00",
+  "kind": "list5_black",
+  "idx": 109,
+  "words": [
+   "divert",
+   "sustain",
+   "residential",
+   "reign",
+   "dilemma"
+  ]
+ },
+ {
+  "key": "v6_list5_white_57",
+  "at": "2026-12-31 12:00",
+  "kind": "list5_white",
+  "idx": 57,
+  "words": [
+   "attract attention",
+   "on display",
+   "remove A from B",
+   "free of charge",
+   "provide evidence"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_57",
+  "at": "2026-12-31 18:30",
+  "kind": "list5_listening",
+  "idx": 57,
+  "words": [
+   "a water leak",
+   "be impressed with A",
+   "extend the deadline",
+   "a warehouse",
+   "water the plants"
+  ]
+ },
+ {
+  "key": "v6_list5_black_110",
+  "at": "2026-12-31 21:00",
+  "kind": "list5_black",
+  "idx": 110,
+  "words": [
+   "overstate",
+   "irritate",
+   "hazardous",
+   "inaccurate",
+   "hostile"
+  ]
+ },
+ {
+  "key": "v6_list5_black_111",
+  "at": "2027-01-01 07:00",
+  "kind": "list5_black",
+  "idx": 111,
+  "words": [
+   "brochure",
+   "subscription",
+   "drawback",
+   "convince",
+   "ensure"
+  ]
+ },
+ {
+  "key": "v6_list5_white_58",
+  "at": "2027-01-01 12:00",
+  "kind": "list5_white",
+  "idx": 58,
+  "words": [
+   "be included in A",
+   "maintain contact with A",
+   "carry out a survey",
+   "sort out A",
+   "promote A to B"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_58",
+  "at": "2027-01-01 18:30",
+  "kind": "list5_listening",
+  "idx": 58,
+  "words": [
+   "take the stairs",
+   "a loading dock",
+   "on one's lunch break",
+   "be familiar to A",
+   "a dress code"
+  ]
+ },
+ {
+  "key": "v6_list5_black_112",
+  "at": "2027-01-01 21:00",
+  "kind": "list5_black",
+  "idx": 112,
+  "words": [
+   "adopt",
+   "ingredient",
+   "excessive",
+   "shatter",
+   "detach"
+  ]
+ },
+ {
+  "key": "v6_list5_black_113",
+  "at": "2027-01-02 07:00",
+  "kind": "list5_black",
+  "idx": 113,
+  "words": [
+   "finite",
+   "simultaneous",
+   "contagious",
+   "adverse",
+   "hinder"
+  ]
+ },
+ {
+  "key": "v6_list5_white_59",
+  "at": "2027-01-02 12:00",
+  "kind": "list5_white",
+  "idx": 59,
+  "words": [
+   "It is estimated that SV",
+   "be on the decrease",
+   "ignore the warning",
+   "be no match for A",
+   "define A as B"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_59",
+  "at": "2027-01-02 18:30",
+  "kind": "list5_listening",
+  "idx": 59,
+  "words": [
+   "get a discount",
+   "an assembly line",
+   "drop by A",
+   "heavy equipment",
+   "be qualified for A"
+  ]
+ },
+ {
+  "key": "v6_list5_black_114",
+  "at": "2027-01-02 21:00",
+  "kind": "list5_black",
+  "idx": 114,
+  "words": [
+   "narrative",
+   "stern",
+   "mediocre",
+   "outgoing",
+   "proficient"
+  ]
+ },
+ {
+  "key": "v6_list5_black_115",
+  "at": "2027-01-03 07:00",
+  "kind": "list5_black",
+  "idx": 115,
+  "words": [
+   "abruptly",
+   "nuisance",
+   "distort",
+   "elevate",
+   "disastrous"
+  ]
+ },
+ {
+  "key": "v6_list5_white_60",
+  "at": "2027-01-03 12:00",
+  "kind": "list5_white",
+  "idx": 60,
+  "words": [
+   "hide A from B",
+   "There is no doubt that SV",
+   "assume that SV",
+   "have a desire to do",
+   "on the surface"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_60",
+  "at": "2027-01-03 18:30",
+  "kind": "list5_listening",
+  "idx": 60,
+  "words": [
+   "a name tag",
+   "cater",
+   "a nearby town",
+   "be fully staffed",
+   "make room for A"
+  ]
+ },
+ {
+  "key": "v6_list5_black_116",
+  "at": "2027-01-03 21:00",
+  "kind": "list5_black",
+  "idx": 116,
+  "words": [
+   "forthcoming",
+   "stain",
+   "heap",
+   "sneak",
+   "courtesy"
+  ]
  }
 ]

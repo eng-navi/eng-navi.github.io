@@ -91,7 +91,7 @@ STORIES = [
     ("i_cant_wait", "I can't wait.", "楽しみすぎる!", "We're going skiing next week? I can't wait!", "来週スキーに行くの?楽しみすぎる!", "「待てない」=待ちきれないほど楽しみ"),
     ("get_it_over_with", "Let's get it over with.", "さっさと終わらせよう", "Cleaning day again. Let's get it over with.", "また掃除か。さっさと終わらせよう", "気が重いことの前に言うひとこと"),
     ("lost_track_of_time", "I lost track of time.", "時間を忘れてた", "Sorry! I was gaming and lost track of time.", "ごめん!ゲームしてて時間を忘れてた", "track =「あと」。時間のあとを見失う感じ"),
-    ("tip_of_my_tongue", "It's on the tip of my tongue.", "のどまで出かかってる", "What's his name? It's on the tip of my tongue.", "名前なんだっけ?のどまで出かかってる", "英語では「のど」ではなく「舌の先」"),
+    ("tip_of_my_tongue", "It's on the tip of my tongue.", "のどまで出かかってる", "What's his name? It's on the tip of my tongue.", "名前は?のどまで出かかってる", "英語では「のど」ではなく「舌の先」"),
     ("time_flies", "Time flies.", "時間がたつのは早いね", "It's December 31 already. Time flies!", "もう12月31日。時間がたつのは早いね!", "fly =「飛ぶ」。時間が飛ぶように過ぎる"),
     ("heres_to_a_great_year", "Here's to a great year!", "いい一年に乾杯!", "Cheers, everyone! Here's to a great year!", "みんな、乾杯!いい一年にしよう!", "Here's to 〜 は乾杯のときの決まり文句"),
     ("i_overdid_it", "I overdid it.", "やりすぎちゃった", "My legs hurt. I overdid it at the gym.", "足が痛い。ジムでやりすぎちゃった", "食べすぎ・運動しすぎ、どちらにも使える"),
