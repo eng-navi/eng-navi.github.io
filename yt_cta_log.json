@@ -917,5 +917,24 @@
    "audible",
    "qqenglish"
   ]
+ },
+ "yt_long_eiken_total": {
+  "matsu": "progrit",
+  "take": "eiken_p1_kakomon",
+  "ume": "speak",
+  "extra": [
+   "yumekana",
+   "nativecamp"
+  ]
+ },
+ "yt_long_seidoku_total2": {
+  "matsu": "liberty",
+  "take": "classic_basic",
+  "ume": "sankei",
+  "extra": [
+   "speak",
+   "studysapuri",
+   "crack10"
+  ]
  }
 }
