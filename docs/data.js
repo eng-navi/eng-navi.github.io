@@ -4920,5 +4920,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 258,
+    "text": "Small daily habits shape your health, and the same holds true for your English.",
+    "target": "the same holds true for",
+    "glossary": [
+      "daily habit：毎日の習慣",
+      "shape：〜を形づくる",
+      "hold true for A：Aにも当てはまる"
+    ],
+    "translation": "日々の小さな習慣が健康をつくる。同じことが英語にも当てはまる。",
+    "explanation": "hold true for A は「Aにも当てはまる、Aについても正しい」という意味です。\nhold はここでは「(ある状態が)続く、有効である」という意味で使われています。\nthe same holds true for A で「同じことがAにも言える」となります。",
+    "audio": "audio/q258.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
