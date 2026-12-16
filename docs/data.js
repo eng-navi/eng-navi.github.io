@@ -4958,5 +4958,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 260,
+    "category": "不定詞",
+    "question": "My pen has run out of ink. Do you have anything to write ( )?",
+    "options": [
+      "with",
+      "on"
+    ],
+    "answer": 1,
+    "translation": "ペンのインクが切れちゃった。何か書くものある?",
+    "explanation": "「〜で書く」は write with a pen のように with を使います。\n名詞を後ろから修飾する不定詞では、この前置詞が最後に残ります。\nwrite on は「(紙など)に書く」なので、インクが切れたペンの代わりにはなりません。\n\nしたがって、①with が正解。",
+    "audio": "audio/q260.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
