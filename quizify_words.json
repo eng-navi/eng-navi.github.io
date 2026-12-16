@@ -1709,27 +1709,6 @@
    "source": null
   },
   {
-   "word": "violation",
-   "no": 409,
-   "status": "投稿済み",
-   "date": "2026-12-16",
-   "source": null
-  },
-  {
-   "word": "suspend",
-   "no": 410,
-   "status": "投稿済み",
-   "date": "2026-12-16",
-   "source": null
-  },
-  {
-   "word": "transaction",
-   "no": 411,
-   "status": "投稿済み",
-   "date": "2026-12-16",
-   "source": null
-  },
-  {
    "word": "coverage",
    "no": 412,
    "status": "予定",
@@ -2150,6 +2129,27 @@
    "source": null
   },
   {
+   "word": "violation",
+   "no": 409,
+   "status": "投稿済み",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "suspend",
+   "no": 410,
+   "status": "投稿済み",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "transaction",
+   "no": 411,
+   "status": "投稿済み",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
    "word": "alliance",
    "no": 445,
    "status": "予定",
@@ -2292,6 +2292,153 @@
   {
    "word": "doom",
    "no": 465,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "precedent",
+   "no": 466,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "misleading",
+   "no": 467,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "literally",
+   "no": 468,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "patent",
+   "no": 469,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "fatigue",
+   "no": 470,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "convey",
+   "no": 471,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "intentionally",
+   "no": 472,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "indispensable",
+   "no": 473,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "aspire",
+   "no": 474,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "subsequent",
+   "no": 475,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "boast",
+   "no": 476,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "faulty",
+   "no": 477,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "facilitate",
+   "no": 478,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "collaborate",
+   "no": 479,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "accumulate",
+   "no": 480,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "commemorate",
+   "no": 481,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "inventory",
+   "no": 482,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "hospitality",
+   "no": 483,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "reinforce",
+   "no": 484,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "intervene",
+   "no": 485,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "drastic",
+   "no": 486,
    "status": "予定",
    "date": "2026-12-16",
    "source": null
@@ -3398,20 +3545,6 @@
    "source": null
   },
   {
-   "word": "reflect on A",
-   "no": 251,
-   "status": "投稿済み",
-   "date": "2026-12-16",
-   "source": null
-  },
-  {
-   "word": "adapt to A",
-   "no": 252,
-   "status": "投稿済み",
-   "date": "2026-12-16",
-   "source": null
-  },
-  {
    "word": "respond to A",
    "no": 253,
    "status": "予定",
@@ -3692,6 +3825,20 @@
    "source": null
   },
   {
+   "word": "reflect on A",
+   "no": 251,
+   "status": "投稿済み",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "adapt to A",
+   "no": 252,
+   "status": "投稿済み",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
    "word": "a colleague of mine",
    "no": 275,
    "status": "予定",
@@ -3785,6 +3932,104 @@
   {
    "word": "lose one's balance",
    "no": 288,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "pay the bill",
+   "no": 289,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "be in fashion",
+   "no": 290,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "on a daily basis",
+   "no": 291,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "aim to do",
+   "no": 292,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "put A into practice",
+   "no": 293,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "develop a strategy",
+   "no": 294,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "It is obvious that SV",
+   "no": 295,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "as a consequence",
+   "no": 296,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "a heated debate",
+   "no": 297,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "take legal action",
+   "no": 298,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "raise crops",
+   "no": 299,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "natural resources",
+   "no": 300,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "under stress",
+   "no": 301,
+   "status": "予定",
+   "date": "2026-12-16",
+   "source": null
+  },
+  {
+   "word": "at an extra cost",
+   "no": 302,
    "status": "予定",
    "date": "2026-12-16",
    "source": null

@@ -1055,6 +1055,2030 @@
    "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7a0b8f0a88f5.mp3"
   }
  ],
+ "black_349": [
+  {
+   "no": 349,
+   "word": "vacant",
+   "mean": "空いている",
+   "ja": "その部屋は今空いている。",
+   "en": "The room is vacant now.",
+   "tips": [
+    "empty より「使われていない」のニュアンス",
+    "名詞は vacancy(空き、欠員)",
+    "vacant seat で「空席」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_98476bf5f8f0.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ea8c6512a59e.mp3"
+  },
+  {
+   "no": 350,
+   "word": "concede",
+   "mean": "〜を(しぶしぶ)認める",
+   "ja": "彼は負けを認めた。",
+   "en": "He conceded defeat.",
+   "tips": [
+    "concede that SV の形もよく出る",
+    "名詞は concession(譲歩)",
+    "admit より「しぶしぶ」の感じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_fb6daf47a209.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3d9d97915ab1.mp3"
+  },
+  {
+   "no": 351,
+   "word": "reconcile",
+   "mean": "〜を和解させる、調和させる",
+   "ja": "二人はついに和解した。",
+   "en": "The two were finally reconciled.",
+   "tips": [
+    "be reconciled with A で「Aと和解する」",
+    "名詞は reconciliation",
+    "reconcile A with B で「AとBを両立させる」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2c68fd6a2a5d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a60fe4983793.mp3"
+  }
+ ],
+ "black_352": [
+  {
+   "no": 352,
+   "word": "exempt",
+   "mean": "免除された",
+   "ja": "学生は入場料を免除される。",
+   "en": "Students are exempt from the entrance fee.",
+   "tips": [
+    "be exempt from A の形で使う",
+    "名詞は exemption(免除)",
+    "tax-exempt で「非課税の」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7cfd1d194eda.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4abc2c1d114d.mp3"
+  },
+  {
+   "no": 353,
+   "word": "stroll",
+   "mean": "散歩する、ぶらつく",
+   "ja": "私たちは川沿いを散歩した。",
+   "en": "We strolled along the river.",
+   "tips": [
+    "walk より「のんびり」",
+    "名詞で take a stroll も",
+    "stroller は「ベビーカー」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f285a34ec755.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4ea397d7d420.mp3"
+  },
+  {
+   "no": 354,
+   "word": "hectic",
+   "mean": "とても忙しい、慌ただしい",
+   "ja": "今週はとても慌ただしかった。",
+   "en": "This week was really hectic.",
+   "tips": [
+    "busy より「バタバタ」の感じ",
+    "a hectic schedule でよく使う",
+    "人ではなく日・予定などに使う"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7c886e6479a7.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_17ef6735c369.mp3"
+  }
+ ],
+ "black_355": [
+  {
+   "no": 355,
+   "word": "vivid",
+   "mean": "鮮やかな、生き生きとした",
+   "ja": "その夢を鮮明に覚えている。",
+   "en": "I have a vivid memory of that dream.",
+   "tips": [
+    "色・記憶・描写に使う",
+    "副詞は vividly",
+    "a vivid imagination で「豊かな想像力」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ffdfd5ebc8b0.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ea3f28fcb52c.mp3"
+  },
+  {
+   "no": 356,
+   "word": "intact",
+   "mean": "無傷の、損なわれていない",
+   "ja": "箱は無傷で届いた。",
+   "en": "The box arrived intact.",
+   "tips": [
+    "remain intact でよく使う",
+    "in(否定)+ tact(触れる)が語源",
+    "補語として使うことが多い"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e10d698b2450.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1948b678f7eb.mp3"
+  },
+  {
+   "no": 357,
+   "word": "conform",
+   "mean": "従う、合わせる",
+   "ja": "生徒は校則に従わなければならない。",
+   "en": "Students must conform to the school rules.",
+   "tips": [
+    "conform to A の形",
+    "名詞は conformity(順応)",
+    "周りに合わせる、のニュアンス"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_661d95fff03b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_0991e3370612.mp3"
+  }
+ ],
+ "black_358": [
+  {
+   "no": 358,
+   "word": "sway",
+   "mean": "揺れる、〜を揺さぶる",
+   "ja": "木々が風に揺れた。",
+   "en": "The trees swayed in the wind.",
+   "tips": [
+    "人の意見を「動かす」の意味も",
+    "be swayed by A で「Aに左右される」",
+    "ゆっくり左右に揺れる感じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e30e77d731bc.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a250c647b753.mp3"
+  },
+  {
+   "no": 359,
+   "word": "hasty",
+   "mean": "性急な、急ぎの",
+   "ja": "性急な決断をしないで。",
+   "en": "Don't make a hasty decision.",
+   "tips": [
+    "haste(急ぎ)の形容詞",
+    "副詞は hastily",
+    "「急ぎすぎて雑」という否定的な意味が多い"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_62a7b107f6e7.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3b6fa02233a3.mp3"
+  },
+  {
+   "no": 360,
+   "word": "rotate",
+   "mean": "回転する、交代する",
+   "ja": "地球は1日に1回自転する。",
+   "en": "The earth rotates once a day.",
+   "tips": [
+    "名詞は rotation(回転、交代)",
+    "仕事を「交代でやる」の意味も",
+    "revolve は「公転する」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_71dc11347a89.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_03336ac3221c.mp3"
+  }
+ ],
+ "black_361": [
+  {
+   "no": 361,
+   "word": "decisive",
+   "mean": "決定的な、決断力のある",
+   "ja": "そのゴールが決定的だった。",
+   "en": "That goal was decisive.",
+   "tips": [
+    "decide の形容詞",
+    "人なら「決断力のある」",
+    "a decisive moment で「決定的瞬間」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8b8b76ee2e3d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c0c4c761cbdb.mp3"
+  },
+  {
+   "no": 362,
+   "word": "trivial",
+   "mean": "ささいな、取るに足らない",
+   "ja": "ささいなことで怒らないで。",
+   "en": "Don't get angry about trivial things.",
+   "tips": [
+    "名詞 trivia は「雑学、ささいなこと」",
+    "minor よりさらに軽い",
+    "反対は significant"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_79d9aacf2632.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_87989eaf3f90.mp3"
+  },
+  {
+   "no": 363,
+   "word": "detain",
+   "mean": "〜を拘束する、引き止める",
+   "ja": "警察はその男を拘束した。",
+   "en": "The police detained the man.",
+   "tips": [
+    "名詞は detention(拘留、居残り)",
+    "ニュースでよく出る",
+    "「引き止める」の意味も"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7c50ce03dfad.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f8798a7cad95.mp3"
+  }
+ ],
+ "black_364": [
+  {
+   "no": 364,
+   "word": "vicious",
+   "mean": "悪意のある、凶暴な",
+   "ja": "悪意のあるうわさが広がった。",
+   "en": "A vicious rumor spread.",
+   "tips": [
+    "a vicious circle で「悪循環」",
+    "副詞は viciously",
+    "virtuous(高潔な)と区別"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_86c3add0d540.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8d83df4aa08d.mp3"
+  },
+  {
+   "no": 365,
+   "word": "revolve",
+   "mean": "回転する、中心に展開する",
+   "ja": "彼の生活はサッカーを中心に回っている。",
+   "en": "His life revolves around soccer.",
+   "tips": [
+    "revolve around A の形でよく使う",
+    "名詞は revolution(回転、革命)",
+    "rotate は自転、revolve は公転"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b1a7a6e91221.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8a939b8194e2.mp3"
+  },
+  {
+   "no": 366,
+   "word": "summon",
+   "mean": "〜を呼び出す、召喚する",
+   "ja": "彼は校長室に呼び出された。",
+   "en": "He was summoned to the principal's office.",
+   "tips": [
+    "受け身でよく使う",
+    "summon up courage で「勇気をふりしぼる」",
+    "call より改まった語"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c59f93a196e1.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_892af361408b.mp3"
+  }
+ ],
+ "black_367": [
+  {
+   "no": 367,
+   "word": "corrupt",
+   "mean": "腐敗した、不正な",
+   "ja": "その政治家は腐敗していた。",
+   "en": "The politician was corrupt.",
+   "tips": [
+    "名詞は corruption(汚職)",
+    "動詞で「堕落させる」の意味も",
+    "データが「壊れた」にも使う"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2a4523a8bdab.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4116ea35ce3a.mp3"
+  },
+  {
+   "no": 368,
+   "word": "stale",
+   "mean": "古くなった、新鮮でない",
+   "ja": "このパンは古くなっている。",
+   "en": "This bread is stale.",
+   "tips": [
+    "パン・空気・考えなどに使う",
+    "反対は fresh",
+    "stale joke で「陳腐な冗談」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4c1e9425572a.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_89e01eff278c.mp3"
+  },
+  {
+   "no": 369,
+   "word": "proclaim",
+   "mean": "〜を宣言する",
+   "ja": "その国は独立を宣言した。",
+   "en": "The country proclaimed its independence.",
+   "tips": [
+    "declare とほぼ同じ",
+    "名詞は proclamation",
+    "pro(前に)+ claim(叫ぶ)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5497f503d301.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e6c97e229fa4.mp3"
+  }
+ ],
+ "black_370": [
+  {
+   "no": 370,
+   "word": "cherish",
+   "mean": "〜を大切にする",
+   "ja": "私はその思い出を大切にしている。",
+   "en": "I cherish that memory.",
+   "tips": [
+    "思い出・関係など形のないものに使う",
+    "value より感情がこもる",
+    "cherished は「大切な」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_dc88ff1bf9f0.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_bd00ec80701e.mp3"
+  },
+  {
+   "no": 371,
+   "word": "fictitious",
+   "mean": "架空の、偽りの",
+   "ja": "その話の人物は架空だ。",
+   "en": "The characters in the story are fictitious.",
+   "tips": [
+    "fiction(作り話)の形容詞",
+    "偽名なら a fictitious name",
+    "fictional もほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a14fa0048e23.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5e8d069bae7c.mp3"
+  },
+  {
+   "no": 372,
+   "word": "rash",
+   "mean": "軽率な、性急な",
+   "ja": "それは軽率な決断だった。",
+   "en": "It was a rash decision.",
+   "tips": [
+    "hasty より「無謀」の感じ",
+    "名詞で「発疹」の意味も",
+    "副詞は rashly"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_37c41d4bf992.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d70ea46cf5cf.mp3"
+  }
+ ],
+ "black_373": [
+  {
+   "no": 373,
+   "word": "serene",
+   "mean": "穏やかな、静かな",
+   "ja": "湖はとても穏やかだった。",
+   "en": "The lake was very serene.",
+   "tips": [
+    "calm より落ち着いた上品な語",
+    "名詞は serenity",
+    "表情にも使う"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9fa6e02aa3b8.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_939997891d7b.mp3"
+  },
+  {
+   "no": 374,
+   "word": "ransom",
+   "mean": "身代金",
+   "ja": "犯人は身代金を要求した。",
+   "en": "The kidnappers demanded a ransom.",
+   "tips": [
+    "ニュースで出る語",
+    "ransomware は身代金要求型ウイルス",
+    "pay a ransom で「身代金を払う」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_777d4fce1257.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_80fa94f220c0.mp3"
+  },
+  {
+   "no": 375,
+   "word": "witty",
+   "mean": "機知に富んだ",
+   "ja": "彼女は機知に富んだ話し手だ。",
+   "en": "She is a witty speaker.",
+   "tips": [
+    "名詞 wit(機知)",
+    "funny より知的なおかしさ",
+    "a witty remark で「気のきいた一言」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7a880e39ee8c.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c7986f10c16e.mp3"
+  }
+ ],
+ "black_376": [
+  {
+   "no": 376,
+   "word": "thaw",
+   "mean": "解ける、〜を解凍する",
+   "ja": "春になると雪が解ける。",
+   "en": "The snow thaws in spring.",
+   "tips": [
+    "反対は freeze",
+    "冷凍食品の「解凍」にも",
+    "関係が「打ち解ける」の意味も"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4c77d6fbade3.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_393c1eebd5d0.mp3"
+  },
+  {
+   "no": 377,
+   "word": "obstacle",
+   "mean": "障害、じゃま",
+   "ja": "言葉の壁は大きな障害ではない。",
+   "en": "The language barrier is not a big obstacle.",
+   "tips": [
+    "an obstacle to A で「Aへの障害」",
+    "obstacle course で「障害物コース」",
+    "barrier・hurdle も近い"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3022b6f94ef6.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_535f2bb19ae8.mp3"
+  },
+  {
+   "no": 378,
+   "word": "impractical",
+   "mean": "非実用的な",
+   "ja": "その計画は非実用的だ。",
+   "en": "The plan is impractical.",
+   "tips": [
+    "反対は practical(実用的な)",
+    "im(否定)+ practical",
+    "unrealistic にも近い"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b5a286499950.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1450700337fd.mp3"
+  }
+ ],
+ "black_379": [
+  {
+   "no": 379,
+   "word": "mainstream",
+   "mean": "主流、主流の",
+   "ja": "そのバンドは主流の音楽とは違う。",
+   "en": "The band is different from mainstream music.",
+   "tips": [
+    "形容詞としてもよく使う",
+    "go mainstream で「主流になる」",
+    "stream(流れ)の中心というイメージ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1515d0fa2ac0.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_15a1a1476a44.mp3"
+  },
+  {
+   "no": 380,
+   "word": "accommodate",
+   "mean": "〜を収容する、〜に対応する",
+   "ja": "そのホールは500人を収容できる。",
+   "en": "The hall can accommodate 500 people.",
+   "tips": [
+    "名詞 accommodation は「宿泊施設」",
+    "要望に「応じる」の意味も",
+    "c と m が2つずつ(つづり注意)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5cde4d63f98f.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f1145e2a3a87.mp3"
+  },
+  {
+   "no": 381,
+   "word": "expertise",
+   "mean": "専門知識、専門技術",
+   "ja": "彼女の専門知識がチームを助けた。",
+   "en": "Her expertise helped the team.",
+   "tips": [
+    "expert(専門家)の名詞",
+    "数えられない名詞",
+    "have expertise in A で「Aに精通している」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_02363a31c6f8.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9831cff08493.mp3"
+  }
+ ],
+ "black_382": [
+  {
+   "no": 382,
+   "word": "erupt",
+   "mean": "噴火する、急に起こる",
+   "ja": "その火山は100年ぶりに噴火した。",
+   "en": "The volcano erupted for the first time in 100 years.",
+   "tips": [
+    "名詞は eruption(噴火)",
+    "暴動や怒りが「突然起こる」にも",
+    "e(外へ)+ rupt(破る)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d294ca3780e5.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5fa46b78fe0a.mp3"
+  },
+  {
+   "no": 383,
+   "word": "classify",
+   "mean": "〜を分類する",
+   "ja": "本はテーマごとに分類されている。",
+   "en": "The books are classified by subject.",
+   "tips": [
+    "class(種類)+ ify(〜にする)",
+    "名詞は classification",
+    "classified は「機密の」の意味も"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_89091c480c55.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e82d96b3c1ff.mp3"
+  },
+  {
+   "no": 384,
+   "word": "fundamental",
+   "mean": "根本的な、基本的な",
+   "ja": "その計画には根本的な問題がある。",
+   "en": "The plan has a fundamental problem.",
+   "tips": [
+    "basic より重い言い方",
+    "fundamentals は「基礎」",
+    "副詞 fundamentally は「根本的に」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d00ababeb89b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8e4660cf377c.mp3"
+  }
+ ],
+ "black_385": [
+  {
+   "no": 385,
+   "word": "venue",
+   "mean": "会場、開催地",
+   "ja": "会場は駅のすぐ近くだ。",
+   "en": "The venue is right next to the station.",
+   "tips": [
+    "TOEIC・ニュースで頻出",
+    "コンサートや試合の「会場」",
+    "place より具体的"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f50099289cae.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_37cd40d00333.mp3"
+  },
+  {
+   "no": 386,
+   "word": "optional",
+   "mean": "任意の、選択できる",
+   "ja": "このクラスへの参加は任意です。",
+   "en": "Attending this class is optional.",
+   "tips": [
+    "反対は compulsory / required",
+    "option(選択)の形容詞",
+    "車の「オプション装備」と同じ発想"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_224cc4839c26.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f0e74fd49271.mp3"
+  },
+  {
+   "no": 387,
+   "word": "leak",
+   "mean": "漏れる、〜を漏らす",
+   "ja": "屋根から雨が漏れている。",
+   "en": "Rain is leaking through the roof.",
+   "tips": [
+    "情報を「漏らす」の意味も",
+    "名詞で「漏れ」",
+    "a data leak で「情報漏えい」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ee9bfa05ecad.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d26788e3531b.mp3"
+  }
+ ],
+ "black_388": [
+  {
+   "no": 388,
+   "word": "considerate",
+   "mean": "思いやりのある",
+   "ja": "彼はいつも周りに思いやりがある。",
+   "en": "He is always considerate of others.",
+   "tips": [
+    "considerable(かなりの)と区別",
+    "be considerate of A の形",
+    "consider(よく考える)から"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1e605722e888.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b507a89de112.mp3"
+  },
+  {
+   "no": 389,
+   "word": "outweigh",
+   "mean": "〜より重要である、〜を上回る",
+   "ja": "利点が欠点を上回る。",
+   "en": "The benefits outweigh the drawbacks.",
+   "tips": [
+    "out(〜より)+ weigh(重さがある)",
+    "比べる文でよく出る",
+    "英作文で使える語"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_cbbdf00d79a8.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9d638fe71d5d.mp3"
+  },
+  {
+   "no": 390,
+   "word": "withdraw",
+   "mean": "〜を引き出す、撤退する",
+   "ja": "彼はATMでお金を引き出した。",
+   "en": "He withdrew money from the ATM.",
+   "tips": [
+    "活用は withdraw-withdrew-withdrawn",
+    "名詞は withdrawal",
+    "軍が「撤退する」にも"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f96b894b7783.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9900f0818002.mp3"
+  }
+ ],
+ "black_391": [
+  {
+   "no": 391,
+   "word": "compensate",
+   "mean": "補償する、埋め合わせる",
+   "ja": "会社は客の損失を補償した。",
+   "en": "The company compensated for the customer's loss.",
+   "tips": [
+    "compensate for A の形が多い",
+    "名詞は compensation(補償金)",
+    "make up for とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2e446740566a.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_019e50c98003.mp3"
+  },
+  {
+   "no": 392,
+   "word": "urgency",
+   "mean": "緊急性",
+   "ja": "彼はその問題の緊急性に気づいた。",
+   "en": "He realized the urgency of the problem.",
+   "tips": [
+    "形容詞は urgent(緊急の)",
+    "a sense of urgency で「危機感」",
+    "emergency は「緊急事態」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_0c44e9386d55.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_19de97ed3ce3.mp3"
+  },
+  {
+   "no": 393,
+   "word": "ethical",
+   "mean": "倫理的な、道徳的な",
+   "ja": "それは倫理的な問題だ。",
+   "en": "That is an ethical question.",
+   "tips": [
+    "名詞は ethics(倫理)",
+    "反対は unethical",
+    "moral とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_bee7267bb4e0.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_baca7a76119a.mp3"
+  }
+ ],
+ "black_394": [
+  {
+   "no": 394,
+   "word": "consensus",
+   "mean": "合意、一致した意見",
+   "ja": "私たちはまだ合意に達していない。",
+   "en": "We haven't reached a consensus yet.",
+   "tips": [
+    "reach a consensus で「合意に達する」",
+    "general consensus は重複だがよく使う",
+    "agreement よりかたい"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a69d7b696ab7.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a9fd2c0a6a3e.mp3"
+  },
+  {
+   "no": 395,
+   "word": "sentimental",
+   "mean": "感傷的な、情にもろい",
+   "ja": "この写真を見ると感傷的になる。",
+   "en": "This photo makes me sentimental.",
+   "tips": [
+    "sentiment(感情)の形容詞",
+    "sentimental value で「思い出の価値」",
+    "少し否定的な意味のことも"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b22038c698f9.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_957ae4c5bb64.mp3"
+  },
+  {
+   "no": 396,
+   "word": "apparent",
+   "mean": "明らかな、見かけの",
+   "ja": "彼が疲れているのは明らかだった。",
+   "en": "It was apparent that he was tired.",
+   "tips": [
+    "It is apparent that SV の形",
+    "副詞 apparently は「どうやら」",
+    "「見かけの」の意味もある"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a36d4bf2e907.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_bc6f5dfc93f2.mp3"
+  }
+ ],
+ "black_397": [
+  {
+   "no": 397,
+   "word": "trigger",
+   "mean": "〜を引き起こす、きっかけ",
+   "ja": "その一言が口論を引き起こした。",
+   "en": "That comment triggered an argument.",
+   "tips": [
+    "名詞で「引き金、きっかけ」",
+    "cause より「きっかけ」の感じ",
+    "アレルギーの「原因」にも"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d3b47a3ba87c.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_45588f81698f.mp3"
+  },
+  {
+   "no": 398,
+   "word": "deficit",
+   "mean": "赤字、不足",
+   "ja": "その国は大きな財政赤字を抱えている。",
+   "en": "The country has a large budget deficit.",
+   "tips": [
+    "反対は surplus(黒字)",
+    "a trade deficit で「貿易赤字」",
+    "shortage は「不足」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_0270d8618f1a.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d765afa51f0b.mp3"
+  },
+  {
+   "no": 399,
+   "word": "verify",
+   "mean": "〜を確かめる、立証する",
+   "ja": "情報を確かめてから投稿しよう。",
+   "en": "Verify the information before posting it.",
+   "tips": [
+    "名詞は verification",
+    "confirm とほぼ同じ",
+    "ver(真実)+ ify(〜にする)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_827b8f232a14.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b02cb884f91c.mp3"
+  }
+ ],
+ "black_400": [
+  {
+   "no": 400,
+   "word": "frustrated",
+   "mean": "いらいらした、不満な",
+   "ja": "彼は遅い電車にいらいらしていた。",
+   "en": "He was frustrated with the slow train.",
+   "tips": [
+    "be frustrated with A の形",
+    "名詞 frustration は「欲求不満」",
+    "frustrating は「(物事が)いらいらさせる」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f76c293f8b4d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6ace3072d707.mp3"
+  },
+  {
+   "no": 401,
+   "word": "underrate",
+   "mean": "〜を過小評価する",
+   "ja": "その選手は過小評価されている。",
+   "en": "The player is underrated.",
+   "tips": [
+    "反対は overrate",
+    "under(下に)+ rate(評価する)",
+    "underestimate とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ec84a3beb882.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b79cf71f68f0.mp3"
+  },
+  {
+   "no": 402,
+   "word": "merge",
+   "mean": "合併する、〜を合併させる",
+   "ja": "2つの会社が来年合併する。",
+   "en": "The two companies will merge next year.",
+   "tips": [
+    "merge with A で「Aと合併する」",
+    "名詞は merger(合併)",
+    "道路が「合流する」にも"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_522687f29063.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_bf40e3796f45.mp3"
+  }
+ ],
+ "black_403": [
+  {
+   "no": 403,
+   "word": "distract",
+   "mean": "〜の気をそらす",
+   "ja": "スマホは勉強の気をそらす。",
+   "en": "Smartphones distract students from studying.",
+   "tips": [
+    "distract A from B の形",
+    "名詞 distraction は「気を散らすもの」",
+    "反対の発想は focus / concentrate"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6c2c5ad42fe9.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_374e12c5ce17.mp3"
+  },
+  {
+   "no": 404,
+   "word": "browse",
+   "mean": "閲覧する、ぶらぶら見る",
+   "ja": "彼女は寝る前にネットを見る。",
+   "en": "She browses the Internet before bed.",
+   "tips": [
+    "browser(ブラウザ)の元の動詞",
+    "店で「商品を見て回る」にも",
+    "I'm just browsing.(見ているだけです)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_cc284f71988e.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_59226b6a1fe5.mp3"
+  },
+  {
+   "no": 405,
+   "word": "circulation",
+   "mean": "流通、循環",
+   "ja": "その硬貨はもう流通していない。",
+   "en": "The coin is no longer in circulation.",
+   "tips": [
+    "in circulation で「流通して」",
+    "血液の「循環」にも",
+    "動詞は circulate"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_03c60badaefb.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3e46093c4249.mp3"
+  }
+ ],
+ "black_406": [
+  {
+   "no": 406,
+   "word": "admission",
+   "mean": "入場料、入場、入学",
+   "ja": "入場料は大人1000円です。",
+   "en": "Admission is 1,000 yen for adults.",
+   "tips": [
+    "admission fee で「入場料」",
+    "動詞は admit(入れる、認める)",
+    "大学の「入学」にも"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_75afb663bb06.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3bfd585b13ce.mp3"
+  },
+  {
+   "no": 407,
+   "word": "digestion",
+   "mean": "消化",
+   "ja": "ショウガは消化を助ける。",
+   "en": "Ginger helps digestion.",
+   "tips": [
+    "動詞は digest",
+    "形容詞は digestive",
+    "情報を「理解する」意味も"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5533eea4f44d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_01b9a60885d3.mp3"
+  },
+  {
+   "no": 408,
+   "word": "alteration",
+   "mean": "変更、手直し",
+   "ja": "計画に少し変更があった。",
+   "en": "There was a slight alteration to the plan.",
+   "tips": [
+    "動詞は alter(変える)",
+    "服の「お直し」にも",
+    "change よりかたい語"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_fccb497f41a5.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_db067ac96be4.mp3"
+  }
+ ],
+ "black_409": [
+  {
+   "no": 409,
+   "word": "violation",
+   "mean": "違反",
+   "ja": "それは交通違反だ。",
+   "en": "That is a traffic violation.",
+   "tips": [
+    "動詞は violate(違反する)",
+    "a violation of A で「Aの違反」",
+    "human rights violations で「人権侵害」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_49cc45083da6.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ac5411baf1eb.mp3"
+  },
+  {
+   "no": 410,
+   "word": "suspend",
+   "mean": "〜を一時停止する、停学にする",
+   "ja": "大雪で運行が一時停止された。",
+   "en": "The service was suspended due to heavy snow.",
+   "tips": [
+    "名詞は suspension",
+    "学校の「停学」にも",
+    "sus(下に)+ pend(つるす)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e92daf22c494.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f249a120030b.mp3"
+  },
+  {
+   "no": 411,
+   "word": "transaction",
+   "mean": "取引",
+   "ja": "すべての取引はオンラインで行われる。",
+   "en": "All transactions are made online.",
+   "tips": [
+    "動詞は transact",
+    "銀行や店での「取引、売買」",
+    "deal より事務的な語"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_68a5b72cc95b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6c7d8a9e89e2.mp3"
+  }
+ ],
+ "black_412": [
+  {
+   "no": 412,
+   "word": "coverage",
+   "mean": "報道、補償の範囲",
+   "ja": "その事件は大きく報道された。",
+   "en": "The incident received wide coverage.",
+   "tips": [
+    "media coverage で「メディアの報道」",
+    "保険の「補償範囲」にも",
+    "動詞 cover(報道する)の名詞"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b6ae8aa07f48.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_53dfbe8dd7ba.mp3"
+  },
+  {
+   "no": 413,
+   "word": "incentive",
+   "mean": "動機づけ、奨励金",
+   "ja": "ボーナスはやる気につながる。",
+   "en": "A bonus is a good incentive to work hard.",
+   "tips": [
+    "an incentive to do の形",
+    "「ごほうび、奨励金」の意味も",
+    "motivation に近い"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b7cca3a890b8.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6f65849656be.mp3"
+  },
+  {
+   "no": 414,
+   "word": "diagnose",
+   "mean": "〜を診断する",
+   "ja": "彼はインフルエンザと診断された。",
+   "en": "He was diagnosed with the flu.",
+   "tips": [
+    "be diagnosed with A の形",
+    "名詞は diagnosis",
+    "機械の故障の「診断」にも"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_41a37b0c2e6a.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_09eb3bfe5501.mp3"
+  }
+ ],
+ "black_415": [
+  {
+   "no": 415,
+   "word": "hesitant",
+   "mean": "ためらって、気が進まない",
+   "ja": "彼女は質問するのをためらった。",
+   "en": "She was hesitant to ask a question.",
+   "tips": [
+    "be hesitant to do の形",
+    "動詞は hesitate",
+    "reluctant とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8505bfa10840.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ccbc820ddf71.mp3"
+  },
+  {
+   "no": 416,
+   "word": "downturn",
+   "mean": "景気の悪化、下降",
+   "ja": "景気の悪化で売上が落ちた。",
+   "en": "Sales fell because of the economic downturn.",
+   "tips": [
+    "an economic downturn の形が多い",
+    "反対は upturn",
+    "recession(不況)に近い"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_dcdd9751424c.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ed418c273415.mp3"
+  },
+  {
+   "no": 417,
+   "word": "evacuate",
+   "mean": "〜を避難させる、避難する",
+   "ja": "住民は全員避難した。",
+   "en": "All the residents were evacuated.",
+   "tips": [
+    "名詞は evacuation(避難)",
+    "an evacuation drill で「避難訓練」",
+    "e(外へ)+ vacuate(からにする)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e23e3dd41ebb.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5999cfe0d008.mp3"
+  }
+ ],
+ "black_418": [
+  {
+   "no": 418,
+   "word": "assert",
+   "mean": "〜と主張する、断言する",
+   "ja": "彼は自分は無実だと主張した。",
+   "en": "He asserted that he was innocent.",
+   "tips": [
+    "assert that SV の形",
+    "名詞 assertion は「主張」",
+    "claim より自信のある言い方"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_09703228a55b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_88accf9d0703.mp3"
+  },
+  {
+   "no": 419,
+   "word": "hygiene",
+   "mean": "衛生",
+   "ja": "手洗いは衛生の基本だ。",
+   "en": "Washing your hands is basic hygiene.",
+   "tips": [
+    "形容詞は hygienic",
+    "oral hygiene で「口の衛生」",
+    "つづりと発音(ハイジーン)に注意"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f69ade2b83f3.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c8b96e0a5db9.mp3"
+  },
+  {
+   "no": 420,
+   "word": "breakthrough",
+   "mean": "大発見、突破口",
+   "ja": "研究者たちは大発見をした。",
+   "en": "The researchers made a breakthrough.",
+   "tips": [
+    "make a breakthrough の形",
+    "break through(突破する)から",
+    "交渉の「打開」にも"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5d6b634ee3b5.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b1de5483a0b8.mp3"
+  }
+ ],
+ "black_421": [
+  {
+   "no": 421,
+   "word": "tackle",
+   "mean": "(問題に)取り組む",
+   "ja": "私たちはごみの問題に取り組んでいる。",
+   "en": "We are tackling the problem of waste.",
+   "tips": [
+    "tackle a problem の形",
+    "deal with より積極的な響き",
+    "ラグビーの「タックル」も同じ語"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_bfeaec536bb9.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_47d0e6a47947.mp3"
+  },
+  {
+   "no": 422,
+   "word": "integrate",
+   "mean": "統合する、溶けこませる",
+   "ja": "2つの部署は1つに統合された。",
+   "en": "The two departments were integrated into one.",
+   "tips": [
+    "integrate A into B の形",
+    "名詞 integration は「統合」",
+    "社会に「溶けこむ」の意味にも"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2f23416ffde5.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_99283763c604.mp3"
+  },
+  {
+   "no": 423,
+   "word": "exceptional",
+   "mean": "並外れた、例外的な",
+   "ja": "彼女は並外れた記憶力を持っている。",
+   "en": "She has an exceptional memory.",
+   "tips": [
+    "名詞 exception は「例外」",
+    "with the exception of A で「Aを除いて」",
+    "excellent より「めったにない」感じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_372ce06b5221.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e716989ec3c4.mp3"
+  }
+ ],
+ "black_424": [
+  {
+   "no": 424,
+   "word": "epidemic",
+   "mean": "(伝染病の)流行",
+   "ja": "インフルエンザの流行で学校が休みになった。",
+   "en": "The schools were closed because of a flu epidemic.",
+   "tips": [
+    "an epidemic of A で「Aのまん延」(比喩にも)",
+    "pandemic は世界規模の流行",
+    "形容詞として epidemic disease とも"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e8f2f2ce51c7.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_404a86451bc0.mp3"
+  },
+  {
+   "no": 425,
+   "word": "accusation",
+   "mean": "非難、告発",
+   "ja": "彼はその非難を否定した。",
+   "en": "He denied the accusation.",
+   "tips": [
+    "動詞 accuse A of B は「AをBで責める」",
+    "make an accusation against A の形",
+    "false accusation で「ぬれぎぬ」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3050eb34abe1.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b00c48bbe38e.mp3"
+  },
+  {
+   "no": 426,
+   "word": "spoil",
+   "mean": "台無しにする、甘やかす",
+   "ja": "雨がピクニックを台無しにした。",
+   "en": "The rain spoiled our picnic.",
+   "tips": [
+    "子どもを「甘やかす」の意味も",
+    "食べ物が「傷む」(自動詞)にも",
+    "a spoiled child で「甘やかされた子」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6c6f777b27b7.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4e49c9f149cd.mp3"
+  }
+ ],
+ "black_427": [
+  {
+   "no": 427,
+   "word": "consultation",
+   "mean": "相談、診察",
+   "ja": "弁護士との相談の予約をとった。",
+   "en": "I made an appointment for a consultation with a lawyer.",
+   "tips": [
+    "動詞 consult A は「Aに相談する」",
+    "in consultation with A で「Aと相談して」",
+    "病院の「診察」の意味でも出る"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_053c30dd1949.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b17be31b2351.mp3"
+  },
+  {
+   "no": 428,
+   "word": "immigrate",
+   "mean": "(他国から)移住する",
+   "ja": "彼の家族は10年前にカナダへ移住した。",
+   "en": "His family immigrated to Canada ten years ago.",
+   "tips": [
+    "immigrate to A(入ってくる側から見る)",
+    "emigrate from A は「出ていく」側",
+    "名詞 immigration は「移民・入国管理」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b4d8d08f56cc.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e49360e3a273.mp3"
+  },
+  {
+   "no": 429,
+   "word": "exhaust",
+   "mean": "疲れ果てさせる、使い果たす",
+   "ja": "長い会議で私は疲れ果てた。",
+   "en": "The long meeting exhausted me.",
+   "tips": [
+    "be exhausted で「疲れ果てている」",
+    "資源などを「使い果たす」の意味も",
+    "車の「排気ガス」は exhaust fumes"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_aa217f57d776.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4ca2fcffea49.mp3"
+  }
+ ],
+ "black_430": [
+  {
+   "no": 430,
+   "word": "upbringing",
+   "mean": "育ち、しつけ",
+   "ja": "彼女の礼儀正しさは育ちのおかげだ。",
+   "en": "Her good manners come from her upbringing.",
+   "tips": [
+    "bring up(育てる)から",
+    "a strict upbringing で「厳しいしつけ」",
+    "ふつう数えない名詞として使う"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b837f2e1edde.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3248b6dce46e.mp3"
+  },
+  {
+   "no": 431,
+   "word": "neglect",
+   "mean": "怠る、放っておく",
+   "ja": "彼は庭をほったらかしにした。",
+   "en": "He neglected his garden.",
+   "tips": [
+    "neglect to do で「〜するのを怠る」",
+    "名詞も同じ形 neglect(怠慢)",
+    "形容詞 negligent は「不注意な」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_38feb107dd04.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8c5c41d8ad87.mp3"
+  },
+  {
+   "no": 432,
+   "word": "prescribe",
+   "mean": "処方する",
+   "ja": "医者は私に薬を処方した。",
+   "en": "The doctor prescribed some medicine for me.",
+   "tips": [
+    "名詞 prescription は「処方箋」",
+    "prescribe A for B の形",
+    "「規定する」の意味もある"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3faf8c049c0c.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9936d3e6f9d2.mp3"
+  }
+ ],
+ "black_433": [
+  {
+   "no": 433,
+   "word": "informative",
+   "mean": "ためになる、有益な",
+   "ja": "その講演はとてもためになった。",
+   "en": "The lecture was very informative.",
+   "tips": [
+    "動詞 inform(知らせる)から",
+    "useful より「知識が増える」感じ",
+    "informal(くだけた)と見まちがえない"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_dc6a54c49aa9.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_fc8ca7fb2035.mp3"
+  },
+  {
+   "no": 434,
+   "word": "unearth",
+   "mean": "掘り出す、明るみに出す",
+   "ja": "作業員が古いつぼを掘り出した。",
+   "en": "The workers unearthed an old pot.",
+   "tips": [
+    "un + earth(土から出す)",
+    "秘密を「明るみに出す」にも",
+    "dig up とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_74efce81dd0e.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6765e7e2b241.mp3"
+  },
+  {
+   "no": 435,
+   "word": "prospect",
+   "mean": "見込み、展望",
+   "ja": "明日は雨の見込みはほとんどない。",
+   "en": "There is little prospect of rain tomorrow.",
+   "tips": [
+    "prospect of A / prospect that SV の形",
+    "複数形 prospects で「将来性」",
+    "形容詞 prospective は「将来の・見込みのある」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_05e8807567aa.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9c28aa4c091a.mp3"
+  }
+ ],
+ "black_436": [
+  {
+   "no": 436,
+   "word": "stem",
+   "mean": "(〜から)生じる",
+   "ja": "その問題は誤解から生じている。",
+   "en": "The problem stems from a misunderstanding.",
+   "tips": [
+    "stem from A の形で覚える",
+    "名詞は植物の「茎」",
+    "result from とほぼ同じ意味"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5fdfacc9ef50.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_85e0cac58292.mp3"
+  },
+  {
+   "no": 437,
+   "word": "obligation",
+   "mean": "義務",
+   "ja": "あなたには参加する義務はない。",
+   "en": "You are under no obligation to attend.",
+   "tips": [
+    "be under an obligation to do の形",
+    "動詞 oblige は「義務を負わせる」",
+    "形容詞 obligatory は「義務的な」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ce12c68cebaf.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c9e06d69a05a.mp3"
+  },
+  {
+   "no": 438,
+   "word": "divert",
+   "mean": "迂回させる、(注意を)そらす",
+   "ja": "事故のため、車の流れは迂回させられた。",
+   "en": "Traffic was diverted because of the accident.",
+   "tips": [
+    "divert A from B で「AをBからそらす」",
+    "注意を「そらす」にも使う",
+    "名詞 diversion は「迂回路・気晴らし」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_28cd70e4d0ef.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d519430a4d6d.mp3"
+  }
+ ],
+ "black_439": [
+  {
+   "no": 439,
+   "word": "sustain",
+   "mean": "維持する、支える",
+   "ja": "その会社は成長を維持するのに苦労している。",
+   "en": "The company is having trouble sustaining its growth.",
+   "tips": [
+    "形容詞 sustainable は「持続可能な」",
+    "SDGs の S は sustainable",
+    "けがを「負う」の意味も(sustain an injury)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7eeb247e9ebd.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a1b53b6cb5d8.mp3"
+  },
+  {
+   "no": 440,
+   "word": "residential",
+   "mean": "住宅の、居住の",
+   "ja": "このあたりは静かな住宅地だ。",
+   "en": "This is a quiet residential area.",
+   "tips": [
+    "residential area で「住宅地」",
+    "名詞 resident は「住民」",
+    "residence は「住まい・居住」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e8a49915f98f.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a54123082d4c.mp3"
+  },
+  {
+   "no": 441,
+   "word": "reign",
+   "mean": "治世、統治する",
+   "ja": "その王の治世は40年続いた。",
+   "en": "The king's reign lasted forty years.",
+   "tips": [
+    "動詞としても使う(reign over A)",
+    "rain・rein と同じ発音(レイン)",
+    "g は読まない"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_95d432b4afb2.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_03768775793f.mp3"
+  }
+ ],
+ "black_442": [
+  {
+   "no": 442,
+   "word": "dilemma",
+   "mean": "板ばさみ、ジレンマ",
+   "ja": "私は仕事と家族の板ばさみになった。",
+   "en": "I faced a dilemma between work and family.",
+   "tips": [
+    "face a dilemma の形",
+    "be in a dilemma で「板ばさみの状態」",
+    "di(2つ)の選択肢のどちらもつらい"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5f71f550d77b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8e7c13e242f1.mp3"
+  },
+  {
+   "no": 443,
+   "word": "overstate",
+   "mean": "大げさに言う",
+   "ja": "彼はいつも自分の手柄を大げさに言う。",
+   "en": "He always overstates his achievements.",
+   "tips": [
+    "反対は understate(控えめに言う)",
+    "exaggerate とほぼ同じ",
+    "It is hard to overstate A で「Aはいくら強調してもしきれない」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e520338e5305.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_0580f8a29c79.mp3"
+  },
+  {
+   "no": 444,
+   "word": "irritate",
+   "mean": "いらいらさせる",
+   "ja": "彼の大きな声は私をいらいらさせる。",
+   "en": "His loud voice irritates me.",
+   "tips": [
+    "be irritated by A で「Aにいらいらする」",
+    "肌を「ひりひりさせる」の意味も",
+    "annoy とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_18e86cc5c548.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_55d73ad5f336.mp3"
+  }
+ ],
+ "black_445": [
+  {
+   "no": 445,
+   "word": "alliance",
+   "mean": "同盟、提携",
+   "ja": "その2社は提携を結んだ。",
+   "en": "The two companies formed an alliance.",
+   "tips": [
+    "form an alliance で「同盟・提携を結ぶ」",
+    "名詞 ally は「味方・同盟国」",
+    "in alliance with A で「Aと協力して」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_09640b49f01f.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_53968193f2f8.mp3"
+  },
+  {
+   "no": 446,
+   "word": "compliment",
+   "mean": "ほめ言葉",
+   "ja": "彼女のほめ言葉で、最高の一日になった。",
+   "en": "Her compliment made my day.",
+   "tips": [
+    "pay A a compliment で「Aをほめる」",
+    "complement(補うもの)とつづりが1字ちがい",
+    "形容詞 complimentary は「無料の」の意味も(TOEIC 頻出)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_00a8dd937d43.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_00c42a57cb5b.mp3"
+  },
+  {
+   "no": 447,
+   "word": "narrowly",
+   "mean": "かろうじて、危うく",
+   "ja": "私はかろうじて事故を避けた。",
+   "en": "I narrowly avoided an accident.",
+   "tips": [
+    "narrowly escape / miss の形が多い",
+    "形容詞 narrow は「せまい・きわどい」",
+    "a narrow escape で「危機一髪」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_36898bc75992.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ddc146d59c1a.mp3"
+  }
+ ],
+ "black_448": [
+  {
+   "no": 448,
+   "word": "disrupt",
+   "mean": "混乱させる、中断させる",
+   "ja": "大雪が電車の運行を乱した。",
+   "en": "Heavy snow disrupted train services.",
+   "tips": [
+    "disrupt services / traffic の形でニュースによく出る",
+    "名詞 disruption は「混乱・中断」",
+    "形容詞 disruptive は「破壊的な・迷惑な」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f81283b54766.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ca494b392060.mp3"
+  },
+  {
+   "no": 449,
+   "word": "prosper",
+   "mean": "繁栄する",
+   "ja": "その町は観光のおかげで栄えた。",
+   "en": "The town prospered thanks to tourism.",
+   "tips": [
+    "名詞 prosperity は「繁栄」",
+    "形容詞 prosperous は「繁栄している」",
+    "thrive / flourish とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_52ebd9328ad3.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_0aa44446e5ed.mp3"
+  },
+  {
+   "no": 450,
+   "word": "irrational",
+   "mean": "理不尽な、不合理な",
+   "ja": "彼の理不尽な要求に、みんなが困った。",
+   "en": "Everyone was troubled by his irrational demands.",
+   "tips": [
+    "反対は rational(理にかなった)",
+    "ir- は否定(irregular・irrelevant も)",
+    "an irrational fear で「根拠のない恐怖」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1da60150cc0e.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_bb4ca4e56ba6.mp3"
+  }
+ ],
+ "black_451": [
+  {
+   "no": 451,
+   "word": "devastate",
+   "mean": "壊滅させる、打ちのめす",
+   "ja": "台風がその村を壊滅させた。",
+   "en": "The typhoon devastated the village.",
+   "tips": [
+    "受け身 be devastated で「ひどく落ちこむ」",
+    "形容詞 devastating は「壊滅的な」",
+    "destroy より被害が大きいイメージ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5697b7a94c43.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ae0d057685d9.mp3"
+  },
+  {
+   "no": 452,
+   "word": "virtually",
+   "mean": "事実上、ほとんど",
+   "ja": "その仕事は事実上終わっている。",
+   "en": "The work is virtually finished.",
+   "tips": [
+    "almost とほぼ同じ意味",
+    "virtual reality の virtual は「仮想の」",
+    "virtually impossible で「ほとんど不可能」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_fcfcb2ed684f.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f774e0c508ff.mp3"
+  },
+  {
+   "no": 453,
+   "word": "mobility",
+   "mean": "移動のしやすさ、流動性",
+   "ja": "この車いすは、お年寄りの移動のしやすさを高める。",
+   "en": "This wheelchair improves mobility for older people.",
+   "tips": [
+    "形容詞 mobile は「動きやすい・移動式の」",
+    "social mobility で「社会的な流動性」",
+    "動詞 mobilize は「動員する」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2af2709ecf45.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_607ff1dc8a8e.mp3"
+  }
+ ],
+ "black_454": [
+  {
+   "no": 454,
+   "word": "modify",
+   "mean": "修正する、変更する",
+   "ja": "私たちは計画を少し修正した。",
+   "en": "We modified the plan slightly.",
+   "tips": [
+    "change より「部分的に手を加える」",
+    "名詞 modification は「修正」",
+    "genetically modified で「遺伝子組み換えの」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f534e908d2d5.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2b50c45b74f9.mp3"
+  },
+  {
+   "no": 455,
+   "word": "quota",
+   "mean": "割り当て、ノルマ",
+   "ja": "彼は今月の販売ノルマを達成した。",
+   "en": "He met his sales quota this month.",
+   "tips": [
+    "meet / reach a quota で「ノルマを達成する」",
+    "日本語の「ノルマ」はロシア語から。英語では quota",
+    "import quota で「輸入割当」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ec85f9eae734.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ef7c469ab12f.mp3"
+  },
+  {
+   "no": 456,
+   "word": "exotic",
+   "mean": "異国風の、珍しい",
+   "ja": "その店は異国風の果物を売っている。",
+   "en": "That shop sells exotic fruits.",
+   "tips": [
+    "「外国から来た珍しい」というイメージ",
+    "exotic animals で「珍しい外国の動物」",
+    "foreign より「魅力的・珍しい」感じが強い"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_bb13d3840e4d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_344b4eb29d99.mp3"
+  }
+ ],
+ "black_457": [
+  {
+   "no": 457,
+   "word": "preservative",
+   "mean": "保存料",
+   "ja": "このパンには保存料が入っていない。",
+   "en": "This bread contains no preservatives.",
+   "tips": [
+    "動詞 preserve は「保存する・守る」",
+    "名詞 preservation は「保存・保護」",
+    "additive は「添加物」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b6e8e13fae74.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6bdc6e564a1e.mp3"
+  },
+  {
+   "no": 458,
+   "word": "oversee",
+   "mean": "監督する",
+   "ja": "彼女は新しい工場の建設を監督している。",
+   "en": "She is overseeing the construction of the new factory.",
+   "tips": [
+    "supervise とほぼ同じ",
+    "overlook(見落とす)と混同しない",
+    "名詞 overseer は「監督者」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b427fb7aa3ef.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_0128ce7e8424.mp3"
+  },
+  {
+   "no": 459,
+   "word": "disturbance",
+   "mean": "騒ぎ、妨げ",
+   "ja": "夜中の騒ぎで目が覚めた。",
+   "en": "A disturbance in the middle of the night woke me up.",
+   "tips": [
+    "動詞 disturb は「じゃまする」",
+    "Do not disturb で「起こさないでください」",
+    "cause a disturbance で「騒ぎを起こす」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_27dcfab023f4.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9e9ac7d0985e.mp3"
+  }
+ ],
+ "black_460": [
+  {
+   "no": 460,
+   "word": "competent",
+   "mean": "有能な、能力のある",
+   "ja": "彼は有能な弁護士だ。",
+   "en": "He is a competent lawyer.",
+   "tips": [
+    "competent at / in A で「Aが得意な」",
+    "名詞 competence は「能力」",
+    "反対は incompetent(無能な)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b08f46cd1825.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_333ab3a85a2b.mp3"
+  },
+  {
+   "no": 461,
+   "word": "substitute",
+   "mean": "代わりに使う、代わりの人・物",
+   "ja": "砂糖の代わりに、はちみつを使った。",
+   "en": "I substituted honey for sugar.",
+   "tips": [
+    "substitute A for B で「Bの代わりにAを使う」(順番に注意)",
+    "名詞で「代わりの人・物」(a substitute teacher)",
+    "replace A with B と語順が逆"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_959d2961d4d1.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_22c2e2336c6d.mp3"
+  },
+  {
+   "no": 462,
+   "word": "distinguish",
+   "mean": "区別する",
+   "ja": "私はあの双子を区別できない。",
+   "en": "I can't distinguish between the twins.",
+   "tips": [
+    "distinguish A from B で「AとBを区別する」",
+    "tell A from B とほぼ同じ",
+    "形容詞 distinguished は「すぐれた・著名な」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_123a3b6c5b68.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_33945fcc8404.mp3"
+  }
+ ],
+ "black_463": [
+  {
+   "no": 463,
+   "word": "attribute",
+   "mean": "(AをBの)おかげ・せいと考える",
+   "ja": "彼は成功を努力のおかげだと考えている。",
+   "en": "He attributes his success to hard work.",
+   "tips": [
+    "attribute A to B の形で覚える",
+    "名詞では「特性・特質」(アクセントが前)",
+    "be attributed to A で「Aが原因とされる」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8036fc729f22.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8d0d2dc08ed6.mp3"
+  },
+  {
+   "no": 464,
+   "word": "passionate",
+   "mean": "情熱的な",
+   "ja": "彼女は環境問題に情熱を持っている。",
+   "en": "She is passionate about environmental issues.",
+   "tips": [
+    "be passionate about A の形",
+    "名詞 passion は「情熱」",
+    "enthusiastic とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9ebc800d30c2.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_64300de45fce.mp3"
+  },
+  {
+   "no": 465,
+   "word": "doom",
+   "mean": "(悪い結果に)運命づける",
+   "ja": "その計画は最初から失敗する運命だった。",
+   "en": "The plan was doomed to fail from the start.",
+   "tips": [
+    "be doomed to do で「〜する運命にある」(悪い結果)",
+    "名詞 doom は「破滅・悪い運命」",
+    "fate より悪い結末のイメージ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b349cbe9d16d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a98c1a4ea4bf.mp3"
+  }
+ ],
+ "black_466": [
+  {
+   "no": 466,
+   "word": "precedent",
+   "mean": "前例、先例",
+   "ja": "この決定は、よい前例になるだろう。",
+   "en": "This decision will set a good precedent.",
+   "tips": [
+    "set a precedent で「前例を作る」",
+    "unprecedented は「前例のない」(ニュースでよく出る)",
+    "動詞 precede は「〜に先立つ」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b46e7bb00852.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d147b8d4325c.mp3"
+  },
+  {
+   "no": 467,
+   "word": "misleading",
+   "mean": "誤解を招く",
+   "ja": "その広告は誤解を招くと思う。",
+   "en": "I think the ad is misleading.",
+   "tips": [
+    "動詞 mislead は「誤解させる」",
+    "mislead - misled - misled と変化する",
+    "a misleading headline で「誤解を招く見出し」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_96d67c420a2f.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6275435787ba.mp3"
+  },
+  {
+   "no": 468,
+   "word": "literally",
+   "mean": "文字どおり、本当に",
+   "ja": "そのことわざを、文字どおりに訳さないで。",
+   "en": "Don't translate the proverb literally.",
+   "tips": [
+    "形容詞 literal は「文字どおりの」",
+    "会話では「まじで」と強調にも使う",
+    "literary(文学の)と混同しない"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6d7633141c95.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c6fe5cec4089.mp3"
+  }
+ ],
+ "black_469": [
+  {
+   "no": 469,
+   "word": "patent",
+   "mean": "特許",
+   "ja": "彼女は新しいかさの特許を取った。",
+   "en": "She got a patent for a new type of umbrella.",
+   "tips": [
+    "apply for a patent で「特許を申請する」",
+    "動詞で「特許を取る」",
+    "patient(患者・忍耐強い)と混同しない"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_47b991e985e7.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_57c85a00b285.mp3"
+  },
+  {
+   "no": 470,
+   "word": "fatigue",
+   "mean": "疲労",
+   "ja": "運転手は疲労で目を閉じそうだった。",
+   "en": "The driver almost closed his eyes from fatigue.",
+   "tips": [
+    "tiredness よりかたい語",
+    "eye fatigue で「目の疲れ」",
+    "発音は「ファティーグ」。アクセントは後ろ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a16efc71ced0.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_89fdbf3ccd01.mp3"
+  },
+  {
+   "no": 471,
+   "word": "convey",
+   "mean": "(考え・気持ちを)伝える",
+   "ja": "言葉では感謝の気持ちを伝えきれない。",
+   "en": "Words can't convey how grateful I am.",
+   "tips": [
+    "convey A to B で「AをBに伝える」",
+    "「運ぶ」の意味もある(conveyor belt)",
+    "communicate より「気持ち・意味を届ける」感じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_98b2acf1d49f.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_95ac0e7d7ec3.mp3"
+  }
+ ],
+ "black_472": [
+  {
+   "no": 472,
+   "word": "intentionally",
+   "mean": "わざと、意図的に",
+   "ja": "彼はわざとゲームに負けた。",
+   "en": "He lost the game intentionally.",
+   "tips": [
+    "on purpose・deliberately とほぼ同じ",
+    "名詞 intention は「意図」",
+    "反対は accidentally(うっかり)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b3db004e86f1.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b09482eb8b6a.mp3"
+  },
+  {
+   "no": 473,
+   "word": "indispensable",
+   "mean": "欠かせない",
+   "ja": "辞書は私の勉強に欠かせない。",
+   "en": "A dictionary is indispensable to my studies.",
+   "tips": [
+    "essential・vital の言いかえで出る",
+    "be indispensable to A で「Aに欠かせない」",
+    "dispense with A は「Aなしですませる」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c9bfa7617b85.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_69f7cfe6a773.mp3"
+  },
+  {
+   "no": 474,
+   "word": "aspire",
+   "mean": "志す、熱望する",
+   "ja": "彼女は宇宙飛行士を目指している。",
+   "en": "She aspires to be an astronaut.",
+   "tips": [
+    "aspire to do / aspire to A の形で使う",
+    "名詞 aspiration は「志・熱望」",
+    "an aspiring writer で「作家の卵」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_cd129c01f2cf.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4dafc706be44.mp3"
+  }
+ ],
+ "black_475": [
+  {
+   "no": 475,
+   "word": "subsequent",
+   "mean": "その後の",
+   "ja": "その後の検査で、彼は正しいと分かった。",
+   "en": "Subsequent tests proved that he was right.",
+   "tips": [
+    "副詞 subsequently は「その後」",
+    "subsequent to A で「Aのあとに」",
+    "consequent(結果として起こる)と混同しない"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7cff056b1c70.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_71159896d9fd.mp3"
+  },
+  {
+   "no": 476,
+   "word": "boast",
+   "mean": "誇る、自慢する",
+   "ja": "その町は美しい湖を誇る。",
+   "en": "The town boasts a beautiful lake.",
+   "tips": [
+    "場所・施設が主語だと「〜を誇る」",
+    "人が主語だと boast about A「Aを自慢する」",
+    "形容詞 boastful は「自慢げな」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9e5742416f23.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a0bd83cf785d.mp3"
+  },
+  {
+   "no": 477,
+   "word": "faulty",
+   "mean": "欠陥のある",
+   "ja": "店は不良のトースターを交換してくれた。",
+   "en": "The store replaced my faulty toaster.",
+   "tips": [
+    "名詞 fault は「欠陥・責任」",
+    "defective とほぼ同じ",
+    "faulty wiring で「配線の不良」(火事のニュースで出る)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5e33046f3482.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e67f58bcf5fd.mp3"
+  }
+ ],
+ "black_478": [
+  {
+   "no": 478,
+   "word": "facilitate",
+   "mean": "円滑にする、促進する",
+   "ja": "共有カレンダーは計画を円滑に進める。",
+   "en": "A shared calendar facilitates planning.",
+   "tips": [
+    "facil- は「簡単な」→「やりやすくする」",
+    "名詞 facilitator は「進行役」",
+    "facility(施設)も同じ仲間"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_79bcf0774cf9.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_829f94da6e61.mp3"
+  },
+  {
+   "no": 479,
+   "word": "collaborate",
+   "mean": "協力する、共同で取り組む",
+   "ja": "2人の画家が共同でその壁画を作った。",
+   "en": "The two artists collaborated on the mural.",
+   "tips": [
+    "collaborate with 人 on A の形",
+    "名詞 collaboration は日本語の「コラボ」",
+    "cooperate より「いっしょに作り上げる」感じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1adfcf3b9ddf.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7b5b46fed4e6.mp3"
+  },
+  {
+   "no": 480,
+   "word": "accumulate",
+   "mean": "たまる、蓄積する",
+   "ja": "机の上にほこりがたまっていた。",
+   "en": "Dust had accumulated on the desk.",
+   "tips": [
+    "accumulate wealth で「富を蓄える」",
+    "名詞 accumulation は「蓄積」",
+    "gather・build up の言いかえで出る"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b51250c46542.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_89a678aa2686.mp3"
+  }
+ ],
+ "black_481": [
+  {
+   "no": 481,
+   "word": "commemorate",
+   "mean": "記念する",
+   "ja": "その像は村の誕生を記念している。",
+   "en": "The statue commemorates the birth of the village.",
+   "tips": [
+    "celebrate は「祝う」、commemorate は「記憶にとどめる」",
+    "名詞 commemoration は「記念」",
+    "memo- は「記憶」(memory と同じ)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b1d1f0087b1a.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9e8539121e95.mp3"
+  },
+  {
+   "no": 482,
+   "word": "inventory",
+   "mean": "在庫",
+   "ja": "新しい注文の前に、在庫を確認しよう。",
+   "en": "Let's check our inventory before the next order.",
+   "tips": [
+    "take inventory で「棚卸しをする」",
+    "stock とほぼ同じ",
+    "TOEIC の店・倉庫の話でよく出る"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5e8cce7811e8.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a630e65d8562.mp3"
+  },
+  {
+   "no": 483,
+   "word": "hospitality",
+   "mean": "もてなし",
+   "ja": "村の人の温かいもてなしに、感動した。",
+   "en": "I was moved by the villagers' warm hospitality.",
+   "tips": [
+    "形容詞 hospitable は「もてなし上手な」",
+    "the hospitality industry は「接客・ホテル業界」",
+    "hospital(病院)と語源が同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_09acd07a9515.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b887cbe87a7b.mp3"
+  }
+ ],
+ "black_484": [
+  {
+   "no": 484,
+   "word": "reinforce",
+   "mean": "補強する、強める",
+   "ja": "台風の前に、屋根を補強した。",
+   "en": "We reinforced the roof before the typhoon.",
+   "tips": [
+    "名詞 reinforcement は「補強」",
+    "考え・習慣を「強める」にも使う",
+    "enforce は「(法律を)施行する」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4d362d6734fc.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_283f5b9409e7.mp3"
+  },
+  {
+   "no": 485,
+   "word": "intervene",
+   "mean": "介入する、間に入る",
+   "ja": "けんかになる前に、先生が止めに入った。",
+   "en": "The teacher intervened before a fight started.",
+   "tips": [
+    "intervene in A で「Aに介入する」",
+    "名詞 intervention は「介入」",
+    "inter(間に)+vene(来る)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_dd49847acb64.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_cfe643affabd.mp3"
+  },
+  {
+   "no": 486,
+   "word": "drastic",
+   "mean": "思い切った、抜本的な",
+   "ja": "会社には思い切った変化が必要だ。",
+   "en": "The company needs a drastic change.",
+   "tips": [
+    "drastic measures で「抜本的な対策」",
+    "副詞 drastically は「大幅に」(グラフの説明で便利)",
+    "dramatic(劇的な)と近い意味"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4015a58f18a4.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_238c446c9b28.mp3"
+  }
+ ],
  "white_163": [
   {
    "no": 163,
@@ -1773,6 +3797,1386 @@
    ],
    "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ee905e51a0a1.mp3",
    "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a0306a1b9d66.mp3"
+  }
+ ],
+ "white_211": [
+  {
+   "no": 211,
+   "word": "suggest that S (should) do",
+   "mean": "Sが〜するよう提案する",
+   "ja": "先生は彼が毎日音読するよう提案した。",
+   "en": "The teacher suggested that he read aloud every day.",
+   "tips": [
+    "that節の動詞は原形(または should + 原形)",
+    "× suggest him to do とは言わない",
+    "名詞は suggestion(提案)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_0f02d4ababec.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ff05510d8086.mp3"
+  },
+  {
+   "no": 212,
+   "word": "be subject to A",
+   "mean": "Aを受けやすい、Aの対象となる",
+   "ja": "予定は変更されることがあります。",
+   "en": "The schedule is subject to change.",
+   "tips": [
+    "to の後ろは名詞",
+    "subject to change は掲示やメールの定番",
+    "subject には「主題、科目」の意味も"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8eae95c1cde5.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_08d9326145bd.mp3"
+  }
+ ],
+ "white_213": [
+  {
+   "no": 213,
+   "word": "be particular about A",
+   "mean": "Aにこだわる、うるさい",
+   "ja": "父はコーヒーにこだわりがある。",
+   "en": "My father is particular about his coffee.",
+   "tips": [
+    "前置詞は about",
+    "in particular は「特に」",
+    "picky(好みがうるさい)に近い"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3f4e9e8db673.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d2e948ab2bd2.mp3"
+  },
+  {
+   "no": 214,
+   "word": "be native to A",
+   "mean": "Aが原産である",
+   "ja": "この花は南アメリカ原産だ。",
+   "en": "This flower is native to South America.",
+   "tips": [
+    "前置詞は to",
+    "native speaker の native と同じ語",
+    "a native of A で「A出身の人」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_52f7a6dae799.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3ba8ffd10946.mp3"
+  }
+ ],
+ "white_215": [
+  {
+   "no": 215,
+   "word": "realize one's dream",
+   "mean": "夢を実現する",
+   "ja": "彼女はついに歌手になる夢をかなえた。",
+   "en": "She finally realized her dream of becoming a singer.",
+   "tips": [
+    "realize には「気づく」と「実現する」の意味",
+    "dream of doing で「〜する夢」",
+    "名詞は realization"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7b57eaab2e56.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1813a5126b15.mp3"
+  },
+  {
+   "no": 216,
+   "word": "demand for A",
+   "mean": "Aの需要",
+   "ja": "電気自動車の需要が高まっている。",
+   "en": "Demand for electric cars is growing.",
+   "tips": [
+    "前置詞は for",
+    "反対は supply(供給)",
+    "動詞 demand は「強く求める」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ef34283d6f30.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a2444b36254f.mp3"
+  }
+ ],
+ "white_217": [
+  {
+   "no": 217,
+   "word": "in detail",
+   "mean": "詳しく",
+   "ja": "その計画を詳しく説明してください。",
+   "en": "Please explain the plan in detail.",
+   "tips": [
+    "detail の前に冠詞はつけない",
+    "in more detail で「もっと詳しく」",
+    "形容詞は detailed(詳しい)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6e5743c3806b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1e61478ab6bc.mp3"
+  },
+  {
+   "no": 218,
+   "word": "for instance",
+   "mean": "例えば",
+   "ja": "例えば、毎朝10分だけ英語を聞いてみよう。",
+   "en": "For instance, try listening to English for just ten minutes every morning.",
+   "tips": [
+    "for example と同じ意味",
+    "英作文で例を挙げるときに便利",
+    "instance は「例、場合」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_30dc08c05011.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_040a0f5f62aa.mp3"
+  }
+ ],
+ "white_219": [
+  {
+   "no": 219,
+   "word": "be aware of A",
+   "mean": "Aに気づいている、Aを知っている",
+   "ja": "彼はその危険に気づいていなかった。",
+   "en": "He was not aware of the danger.",
+   "tips": [
+    "前置詞は of",
+    "be aware that SV の形もある",
+    "名詞は awareness(意識)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ea8ba21cbf09.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7cea621e4184.mp3"
+  },
+  {
+   "no": 220,
+   "word": "have access to A",
+   "mean": "Aを利用できる、Aに近づける",
+   "ja": "生徒は図書館のパソコンを使うことができる。",
+   "en": "Students have access to the library computers.",
+   "tips": [
+    "access は名詞なら to が必要",
+    "動詞なら access A(前置詞なし)",
+    "形容詞は accessible(利用しやすい)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_73ce25b45797.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_17f8dda94791.mp3"
+  }
+ ],
+ "white_221": [
+  {
+   "no": 221,
+   "word": "be worth doing",
+   "mean": "〜する価値がある",
+   "ja": "この映画は見る価値がある。",
+   "en": "This movie is worth watching.",
+   "tips": [
+    "worth の後ろは動名詞",
+    "主語が doing の目的語になる(watch this movie)",
+    "worthwhile もほぼ同じ意味"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7574551530e6.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_32933f1bd617.mp3"
+  },
+  {
+   "no": 222,
+   "word": "treat A as B",
+   "mean": "AをBとして扱う",
+   "ja": "彼女は私を家族のように扱ってくれた。",
+   "en": "She treated me as one of her family.",
+   "tips": [
+    "as の後ろは名詞・形容詞",
+    "treat には「おごる」の意味も",
+    "名詞 treatment は「扱い、治療」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2224010f4611.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_178626b49545.mp3"
+  }
+ ],
+ "white_223": [
+  {
+   "no": 223,
+   "word": "view A as B",
+   "mean": "AをBとみなす",
+   "ja": "多くの人が失敗を学ぶ機会とみなしている。",
+   "en": "Many people view failure as a chance to learn.",
+   "tips": [
+    "regard A as B / see A as B と同じ形",
+    "as を忘れやすい",
+    "view は名詞で「見方、景色」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_436f4eaa5e97.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_af03a6bde5d6.mp3"
+  },
+  {
+   "no": 224,
+   "word": "be supposed to do",
+   "mean": "〜することになっている",
+   "ja": "私たちは駅で会うことになっている。",
+   "en": "We are supposed to meet at the station.",
+   "tips": [
+    "予定・決まりを表す",
+    "否定 be not supposed to do で「〜してはいけない」",
+    "suppose の受け身の形"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_131d23279b0d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_911854e7c1e0.mp3"
+  }
+ ],
+ "white_225": [
+  {
+   "no": 225,
+   "word": "perform an experiment",
+   "mean": "実験をする",
+   "ja": "生徒たちは水を使って実験をした。",
+   "en": "The students performed an experiment with water.",
+   "tips": [
+    "do / conduct an experiment も同じ意味",
+    "experiment は動詞でも使う",
+    "形容詞は experimental(実験的な)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4c1f0b4c1bdb.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d9f91743891a.mp3"
+  },
+  {
+   "no": 226,
+   "word": "have an opportunity to do",
+   "mean": "〜する機会がある",
+   "ja": "海外で働く機会があった。",
+   "en": "I had an opportunity to work abroad.",
+   "tips": [
+    "to do のほか of doing の形も",
+    "chance よりかたい言い方",
+    "take the opportunity to do で「機会を利用して〜する」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_48193244479c.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_78828dc40f08.mp3"
+  }
+ ],
+ "white_227": [
+  {
+   "no": 227,
+   "word": "a wide range of A",
+   "mean": "幅広いA",
+   "ja": "その店では幅広い商品を扱っている。",
+   "en": "The store sells a wide range of products.",
+   "tips": [
+    "A は複数形の名詞",
+    "range は「範囲」",
+    "a variety of A とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_bc40ede54be5.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_0c2a5526ffd6.mp3"
+  },
+  {
+   "no": 228,
+   "word": "figure out A",
+   "mean": "Aを理解する、解決する",
+   "ja": "この機械の使い方がわからない。",
+   "en": "I can't figure out how to use this machine.",
+   "tips": [
+    "how to do / why SV などがよく続く",
+    "understand より口語的",
+    "figure は名詞で「数字、姿」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e3b91e90fec3.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_10e4e27af7bc.mp3"
+  }
+ ],
+ "white_229": [
+  {
+   "no": 229,
+   "word": "be determined to do",
+   "mean": "〜しようと固く決心している",
+   "ja": "彼は試験に合格しようと固く決心している。",
+   "en": "He is determined to pass the exam.",
+   "tips": [
+    "determine to do より強い決意",
+    "名詞は determination(決意)",
+    "determine は「決める、決定する」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_75e9d0405770.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4e754606791b.mp3"
+  },
+  {
+   "no": 230,
+   "word": "survive A",
+   "mean": "Aを生き延びる、Aより長生きする",
+   "ja": "その木は大きな台風を生き延びた。",
+   "en": "The tree survived the big typhoon.",
+   "tips": [
+    "前置詞はいらない(× survive from)",
+    "名詞は survival(生存)",
+    "survivor は「生存者」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_22be245bdac9.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_cc64d073fdf0.mp3"
+  }
+ ],
+ "white_231": [
+  {
+   "no": 231,
+   "word": "be appropriate for A",
+   "mean": "Aにふさわしい、適切な",
+   "ja": "この服は面接にふさわしくない。",
+   "en": "These clothes are not appropriate for an interview.",
+   "tips": [
+    "前置詞は for(to も可)",
+    "反対は inappropriate",
+    "suitable とほぼ同じ意味"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7d080e944bd9.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a410d14e8fcb.mp3"
+  },
+  {
+   "no": 232,
+   "word": "in public",
+   "mean": "人前で、公然と",
+   "ja": "彼は人前で話すのが苦手だ。",
+   "en": "He is not good at speaking in public.",
+   "tips": [
+    "public の前に冠詞はつけない",
+    "反対は in private(内密に)",
+    "the public は「一般の人々」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f1cb8f43a5ac.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a19175e1b176.mp3"
+  }
+ ],
+ "white_233": [
+  {
+   "no": 233,
+   "word": "in contrast to A",
+   "mean": "Aとは対照的に",
+   "ja": "兄とは対照的に、弟はとても静かだ。",
+   "en": "In contrast to his older brother, he is very quiet.",
+   "tips": [
+    "with も使える(in contrast with A)",
+    "文と文をつなぐ in contrast(対照的に)も頻出",
+    "名詞 contrast は第1音節を強く読む"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_29b96490d0b8.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_21fc98c2ba25.mp3"
+  },
+  {
+   "no": 234,
+   "word": "be equal to A",
+   "mean": "Aに等しい、Aに匹敵する",
+   "ja": "1キロは1000メートルに等しい。",
+   "en": "One kilometer is equal to 1,000 meters.",
+   "tips": [
+    "前置詞は to",
+    "「(仕事などに)対応できる」の意味も",
+    "名詞は equality(平等)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_eebd0d52560b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_84a3a04a3294.mp3"
+  }
+ ],
+ "white_235": [
+  {
+   "no": 235,
+   "word": "have a habit of doing",
+   "mean": "〜する癖がある",
+   "ja": "彼は爪をかむ癖がある。",
+   "en": "He has a habit of biting his nails.",
+   "tips": [
+    "of の後ろは動名詞",
+    "個人の習慣は habit、社会の慣習は custom",
+    "break a habit で「癖をやめる」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_067c81422c27.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d1420edea432.mp3"
+  },
+  {
+   "no": 236,
+   "word": "be essential to A",
+   "mean": "Aに不可欠な",
+   "ja": "睡眠は健康に不可欠だ。",
+   "en": "Sleep is essential to good health.",
+   "tips": [
+    "for も使う",
+    "necessary より強い",
+    "It is essential that S (should) do の形も"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_72df37c22319.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c20c8ea8de0f.mp3"
+  }
+ ],
+ "white_237": [
+  {
+   "no": 237,
+   "word": "make progress",
+   "mean": "進歩する",
+   "ja": "彼の英語はかなり進歩した。",
+   "en": "His English has made great progress.",
+   "tips": [
+    "progress は数えられない名詞(× a progress)",
+    "make great / good progress の形",
+    "動詞 progress は発音が変わる"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2dffdcc9108c.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_672c6a027ea5.mp3"
+  },
+  {
+   "no": 238,
+   "word": "keep track of A",
+   "mean": "Aの記録をつける、把握する",
+   "ja": "アプリで毎日の出費を記録している。",
+   "en": "I keep track of my daily spending with an app.",
+   "tips": [
+    "反対は lose track of A(見失う)",
+    "track は「跡、足跡」",
+    "時間を把握する keep track of time"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e4f3881885aa.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_0e123017b43f.mp3"
+  }
+ ],
+ "white_239": [
+  {
+   "no": 239,
+   "word": "be familiar with A",
+   "mean": "Aに詳しい、よく知っている",
+   "ja": "彼はこの町の歴史に詳しい。",
+   "en": "He is familiar with the history of this town.",
+   "tips": [
+    "人が主語なら with",
+    "物が主語なら be familiar to 人",
+    "入試の前置詞問題で頻出"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3d50552089e2.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a05a71644e8e.mp3"
+  },
+  {
+   "no": 240,
+   "word": "be independent of A",
+   "mean": "Aから独立している",
+   "ja": "彼女は20歳で親から独立した。",
+   "en": "She became independent of her parents at twenty.",
+   "tips": [
+    "前置詞は of(from も使う)",
+    "反対は be dependent on A",
+    "名詞は independence"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1ec221ab488a.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6936d56209f6.mp3"
+  }
+ ],
+ "white_241": [
+  {
+   "no": 241,
+   "word": "be satisfied with A",
+   "mean": "Aに満足している",
+   "ja": "私はその結果に満足している。",
+   "en": "I am satisfied with the result.",
+   "tips": [
+    "前置詞は with",
+    "名詞は satisfaction",
+    "be content with A もほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f06670db7f64.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3703deb4ab2e.mp3"
+  },
+  {
+   "no": 242,
+   "word": "attend A",
+   "mean": "Aに出席する",
+   "ja": "全員がその会議に出席した。",
+   "en": "Everyone attended the meeting.",
+   "tips": [
+    "前置詞はいらない(× attend to the meeting)",
+    "attend to A は「Aに対処する」",
+    "名詞 attendance は「出席」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_927483284e21.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_02c2c2325311.mp3"
+  }
+ ],
+ "white_243": [
+  {
+   "no": 243,
+   "word": "succeed in doing",
+   "mean": "〜することに成功する",
+   "ja": "彼らはついに山頂に着くことに成功した。",
+   "en": "They finally succeeded in reaching the top of the mountain.",
+   "tips": [
+    "in の後ろは動名詞",
+    "succeed to A は「Aを継ぐ」",
+    "名詞は success、形容詞は successful"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7d7ee1eec191.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_31f1802a3e0a.mp3"
+  },
+  {
+   "no": 244,
+   "word": "replace A with B",
+   "mean": "AをBと取り替える",
+   "ja": "古い電球を新しいものと取り替えた。",
+   "en": "I replaced the old bulb with a new one.",
+   "tips": [
+    "with を忘れやすい",
+    "B replaces A(BがAに取って代わる)の形も",
+    "名詞は replacement"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6fa039218aea.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c61bd905efd2.mp3"
+  }
+ ],
+ "white_245": [
+  {
+   "no": 245,
+   "word": "manage to do",
+   "mean": "なんとか〜する",
+   "ja": "彼はなんとか終電に間に合った。",
+   "en": "He managed to catch the last train.",
+   "tips": [
+    "「うまくいった」ことまで表す",
+    "try to do は「やってみる」だけ",
+    "manage は「管理する」の意味も"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ad63990f6de0.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7bd09478201b.mp3"
+  },
+  {
+   "no": 246,
+   "word": "make an attempt to do",
+   "mean": "〜しようと試みる",
+   "ja": "彼女は記録を破ろうと試みた。",
+   "en": "She made an attempt to break the record.",
+   "tips": [
+    "attempt to do だけでも同じ意味",
+    "名詞 attempt は数えられる(an attempt)",
+    "「試みたが失敗した」場面でよく使う"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_650c435f81e5.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_90208fb6a64b.mp3"
+  }
+ ],
+ "white_247": [
+  {
+   "no": 247,
+   "word": "associate A with B",
+   "mean": "AでBを連想する、AをBと結びつける",
+   "ja": "私はこの歌を聞くと夏を思い出す。",
+   "en": "I associate this song with summer.",
+   "tips": [
+    "前置詞は with",
+    "be associated with A で「Aと関係がある」",
+    "名詞 association は「協会、つながり」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1b587ef78657.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_53cdbc6e5d6e.mp3"
+  },
+  {
+   "no": 248,
+   "word": "identify A as B",
+   "mean": "AをBだと特定する",
+   "ja": "警察はその男を犯人だと特定した。",
+   "en": "The police identified the man as the thief.",
+   "tips": [
+    "as の後ろは名詞・形容詞",
+    "名詞は identification(身分証明)",
+    "identity は「正体、自分らしさ」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7e73e9165257.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_61e1102c16d4.mp3"
+  }
+ ],
+ "white_249": [
+  {
+   "no": 249,
+   "word": "earn a living",
+   "mean": "生計を立てる",
+   "ja": "彼は絵を描いて生計を立てている。",
+   "en": "He earns a living by painting.",
+   "tips": [
+    "by doing で「〜して」",
+    "make a living も同じ意味",
+    "earn は「(働いて)得る」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_04cc54a143f7.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_920ef1ab3069.mp3"
+  },
+  {
+   "no": 250,
+   "word": "seek advice from A",
+   "mean": "Aに助言を求める",
+   "ja": "彼女は先生に助言を求めた。",
+   "en": "She sought advice from her teacher.",
+   "tips": [
+    "活用は seek-sought-sought",
+    "advice は数えられない(× an advice)",
+    "ask A for advice とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3e9704a57985.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_27410a22e75a.mp3"
+  }
+ ],
+ "white_251": [
+  {
+   "no": 251,
+   "word": "reflect on A",
+   "mean": "Aをよく考える、振り返る",
+   "ja": "寝る前に一日を振り返る。",
+   "en": "I reflect on my day before going to bed.",
+   "tips": [
+    "on を忘れない",
+    "reflect A は「Aを反射する、反映する」",
+    "名詞は reflection"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ea78420de2ae.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_839b23412bf6.mp3"
+  },
+  {
+   "no": 252,
+   "word": "adapt to A",
+   "mean": "Aに順応する、慣れる",
+   "ja": "新しい学校にすぐ慣れた。",
+   "en": "I quickly adapted to my new school.",
+   "tips": [
+    "adopt(採用する)と区別",
+    "adapt oneself to A の形も",
+    "名詞は adaptation"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_baa0f034aef4.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2fe8f758e1c2.mp3"
+  }
+ ],
+ "white_253": [
+  {
+   "no": 253,
+   "word": "respond to A",
+   "mean": "Aに返答する、反応する",
+   "ja": "彼はまだ私のメールに返事をしていない。",
+   "en": "He hasn't responded to my e-mail yet.",
+   "tips": [
+    "前置詞は to",
+    "answer は to がいらない",
+    "名詞は response"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_8f9bfcb2e131.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ad1e292ebac6.mp3"
+  },
+  {
+   "no": 254,
+   "word": "exchange A for B",
+   "mean": "AをBと交換する",
+   "ja": "このシャツを大きいサイズと交換したい。",
+   "en": "I'd like to exchange this shirt for a larger size.",
+   "tips": [
+    "前置詞は for",
+    "replace A with B と前置詞が違う",
+    "in exchange for A で「Aと引きかえに」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7b09653caf52.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_93bb43bc3c2a.mp3"
+  }
+ ],
+ "white_255": [
+  {
+   "no": 255,
+   "word": "attract attention",
+   "mean": "注目を集める",
+   "ja": "彼女の赤いドレスは注目を集めた。",
+   "en": "Her red dress attracted attention.",
+   "tips": [
+    "attract A で「Aを引きつける」",
+    "形容詞 attractive は「魅力的な」",
+    "pay attention to A は「Aに注意を払う」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ecf4ddba585b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a7d54474094b.mp3"
+  },
+  {
+   "no": 256,
+   "word": "on display",
+   "mean": "展示されて、陳列されて",
+   "ja": "古い写真がロビーに展示されている。",
+   "en": "Old photos are on display in the lobby.",
+   "tips": [
+    "display は「展示する」の動詞にも",
+    "on show とほぼ同じ",
+    "on sale(販売中)と同じ on の使い方"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_aa8bf7f18b7d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_fff2cbb355c7.mp3"
+  }
+ ],
+ "white_257": [
+  {
+   "no": 257,
+   "word": "remove A from B",
+   "mean": "AをBから取り除く",
+   "ja": "靴の泥を落としてください。",
+   "en": "Please remove the mud from your shoes.",
+   "tips": [
+    "前置詞は from",
+    "take off より改まった言い方",
+    "名詞は removal"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b7572741dd41.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_43ce4f8be3fa.mp3"
+  },
+  {
+   "no": 258,
+   "word": "free of charge",
+   "mean": "無料で",
+   "ja": "このアプリは無料で使える。",
+   "en": "You can use this app free of charge.",
+   "tips": [
+    "for free とほぼ同じ",
+    "charge は「料金」",
+    "be in charge of A は「Aを担当している」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_087850382004.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6ade3ea42b51.mp3"
+  }
+ ],
+ "white_259": [
+  {
+   "no": 259,
+   "word": "provide evidence",
+   "mean": "証拠を示す",
+   "ja": "彼は自分の考えを支える証拠を示した。",
+   "en": "He provided evidence to support his idea.",
+   "tips": [
+    "evidence は数えられない(an はつけない)",
+    "evidence for A で「Aの証拠」",
+    "provide A with B の形も大切"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_675f27fff78d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2ec7b901d930.mp3"
+  },
+  {
+   "no": 260,
+   "word": "be included in A",
+   "mean": "Aに含まれている",
+   "ja": "朝食は料金に含まれている。",
+   "en": "Breakfast is included in the price.",
+   "tips": [
+    "前置詞は in",
+    "前置詞 including A は「Aを含めて」",
+    "exclude は反対の「除く」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ce0d622b92a2.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7d11ce31fcad.mp3"
+  }
+ ],
+ "white_261": [
+  {
+   "no": 261,
+   "word": "maintain contact with A",
+   "mean": "Aと連絡を取り続ける",
+   "ja": "私は今も先生と連絡を取り続けている。",
+   "en": "I still maintain contact with my teacher.",
+   "tips": [
+    "keep in touch with A とほぼ同じ",
+    "maintain は「(状態を)保つ」",
+    "名詞 maintenance は「維持・整備」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3f671e6a69d6.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2da046116b01.mp3"
+  },
+  {
+   "no": 262,
+   "word": "carry out a survey",
+   "mean": "調査を行う",
+   "ja": "私たちは学生に調査を行った。",
+   "en": "We carried out a survey of students.",
+   "tips": [
+    "conduct a survey とも言う",
+    "survey of A で「Aの調査」",
+    "carry out は「実行する」(plan・experiment にも)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_53211e85c32e.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f76e15c79338.mp3"
+  }
+ ],
+ "white_263": [
+  {
+   "no": 263,
+   "word": "sort out A",
+   "mean": "Aを整理する、解決する",
+   "ja": "週末に古い服を整理した。",
+   "en": "I sorted out my old clothes on the weekend.",
+   "tips": [
+    "問題を「解決する」の意味でも出る",
+    "sort は名詞で「種類」(a sort of A)",
+    "sort A into B で「AをBに分ける」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_163f1db04ba5.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a21e2bb9b82a.mp3"
+  },
+  {
+   "no": 264,
+   "word": "promote A to B",
+   "mean": "AをBに昇進させる",
+   "ja": "彼女はマネージャーに昇進した。",
+   "en": "She was promoted to manager.",
+   "tips": [
+    "受け身 be promoted to A が多い",
+    "「促進する・宣伝する」の意味も大切",
+    "名詞 promotion は「昇進・販売促進」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ba79820f4521.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f49be1b6bc08.mp3"
+  }
+ ],
+ "white_265": [
+  {
+   "no": 265,
+   "word": "It is estimated that SV",
+   "mean": "〜と推定されている",
+   "ja": "3万人が参加したと推定されている。",
+   "en": "It is estimated that 30,000 people took part.",
+   "tips": [
+    "長文でよく出る形",
+    "estimate A at B で「AをBと見積もる」",
+    "名詞 estimate は「見積もり」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_718b12763a7b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f0090d416ad9.mp3"
+  },
+  {
+   "no": 266,
+   "word": "be on the decrease",
+   "mean": "減少している",
+   "ja": "町の人口は減少している。",
+   "en": "The town's population is on the decrease.",
+   "tips": [
+    "反対は be on the increase",
+    "a decrease in A で「Aの減少」",
+    "動詞はアクセントが後ろ(de-CREASE)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_ba788202af3f.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d50bd1472906.mp3"
+  }
+ ],
+ "white_267": [
+  {
+   "no": 267,
+   "word": "ignore the warning",
+   "mean": "警告を無視する",
+   "ja": "彼は警告を無視して海で泳いだ。",
+   "en": "He ignored the warning and swam in the sea.",
+   "tips": [
+    "ignore は他動詞(前置詞はいらない)",
+    "名詞 ignorance は「無知」(意味がずれる)",
+    "pay no attention to A とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_fa5ac626f17d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6cac5637231b.mp3"
+  },
+  {
+   "no": 268,
+   "word": "be no match for A",
+   "mean": "Aにはかなわない",
+   "ja": "私の英語は彼女の英語にはかなわない。",
+   "en": "My English is no match for hers.",
+   "tips": [
+    "match は名詞で「好敵手・試合」",
+    "be a good match for A は「Aにぴったり」",
+    "can't compete with A とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5170d898b91b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_359cb7a73f93.mp3"
+  }
+ ],
+ "white_269": [
+  {
+   "no": 269,
+   "word": "define A as B",
+   "mean": "AをBと定義する",
+   "ja": "辞書は友人を、よく知っている人と定義している。",
+   "en": "The dictionary defines a friend as someone you know well.",
+   "tips": [
+    "as の後ろは名詞・形容詞",
+    "名詞 definition は「定義」",
+    "形容詞 definite は「はっきりした」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_140c56751b2d.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c52695bdbfe9.mp3"
+  },
+  {
+   "no": 270,
+   "word": "hide A from B",
+   "mean": "AをBから隠す",
+   "ja": "私は箱を弟から隠した。",
+   "en": "I hid the box from my brother.",
+   "tips": [
+    "hide – hid – hidden と変化",
+    "from の後ろは「見せたくない相手」",
+    "hide-and-seek は「かくれんぼ」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d15bd2002619.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c1f191e6e8f0.mp3"
+  }
+ ],
+ "white_271": [
+  {
+   "no": 271,
+   "word": "There is no doubt that SV",
+   "mean": "〜なのは間違いない",
+   "ja": "彼が来るのは間違いない。",
+   "en": "There is no doubt that he will come.",
+   "tips": [
+    "doubt の b は読まない",
+    "no doubt だけで「きっと」(副詞)にも",
+    "doubt that SV は「〜ではないと思う」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_89081c5d09e4.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_efd61f9447fe.mp3"
+  },
+  {
+   "no": 272,
+   "word": "assume that SV",
+   "mean": "(当然)〜だと思いこむ",
+   "ja": "私は店が開いているものと思いこんでいた。",
+   "en": "I assumed that the shop would be open.",
+   "tips": [
+    "「仮定する」の意味でも出る",
+    "名詞 assumption は「想定・思いこみ」",
+    "責任を「引き受ける」の意味も(assume responsibility)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_39b5b4a75fe5.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5e280d83ef2e.mp3"
+  }
+ ],
+ "white_273": [
+  {
+   "no": 273,
+   "word": "have a desire to do",
+   "mean": "〜したいという願望を持つ",
+   "ja": "彼は海外で働きたいという願望を持っている。",
+   "en": "He has a desire to work abroad.",
+   "tips": [
+    "a desire for A で「Aへの願望」",
+    "動詞としても使う(desire to do)",
+    "wish より強い気持ち"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7af46cd96433.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_61def0c691b1.mp3"
+  },
+  {
+   "no": 274,
+   "word": "on the surface",
+   "mean": "表面上は、見かけは",
+   "ja": "表面上は、彼は落ち着いて見えた。",
+   "en": "On the surface, he looked calm.",
+   "tips": [
+    "「本当は違う」という流れで出る",
+    "後ろに but・in fact が続きやすい",
+    "surface は「表面」(サーフィス)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_6aac700a4f8e.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_78311fa8bccf.mp3"
+  }
+ ],
+ "white_275": [
+  {
+   "no": 275,
+   "word": "a colleague of mine",
+   "mean": "私の同僚(の1人)",
+   "ja": "私の同僚が、そのレストランをすすめてくれた。",
+   "en": "A colleague of mine recommended the restaurant.",
+   "tips": [
+    "my colleague だと「(特定の)私の同僚」、a colleague of mine は「同僚の1人」",
+    "a friend of mine と同じ形",
+    "co-worker とほぼ同じ意味"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_00e7c38112c3.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9e841fd8bb3a.mp3"
+  },
+  {
+   "no": 276,
+   "word": "be content with A",
+   "mean": "Aで満足している、Aに甘んじる",
+   "ja": "彼は小さな部屋で満足している。",
+   "en": "He is content with a small room.",
+   "tips": [
+    "この content は形容詞(アクセントは後ろ)",
+    "名詞 content(中身)はアクセントが前",
+    "be satisfied with より「これで十分」の感じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b5759164382e.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9cfd42873e5d.mp3"
+  }
+ ],
+ "white_277": [
+  {
+   "no": 277,
+   "word": "take pains to do",
+   "mean": "苦労して〜する、骨を折る",
+   "ja": "先生は苦労して、私たちに分かりやすく説明してくれた。",
+   "en": "The teacher took pains to explain it clearly to us.",
+   "tips": [
+    "pains(複数)で「骨折り・苦労」",
+    "pain(単数)は「痛み」",
+    "take the trouble to do とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4f6e25b55f93.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_208c72544097.mp3"
+  },
+  {
+   "no": 278,
+   "word": "have no option but to do",
+   "mean": "〜するしかない",
+   "ja": "電車が止まり、歩いて帰るしかなかった。",
+   "en": "The trains stopped, so I had no option but to walk home.",
+   "tips": [
+    "have no choice but to do とほぼ同じ",
+    "but のあとは to do",
+    "option は「選択肢」(形容詞 optional=任意の)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e8c246a82eb3.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_af9816eb232c.mp3"
+  }
+ ],
+ "white_279": [
+  {
+   "no": 279,
+   "word": "commit a crime",
+   "mean": "罪を犯す",
+   "ja": "その男は罪を犯したことを認めた。",
+   "en": "The man admitted that he had committed a crime.",
+   "tips": [
+    "commit は「(悪いことを)犯す」",
+    "commit an error(誤りを犯す)も同じ使い方",
+    "be committed to A は「Aに打ちこむ」(別の意味)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_170d5a65b880.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_07c484236d1b.mp3"
+  },
+  {
+   "no": 280,
+   "word": "come into conflict with A",
+   "mean": "Aと対立する",
+   "ja": "彼は上司と対立した。",
+   "en": "He came into conflict with his boss.",
+   "tips": [
+    "名詞 conflict は「対立」(アクセントが前)",
+    "動詞 conflict with A は「Aと矛盾する」",
+    "a conflict of interest で「利益相反」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2466dc67830c.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3755fff46091.mp3"
+  }
+ ],
+ "white_281": [
+  {
+   "no": 281,
+   "word": "heavy traffic",
+   "mean": "ひどい交通渋滞",
+   "ja": "ひどい渋滞で会議に遅れた。",
+   "en": "I was late for the meeting because of heavy traffic.",
+   "tips": [
+    "「多い」は many ではなく heavy",
+    "反対は light traffic",
+    "traffic は数えられない(a はつけない)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_af8bf7dc9f55.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a8e2b9c6c0b2.mp3"
+  },
+  {
+   "no": 282,
+   "word": "feed on A",
+   "mean": "Aをえさにする",
+   "ja": "この鳥は小さな虫をえさにしている。",
+   "en": "This bird feeds on small insects.",
+   "tips": [
+    "feed は「えさを与える」の意味も",
+    "feed - fed - fed と変化",
+    "be fed up with A で「Aにうんざりする」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_7675f3427caa.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4e6d54e791aa.mp3"
+  }
+ ],
+ "white_283": [
+  {
+   "no": 283,
+   "word": "the human race",
+   "mean": "人類",
+   "ja": "気候の変化は、人類にとって大きな課題だ。",
+   "en": "Climate change is a big challenge for the human race.",
+   "tips": [
+    "race は「競走」のほかに「人種・民族」",
+    "mankind / humanity とほぼ同じ",
+    "形容詞 racial は「人種の」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3330976bd27e.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_29549f6ff979.mp3"
+  },
+  {
+   "no": 284,
+   "word": "social status",
+   "mean": "社会的地位",
+   "ja": "社会的地位よりも、幸せのほうが大切だ。",
+   "en": "Happiness is more important than social status.",
+   "tips": [
+    "status はアクセントが前",
+    "status symbol で「地位の象徴」",
+    "position / rank とほぼ同じ"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a0a05cca7713.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e253e8f6f761.mp3"
+  }
+ ],
+ "white_285": [
+  {
+   "no": 285,
+   "word": "reward A for B",
+   "mean": "BのことでAにほうびを与える",
+   "ja": "子どもたちは、手伝いのほうびをもらった。",
+   "en": "The children were rewarded for their help.",
+   "tips": [
+    "受け身 be rewarded for A が多い",
+    "名詞 reward は「ほうび・報酬」",
+    "形容詞 rewarding は「やりがいのある」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_381e16af1b70.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2369446bbcab.mp3"
+  },
+  {
+   "no": 286,
+   "word": "struggle to do",
+   "mean": "〜しようと必死になる",
+   "ja": "彼は新しい環境に慣れようと必死だ。",
+   "en": "He is struggling to get used to his new environment.",
+   "tips": [
+    "struggle with A で「Aに苦しむ・取り組む」",
+    "名詞 struggle は「奮闘・闘い」",
+    "進行形 be struggling to do でよく出る"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d68fe98620b4.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e9678e253c42.mp3"
+  }
+ ],
+ "white_287": [
+  {
+   "no": 287,
+   "word": "air pollution",
+   "mean": "大気汚染",
+   "ja": "その都市は大気汚染に苦しんでいる。",
+   "en": "The city suffers from air pollution.",
+   "tips": [
+    "pollution は数えられない",
+    "動詞 pollute は「汚染する」",
+    "water pollution(水質汚染)・noise pollution(騒音)も"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_f77022c1f19a.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c6783bfe64d7.mp3"
+  },
+  {
+   "no": 288,
+   "word": "lose one's balance",
+   "mean": "バランスを崩す",
+   "ja": "彼女は氷の上でバランスを崩して転んだ。",
+   "en": "She lost her balance on the ice and fell.",
+   "tips": [
+    "反対は keep one's balance",
+    "balance A with B で「AとBを両立させる」",
+    "on balance で「全体的に見て」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a0a4f724ce1f.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_319826c541b3.mp3"
+  }
+ ],
+ "white_289": [
+  {
+   "no": 289,
+   "word": "pay the bill",
+   "mean": "勘定を払う",
+   "ja": "彼は勘定を払って店を出た。",
+   "en": "He paid the bill and left the restaurant.",
+   "tips": [
+    "bill は「請求書・勘定」。「紙幣・法案」の意味も",
+    "an electricity bill で「電気代の請求書」",
+    "split the bill で「割り勘にする」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_69b486d44a7a.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_4b0a7886d8a2.mp3"
+  },
+  {
+   "no": 290,
+   "word": "be in fashion",
+   "mean": "流行している",
+   "ja": "今年は大きな帽子が流行している。",
+   "en": "Large hats are in fashion this year.",
+   "tips": [
+    "反対は be out of fashion",
+    "come into fashion で「流行し始める」",
+    "fashionable は「流行の・おしゃれな」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_b7978287159b.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_569cb4ef2b0c.mp3"
+  }
+ ],
+ "white_291": [
+  {
+   "no": 291,
+   "word": "on a daily basis",
+   "mean": "毎日、日常的に",
+   "ja": "彼女は毎日、祖母に電話する。",
+   "en": "She calls her grandmother on a daily basis.",
+   "tips": [
+    "on a 〜 basis で「〜を単位に」(weekly / regular)",
+    "every day よりかたい言い方",
+    "basis の複数形は bases"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_bcb6def5a04e.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_3877a5a39178.mp3"
+  },
+  {
+   "no": 292,
+   "word": "aim to do",
+   "mean": "〜することを目指す",
+   "ja": "私たちはゴミを半分に減らすことを目指している。",
+   "en": "We aim to cut our garbage in half.",
+   "tips": [
+    "aim at A で「Aをねらう」",
+    "名詞 aim は「目的・ねらい」",
+    "be aimed at A で「Aに向けられている」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_22d3e3113ed0.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5710b5fae2f2.mp3"
+  }
+ ],
+ "white_293": [
+  {
+   "no": 293,
+   "word": "put A into practice",
+   "mean": "Aを実行に移す",
+   "ja": "その考えを実行に移そう。",
+   "en": "Let's put the idea into practice.",
+   "tips": [
+    "practice はここでは「実行」",
+    "in practice で「実際には」",
+    "反対は in theory(理論上は)"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2ccc6468dca7.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_e525c33f33af.mp3"
+  },
+  {
+   "no": 294,
+   "word": "develop a strategy",
+   "mean": "戦略を立てる",
+   "ja": "チームは決勝に向けて戦略を立てた。",
+   "en": "The team developed a strategy for the final.",
+   "tips": [
+    "develop はここでは「練り上げる」",
+    "a marketing strategy で「販売戦略」",
+    "tactics は「(細かい)戦術」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_2d94de7a6bbf.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9597ab840cf0.mp3"
+  }
+ ],
+ "white_295": [
+  {
+   "no": 295,
+   "word": "It is obvious that SV",
+   "mean": "〜は明らかだ",
+   "ja": "彼が真実を知っているのは、明らかだ。",
+   "en": "It is obvious that he knows the truth.",
+   "tips": [
+    "clear・evident とほぼ同じ",
+    "副詞 obviously は「明らかに」",
+    "自由英作文で使うと説得力が出る"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_103b1bdd83d8.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_a9acf4542293.mp3"
+  },
+  {
+   "no": 296,
+   "word": "as a consequence",
+   "mean": "その結果",
+   "ja": "彼は寝すごし、その結果テストを受けられなかった。",
+   "en": "He overslept and, as a consequence, missed the test.",
+   "tips": [
+    "as a result とほぼ同じで、かたい言い方",
+    "as a consequence of A で「Aの結果として」",
+    "consequence は悪い結果に使うことが多い"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1090b2adbd94.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1d837b2261bd.mp3"
+  }
+ ],
+ "white_297": [
+  {
+   "no": 297,
+   "word": "a heated debate",
+   "mean": "白熱した議論",
+   "ja": "制服について、白熱した議論があった。",
+   "en": "There was a heated debate about school uniforms.",
+   "tips": [
+    "heated は「熱くなった」→「白熱した」",
+    "動詞 debate は「討論する」",
+    "a hot topic は「注目の話題」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5cf4fb568226.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_dd5593689aff.mp3"
+  },
+  {
+   "no": 298,
+   "word": "take legal action",
+   "mean": "法的手段を取る",
+   "ja": "その歌手は法的手段を取ると言った。",
+   "en": "The singer said she would take legal action.",
+   "tips": [
+    "take action で「行動を起こす」",
+    "反対は illegal(違法の)",
+    "sue A は「Aを訴える」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_257896e1c4c2.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c0d638f6b7c7.mp3"
+  }
+ ],
+ "white_299": [
+  {
+   "no": 299,
+   "word": "raise crops",
+   "mean": "作物を育てる",
+   "ja": "この土地で作物を育てるのは難しい。",
+   "en": "It is hard to raise crops on this land.",
+   "tips": [
+    "grow crops とも言う",
+    "raise は「育てる・上げる・集める」",
+    "rise(上がる)は目的語を取らない"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c7b07ec3ee26.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_9a008fec77a0.mp3"
+  },
+  {
+   "no": 300,
+   "word": "natural resources",
+   "mean": "天然資源",
+   "ja": "その島は天然資源が豊かだ。",
+   "en": "The island is rich in natural resources.",
+   "tips": [
+    "ふつう複数形で使う",
+    "human resources は「人材・人事部」",
+    "be rich in A で「Aが豊富だ」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_5f42ba0d8839.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_67f6faccd4d1.mp3"
+  }
+ ],
+ "white_301": [
+  {
+   "no": 301,
+   "word": "under stress",
+   "mean": "ストレスを感じて",
+   "ja": "多くの学生が試験前にストレスを感じている。",
+   "en": "Many students are under stress before exams.",
+   "tips": [
+    "under pressure は「プレッシャーを受けて」",
+    "relieve stress で「ストレスを解消する」",
+    "形容詞 stressful は「ストレスの多い」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_d332e57e6db7.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_c989f3895167.mp3"
+  },
+  {
+   "no": 302,
+   "word": "at an extra cost",
+   "mean": "追加料金で",
+   "ja": "追加料金で、朝食をつけられます。",
+   "en": "You can add breakfast at an extra cost.",
+   "tips": [
+    "反対は at no extra cost(追加料金なしで)",
+    "extra は「追加の・余分の」",
+    "at any cost は「どんな犠牲を払っても」"
+   ],
+   "word_audio": "audio/pFZP5JQG7iQjIQuC4Bku_1915b520e750.mp3",
+   "en_audio": "audio/pFZP5JQG7iQjIQuC4Bku_cfcbb175a794.mp3"
   }
  ],
  "listening_145": [
@@ -2532,6 +5936,1394 @@
    ],
    "accent": "🇺🇸 アメリカ英語",
    "audio": "audio/iP95p4xoKVk53GoZ742B_5655b2ff2e76.mp3"
+  }
+ ],
+ "listening_193": [
+  {
+   "no": 193,
+   "en": "Where's the nearest post office?",
+   "a": "いちばん近い郵便局はどこですか。",
+   "b": "いちばん近い郵便局は何時に開きますか。",
+   "ans": "A",
+   "words": [
+    "nearest：いちばん近い",
+    "post office：郵便局"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/nPczCjzI2devNBz1zQrb_2153fa683ee1.mp3"
+  },
+  {
+   "no": 194,
+   "en": "Thank you for calling. Your order was shipped this morning, but because of the snow, it will arrive two days later than planned. We're sorry for the delay.",
+   "a": "お電話ありがとうございます。ご注文の品は今朝発送しましたが、雨のため、予定より1日遅れて届きます。遅れて申し訳ありません。",
+   "b": "お電話ありがとうございます。ご注文の品は今朝発送しましたが、雪のため、予定より2日遅れて届きます。遅れて申し訳ありません。",
+   "ans": "B",
+   "words": [
+    "order：注文(品)",
+    "ship：発送する",
+    "because of A：Aのため",
+    "than planned：予定より",
+    "delay：遅れ"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/EXAVITQu4vr4xnSDxMaL_5aadb507c19c.mp3"
+  }
+ ],
+ "listening_195": [
+  {
+   "no": 195,
+   "en": "Could you send me the report by noon?",
+   "a": "正午までに報告書を送ってもらえますか。",
+   "b": "正午に報告書を見せてもらえますか。",
+   "ans": "A",
+   "words": [
+    "Could you ~?：〜してもらえますか",
+    "by noon：正午までに",
+    "report：報告書"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/pFZP5JQG7iQjIQuC4Bku_66c14d0b804f.mp3"
+  },
+  {
+   "no": 196,
+   "en": "Attention, everyone. The elevators will be closed for repairs on Saturday from nine to five. Please use the stairs on the east side of the building.",
+   "a": "皆さんにお知らせです。土曜日の9時から5時まで、エレベーターは修理のため止まります。建物の西側の階段を使ってください。",
+   "b": "皆さんにお知らせです。土曜日の9時から5時まで、エレベーターは修理のため止まります。建物の東側の階段を使ってください。",
+   "ans": "B",
+   "words": [
+    "attention：お知らせです",
+    "repair：修理",
+    "stairs：階段",
+    "east side：東側"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/JBFqnCBsd6RMkjVDRZzb_63b79ab2c881.mp3"
+  }
+ ],
+ "listening_197": [
+  {
+   "no": 197,
+   "en": "When does the training session start?",
+   "a": "研修はいつ終わりますか。",
+   "b": "研修はいつ始まりますか。",
+   "ans": "B",
+   "words": [
+    "training session：研修(会)",
+    "start：始まる"
+   ],
+   "accent": "🇦🇺 オーストラリア英語",
+   "audio": "audio/IKne3meq5aSn9XLyUdCD_52d8ed2f6274.mp3"
+  },
+  {
+   "no": 198,
+   "en": "Woman: I'd like to book a table for four this Friday at seven. Man: I'm sorry, we're full at seven. Would eight o'clock work for you? Woman: Yes, that's fine.",
+   "a": "女性:今週の金曜7時に4人で予約したいのですが。男性:すみません、7時は満席です。8時はいかがですか。女性:はい、大丈夫です。",
+   "b": "女性:今週の金曜7時に4人で予約したいのですが。男性:すみません、7時は満席です。9時はいかがですか。女性:はい、大丈夫です。",
+   "ans": "A",
+   "words": [
+    "book a table：席を予約する",
+    "full：満席の",
+    "Would A work for you?：Aでご都合はいかがですか"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/XrExE9yKIg1WjnnlVkGX_a758fbabfeb3.mp3"
+  }
+ ],
+ "listening_199": [
+  {
+   "no": 199,
+   "en": "Why don't we take a short break?",
+   "a": "なぜ休憩しなかったのですか。",
+   "b": "少し休憩しませんか。",
+   "ans": "B",
+   "words": [
+    "Why don't we ~?：〜しませんか",
+    "take a break：休憩する"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/hpp4J3VqNfWAUOO0d1Us_b237a7750f33.mp3"
+  },
+  {
+   "no": 200,
+   "en": "Here's the weekend weather. Saturday will be sunny and warm, perfect for the city marathon. But on Sunday, expect strong winds and heavy rain in the afternoon.",
+   "a": "週末の天気です。土曜日は晴れて暖かく、市民マラソンにぴったりです。ただ日曜日は、午後に強い風と激しい雨になりそうです。",
+   "b": "週末の天気です。土曜日は晴れて暖かく、市民マラソンにぴったりです。ただ日曜日は、午前に強い風と激しい雨になりそうです。",
+   "ans": "A",
+   "words": [
+    "weekend：週末",
+    "perfect for A：Aにぴったり",
+    "expect：予想する",
+    "heavy rain：大雨"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/cjVigY5qzO86Huf0OWal_e660234cf805.mp3"
+  }
+ ],
+ "listening_201": [
+  {
+   "no": 201,
+   "en": "Whose jacket is this on the chair?",
+   "a": "このいすの上のジャケットは誰のですか。",
+   "b": "このいすの上のジャケットはいくらですか。",
+   "ans": "A",
+   "words": [
+    "whose：誰の",
+    "jacket：ジャケット"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/onwK4e9ZLuTAKqWW03F9_32cd9bf10151.mp3"
+  },
+  {
+   "no": 202,
+   "en": "Starting next month, our store will offer free delivery on all orders over thirty dollars. Customers can also return items within sixty days.",
+   "a": "来月から、当店では13ドル以上のすべてのご注文が配送無料になります。また、60日以内なら商品を返品できます。",
+   "b": "来月から、当店では30ドル以上のすべてのご注文が配送無料になります。また、60日以内なら商品を返品できます。",
+   "ans": "B",
+   "words": [
+    "starting next month：来月から",
+    "free delivery：配送無料",
+    "over A：Aを超える",
+    "return：返品する",
+    "within A：A以内に"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/Xb7hH8MSUJpSbSDYk0k2_f37f8c027c30.mp3"
+  }
+ ],
+ "listening_203": [
+  {
+   "no": 203,
+   "en": "Would you prefer coffee or tea?",
+   "a": "コーヒーと紅茶、どちらも好きですか。",
+   "b": "コーヒーと紅茶、どちらがいいですか。",
+   "ans": "B",
+   "words": [
+    "prefer：〜のほうを好む",
+    "A or B：AかB"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/EXAVITQu4vr4xnSDxMaL_37260f251c69.mp3"
+  },
+  {
+   "no": 204,
+   "en": "Man: Are you flying to Osaka for the conference? Woman: No, I'm taking the train. It's cheaper, and I can work on my laptop on the way.",
+   "a": "男性:会議には飛行機で大阪へ行くの?女性:いいえ、電車で行きます。安いし、途中でパソコンで仕事ができるから。",
+   "b": "男性:会議には飛行機で大阪へ行くの?女性:いいえ、車で行きます。安いし、途中でパソコンで仕事ができるから。",
+   "ans": "A",
+   "words": [
+    "fly to A：飛行機でAへ行く",
+    "conference：会議",
+    "cheaper：より安い",
+    "on the way：途中で"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/iP95p4xoKVk53GoZ742B_8e93b274a63f.mp3"
+  }
+ ],
+ "listening_205": [
+  {
+   "no": 205,
+   "en": "Where did you put the extra chairs?",
+   "a": "余分ないすはいくつありますか。",
+   "b": "余分ないすはどこに置きましたか。",
+   "ans": "B",
+   "words": [
+    "put：置く",
+    "extra：余分の、予備の"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/nPczCjzI2devNBz1zQrb_1b3ae9cb3b1f.mp3"
+  },
+  {
+   "no": 206,
+   "en": "Thank you for coming to our food festival. Over forty local restaurants are here today. Tickets for the cooking show are available at the main gate.",
+   "a": "フードフェスティバルにお越しいただきありがとうございます。今日は14以上の地元のレストランが来ています。料理ショーのチケットは正門でお求めいただけます。",
+   "b": "フードフェスティバルにお越しいただきありがとうございます。今日は40以上の地元のレストランが来ています。料理ショーのチケットは正門でお求めいただけます。",
+   "ans": "B",
+   "words": [
+    "local：地元の",
+    "available：手に入る",
+    "main gate：正門"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/pFZP5JQG7iQjIQuC4Bku_dd653959aa53.mp3"
+  }
+ ],
+ "listening_207": [
+  {
+   "no": 207,
+   "en": "Do you need any help with those boxes?",
+   "a": "その箱を運ぶのを手伝いましょうか。",
+   "b": "その箱はどこで買えますか。",
+   "ans": "A",
+   "words": [
+    "need help with A：Aの手伝いが必要だ",
+    "box：箱"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/XrExE9yKIg1WjnnlVkGX_1cc693313728.mp3"
+  },
+  {
+   "no": 208,
+   "en": "Hi, this is Lisa from Green Dental Clinic. I'm calling to remind you of your appointment tomorrow at ten thirty. If you need to change the time, please call us back.",
+   "a": "こんにちは、グリーン歯科のリサです。明日2時半のご予約の確認でお電話しました。時間を変更する場合は、折り返しお電話ください。",
+   "b": "こんにちは、グリーン歯科のリサです。明日10時半のご予約の確認でお電話しました。時間を変更する場合は、折り返しお電話ください。",
+   "ans": "B",
+   "words": [
+    "dental clinic：歯科医院",
+    "remind A of B：AにBを念押しする",
+    "appointment：予約",
+    "call back：折り返し電話する"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/JBFqnCBsd6RMkjVDRZzb_19f61e6fe4e9.mp3"
+  }
+ ],
+ "listening_209": [
+  {
+   "no": 209,
+   "en": "Why was the flight delayed?",
+   "a": "なぜ飛行機は遅れたのですか。",
+   "b": "飛行機はどのくらい遅れたのですか。",
+   "ans": "A",
+   "words": [
+    "why：なぜ",
+    "delayed：遅れた"
+   ],
+   "accent": "🇦🇺 オーストラリア英語",
+   "audio": "audio/IKne3meq5aSn9XLyUdCD_3fc5c28733cf.mp3"
+  },
+  {
+   "no": 210,
+   "en": "Woman: When are we moving to the new office? Man: At the end of March. The new building is closer to the station, so commuting will be easier.",
+   "a": "女性:新しいオフィスにはいつ引っ越すの?男性:3月の終わりだよ。新しいビルは駅に近いから、通勤が楽になるね。",
+   "b": "女性:新しいオフィスにはいつ引っ越すの?男性:5月の終わりだよ。新しいビルは駅に近いから、通勤が楽になるね。",
+   "ans": "A",
+   "words": [
+    "move to A：Aに移る",
+    "at the end of A：Aの終わりに",
+    "closer to A：Aにより近い",
+    "commute：通勤する"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/hpp4J3VqNfWAUOO0d1Us_aa3d4098935e.mp3"
+  }
+ ],
+ "listening_211": [
+  {
+   "no": 211,
+   "en": "Have you finished the sales report yet?",
+   "a": "売上報告書はもう読みましたか。",
+   "b": "売上報告書はもう書き終わりましたか。",
+   "ans": "B",
+   "words": [
+    "finish：終える",
+    "sales report：売上報告書",
+    "yet：もう(疑問文で)"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/Xb7hH8MSUJpSbSDYk0k2_cc42f7fea164.mp3"
+  },
+  {
+   "no": 212,
+   "en": "Welcome aboard. Our boat tour will last about ninety minutes. Please stay seated while we're moving, and feel free to take pictures from the upper deck.",
+   "a": "ご乗船ありがとうございます。ボートツアーは約19分です。動いている間は座ったままでいてください。写真は上のデッキからご自由にどうぞ。",
+   "b": "ご乗船ありがとうございます。ボートツアーは約90分です。動いている間は座ったままでいてください。写真は上のデッキからご自由にどうぞ。",
+   "ans": "B",
+   "words": [
+    "welcome aboard：ご乗船ありがとうございます",
+    "last：続く",
+    "stay seated：座ったままでいる",
+    "feel free to do：自由に〜してよい",
+    "upper deck：上のデッキ"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/cjVigY5qzO86Huf0OWal_2e5cce3269fa.mp3"
+  }
+ ],
+ "listening_213": [
+  {
+   "no": 213,
+   "en": "Should we hold the training session on Monday or Tuesday?",
+   "a": "研修は月曜と火曜のどちらにしましょうか。",
+   "b": "研修は月曜と木曜のどちらにしましょうか。",
+   "ans": "A",
+   "words": [
+    "hold：〜を開く、行う",
+    "training session：研修"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/onwK4e9ZLuTAKqWW03F9_3fda432760eb.mp3"
+  },
+  {
+   "no": 214,
+   "en": "Woman: The conference room on the third floor is too small for thirty people. Man: Then let's book the hall on the first floor instead.",
+   "a": "女性:3階の会議室は30人には狭すぎます。男性:では、代わりに1階のホールを予約しましょう。",
+   "b": "女性:3階の会議室は13人には狭すぎます。男性:では、代わりに1階のホールを予約しましょう。",
+   "ans": "A",
+   "words": [
+    "conference room：会議室",
+    "too small for A：Aには狭すぎる",
+    "book：〜を予約する",
+    "instead：代わりに"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/EXAVITQu4vr4xnSDxMaL_f470cb6372b1.mp3"
+  }
+ ],
+ "listening_215": [
+  {
+   "no": 215,
+   "en": "Is it possible to change my seat to an aisle seat?",
+   "a": "席を窓側に替えてもらうことはできますか。",
+   "b": "席を通路側に替えてもらうことはできますか。",
+   "ans": "B",
+   "words": [
+    "Is it possible to do?：〜することはできますか",
+    "aisle seat：通路側の席"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/pFZP5JQG7iQjIQuC4Bku_88ed542cb2d9.mp3"
+  },
+  {
+   "no": 216,
+   "en": "Good morning, everyone. I'm sorry for the late start. The train I was on stopped for twenty minutes because of heavy snow. Let's begin with the sales results from last month.",
+   "a": "おはようございます。開始が遅れてすみません。乗っていた電車が大雪で20分止まりました。では先月の売上結果から始めましょう。",
+   "b": "おはようございます。開始が遅れてすみません。乗っていた電車が大雨で20分止まりました。では先月の売上結果から始めましょう。",
+   "ans": "A",
+   "words": [
+    "late start：開始の遅れ",
+    "because of A：Aのせいで",
+    "heavy snow：大雪",
+    "sales results：売上結果"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/iP95p4xoKVk53GoZ742B_9f85808098b9.mp3"
+  }
+ ],
+ "listening_217": [
+  {
+   "no": 217,
+   "en": "How long will the repairs take?",
+   "a": "修理にはどのくらい時間がかかりますか。",
+   "b": "修理にはいくらかかりますか。",
+   "ans": "A",
+   "words": [
+    "How long ～?：どのくらいの時間",
+    "repair：修理"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/nPczCjzI2devNBz1zQrb_7300ecd4b4fa.mp3"
+  },
+  {
+   "no": 218,
+   "en": "Welcome to City Fitness. The pool is closed this week for cleaning, but the gym on the second floor is open as usual. Towels are available at the front desk for free.",
+   "a": "シティ・フィットネスへようこそ。プールは今週清掃のため閉まっていますが、2階のジムは通常どおり開いています。タオルは受付で無料で借りられます。",
+   "b": "シティ・フィットネスへようこそ。プールは今週清掃のため閉まっていますが、3階のジムは通常どおり開いています。タオルは受付で無料で借りられます。",
+   "ans": "A",
+   "words": [
+    "closed for A：Aのため閉まっている",
+    "as usual：いつもどおり",
+    "available：利用できる",
+    "for free：無料で"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/XrExE9yKIg1WjnnlVkGX_0ae0521ac27f.mp3"
+  }
+ ],
+ "listening_219": [
+  {
+   "no": 219,
+   "en": "Who is in charge of the new project?",
+   "a": "新しいプロジェクトの担当者は誰ですか。",
+   "b": "新しいプロジェクトの締め切りはいつですか。",
+   "ans": "A",
+   "words": [
+    "be in charge of A：Aを担当している",
+    "project：計画、事業"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/hpp4J3VqNfWAUOO0d1Us_da485170eb39.mp3"
+  },
+  {
+   "no": 220,
+   "en": "Man: The printer paper we ordered hasn't arrived yet. Woman: I'll call the supplier right away and ask when it will be delivered.",
+   "a": "男性:注文したプリンター用紙がまだ届いていません。女性:すぐに業者に電話して、いつ届くか聞いてみます。",
+   "b": "男性:注文したプリンター用紙がまだ届いていません。女性:明日業者に電話して、いつ届くか聞いてみます。",
+   "ans": "A",
+   "words": [
+    "order：〜を注文する",
+    "arrive：届く",
+    "supplier：供給業者",
+    "right away：すぐに",
+    "deliver：〜を配達する"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/JBFqnCBsd6RMkjVDRZzb_fb338871f8a8.mp3"
+  }
+ ],
+ "listening_221": [
+  {
+   "no": 221,
+   "en": "Didn't you get the e-mail about the schedule change?",
+   "a": "予定変更についてのメールを受け取りませんでしたか。",
+   "b": "予定変更についての手紙を受け取りませんでしたか。",
+   "ans": "A",
+   "words": [
+    "Didn't you ～?：〜しなかったのですか",
+    "schedule change：予定の変更"
+   ],
+   "accent": "🇦🇺 オーストラリア英語",
+   "audio": "audio/IKne3meq5aSn9XLyUdCD_932d37023ffa.mp3"
+  },
+  {
+   "no": 222,
+   "en": "Attention, shoppers. Our store will close one hour early today, at eight P.M., because of a power inspection. We apologize for any inconvenience.",
+   "a": "お客さまにお知らせします。本日は電気設備の点検のため、1時間早い午後8時に閉店いたします。ご不便をおかけして申し訳ありません。",
+   "b": "お客さまにお知らせします。本日は電気設備の点検のため、1時間早い午後7時に閉店いたします。ご不便をおかけして申し訳ありません。",
+   "ans": "A",
+   "words": [
+    "Attention, shoppers：お客さまにお知らせします",
+    "close early：早く閉まる",
+    "inspection：点検",
+    "inconvenience：不便"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/Xb7hH8MSUJpSbSDYk0k2_ff125084668b.mp3"
+  }
+ ],
+ "listening_223": [
+  {
+   "no": 223,
+   "en": "Why don't we take a short break?",
+   "a": "少し休憩しませんか。",
+   "b": "少し散歩しませんか。",
+   "ans": "A",
+   "words": [
+    "Why don't we ～?：〜しませんか",
+    "take a break：休憩する"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/EXAVITQu4vr4xnSDxMaL_b237a7750f33.mp3"
+  },
+  {
+   "no": 224,
+   "en": "Woman: Are you flying to Osaka for the client meeting? Man: No, I'm taking the bullet train. It's faster from the city center.",
+   "a": "女性:取引先との会議で大阪へは飛行機で行くの?男性:いや、新幹線で行くよ。都心からだとその方が速いんだ。",
+   "b": "女性:取引先との会議で大阪へは飛行機で行くの?男性:いや、夜行バスで行くよ。都心からだとその方が速いんだ。",
+   "ans": "A",
+   "words": [
+    "fly to A：飛行機でAへ行く",
+    "client：取引先、顧客",
+    "bullet train：新幹線",
+    "city center：都心"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/cjVigY5qzO86Huf0OWal_ad9183ac4da9.mp3"
+  }
+ ],
+ "listening_225": [
+  {
+   "no": 225,
+   "en": "Where can I find the paper towels?",
+   "a": "ペーパータオルはどこにありますか。",
+   "b": "ペーパータオルはいつ届きますか。",
+   "ans": "A",
+   "words": [
+    "Where can I find A?：Aはどこにありますか",
+    "paper towel：ペーパータオル"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/onwK4e9ZLuTAKqWW03F9_663e0917225a.mp3"
+  },
+  {
+   "no": 226,
+   "en": "Hi, this is Lisa from Green Dental Clinic. I'm calling to remind you of your appointment tomorrow at three. If you need to reschedule, please call us back before noon.",
+   "a": "こんにちは、グリーン歯科のリサです。明日3時のご予約の確認でお電話しました。日時の変更が必要な場合は、正午までに折り返しお電話ください。",
+   "b": "こんにちは、グリーン歯科のリサです。明日3時のご予約の確認でお電話しました。日時の変更が必要な場合は、夕方までに折り返しお電話ください。",
+   "ans": "A",
+   "words": [
+    "remind A of B：AにBを思い出させる",
+    "appointment：予約",
+    "reschedule：日時を変更する",
+    "call back：折り返し電話する"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/pFZP5JQG7iQjIQuC4Bku_a110f45b5c10.mp3"
+  }
+ ],
+ "listening_227": [
+  {
+   "no": 227,
+   "en": "Would you like the receipt by e-mail or on paper?",
+   "a": "レシートはメールと紙のどちらがよろしいですか。",
+   "b": "レシートはメールとファックスのどちらがよろしいですか。",
+   "ans": "A",
+   "words": [
+    "receipt：レシート、領収書",
+    "by e-mail：メールで",
+    "on paper：紙で"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/XrExE9yKIg1WjnnlVkGX_bfa179ab3837.mp3"
+  },
+  {
+   "no": 228,
+   "en": "Man: The bike-share station near the park is full, so I can't return my bike. Woman: There's another station behind city hall. It usually has plenty of space.",
+   "a": "男性:公園の近くの自転車シェアの駐輪場がいっぱいで、自転車を返せないんだ。女性:図書館の裏にも駐輪場があるよ。たいてい空いているよ。",
+   "b": "男性:公園の近くの自転車シェアの駐輪場がいっぱいで、自転車を返せないんだ。女性:市役所の裏にも駐輪場があるよ。たいてい空いているよ。",
+   "ans": "B",
+   "words": [
+    "bike-share：自転車シェア",
+    "full：いっぱいの",
+    "return：〜を返す",
+    "city hall：市役所",
+    "plenty of A：たくさんのA"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/iP95p4xoKVk53GoZ742B_09b4adf984de.mp3"
+  }
+ ],
+ "listening_229": [
+  {
+   "no": 229,
+   "en": "When does the photography workshop start?",
+   "a": "写真のワークショップはいつ終わりますか。",
+   "b": "写真のワークショップはいつ始まりますか。",
+   "ans": "B",
+   "words": [
+    "photography：写真撮影",
+    "workshop：講習会"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/nPczCjzI2devNBz1zQrb_81875cd5deca.mp3"
+  },
+  {
+   "no": 230,
+   "en": "Welcome to the Harbor History Museum. Audio guides are available in five languages at the counter next to the gift shop. Please return them before you leave.",
+   "a": "ハーバー歴史博物館へようこそ。音声ガイドは5か国語で、売店のとなりのカウンターで借りられます。お帰りの前にご返却ください。",
+   "b": "ハーバー歴史博物館へようこそ。音声ガイドは5か国語で、入口のとなりのカウンターで借りられます。お帰りの前にご返却ください。",
+   "ans": "A",
+   "words": [
+    "audio guide：音声ガイド",
+    "available：利用できる",
+    "gift shop：売店",
+    "return：〜を返す"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/hpp4J3VqNfWAUOO0d1Us_594d4aa627ab.mp3"
+  }
+ ],
+ "listening_231": [
+  {
+   "no": 231,
+   "en": "The new copier is easier to use, isn't it?",
+   "a": "新しいコピー機は使いやすいですよね。",
+   "b": "新しいコピー機は安いですよね。",
+   "ans": "A",
+   "words": [
+    "～, isn't it?：〜ですよね",
+    "copier：コピー機",
+    "easy to use：使いやすい"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/Xb7hH8MSUJpSbSDYk0k2_5d2f8914fe6c.mp3"
+  },
+  {
+   "no": 232,
+   "en": "Woman: I'll be away for a week. Could you water my plants while I'm gone? Man: Sure. Just leave the key in my mailbox.",
+   "a": "女性:1週間留守にするの。いない間、植物に水をあげてくれる?男性:いいよ。鍵は玄関マットの下に置いておいて。",
+   "b": "女性:1週間留守にするの。いない間、植物に水をあげてくれる?男性:いいよ。鍵はうちの郵便受けに入れておいて。",
+   "ans": "B",
+   "words": [
+    "be away：留守にする",
+    "water：〜に水をやる",
+    "while I am gone：私がいない間",
+    "mailbox：郵便受け"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/JBFqnCBsd6RMkjVDRZzb_74cab627132f.mp3"
+  }
+ ],
+ "listening_233": [
+  {
+   "no": 233,
+   "en": "Who's giving the welcome speech at the ceremony?",
+   "a": "式典で歓迎のあいさつをするのは誰ですか。",
+   "b": "式典で閉会のあいさつをするのは誰ですか。",
+   "ans": "A",
+   "words": [
+    "Who's ～?：誰が〜しますか(Who is の短縮)",
+    "welcome speech：歓迎のあいさつ",
+    "ceremony：式典"
+   ],
+   "accent": "🇦🇺 オーストラリア英語",
+   "audio": "audio/IKne3meq5aSn9XLyUdCD_11d05101e346.mp3"
+  },
+  {
+   "no": 234,
+   "en": "Hello, this is Mike from Sunny Kitchen Cooking School. Saturday's bread class has been moved to Sunday at ten. Please remember to bring an apron. Call us if the new time doesn't work for you.",
+   "a": "こんにちは、サニーキッチン料理教室のマイクです。土曜日のパン教室は日曜日の10時に変更になりました。エプロンを忘れずにお持ちください。新しい時間のご都合が悪ければお電話ください。",
+   "b": "こんにちは、サニーキッチン料理教室のマイクです。土曜日のパン教室は日曜日の10時に変更になりました。タオルを忘れずにお持ちください。新しい時間のご都合が悪ければお電話ください。",
+   "ans": "A",
+   "words": [
+    "be moved to A：Aに変更される",
+    "remember to do：忘れずに〜する",
+    "apron：エプロン",
+    "work for A：Aにとって都合がよい"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/EXAVITQu4vr4xnSDxMaL_be84c99aa2d0.mp3"
+  }
+ ],
+ "listening_235": [
+  {
+   "no": 235,
+   "en": "How often does the shuttle bus run?",
+   "a": "シャトルバスは何時に出ますか。",
+   "b": "シャトルバスはどのくらいの間隔で走っていますか。",
+   "ans": "B",
+   "words": [
+    "How often ～?：どのくらいの頻度で",
+    "shuttle bus：シャトルバス",
+    "run：(乗り物が)運行する"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/pFZP5JQG7iQjIQuC4Bku_702c5292cb11.mp3"
+  },
+  {
+   "no": 236,
+   "en": "Man: I'd like to order a cake for twenty people for Friday. Woman: Sure. Chocolate or strawberry? Man: Strawberry, please. And could you write \"Happy Retirement\" on it?",
+   "a": "男性:金曜日に20人分のケーキを注文したいのですが。女性:かしこまりました。チョコレートといちご、どちらにしますか。男性:いちごでお願いします。それと「定年退職おめでとう」と書いてもらえますか。",
+   "b": "男性:金曜日に20人分のケーキを注文したいのですが。女性:かしこまりました。チョコレートといちご、どちらにしますか。男性:いちごでお願いします。それと「お誕生日おめでとう」と書いてもらえますか。",
+   "ans": "A",
+   "words": [
+    "order：〜を注文する",
+    "for twenty people：20人分の",
+    "retirement：退職"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/cjVigY5qzO86Huf0OWal_12c23ad02920.mp3"
+  }
+ ],
+ "listening_237": [
+  {
+   "no": 237,
+   "en": "Haven't you been to the new aquarium yet?",
+   "a": "新しい動物園にはまだ行っていないのですか。",
+   "b": "新しい水族館にはまだ行っていないのですか。",
+   "ans": "B",
+   "words": [
+    "Haven't you ～?：〜していないのですか",
+    "aquarium：水族館"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/onwK4e9ZLuTAKqWW03F9_aaf85bf4a8b8.mp3"
+  },
+  {
+   "no": 238,
+   "en": "Attention, visitors. Tonight's fireworks show will start at seven thirty, thirty minutes later than planned, because of strong wind. Food stands near the east gate will stay open until nine.",
+   "a": "ご来場の皆さまにお知らせします。今夜の花火は強風のため、予定より30分遅れて7時半に始まります。東門の近くの屋台は9時まで営業しています。",
+   "b": "ご来場の皆さまにお知らせします。今夜の花火は強風のため、予定より30分遅れて7時半に始まります。西門の近くの屋台は9時まで営業しています。",
+   "ans": "A",
+   "words": [
+    "fireworks show：花火大会",
+    "than planned：予定より",
+    "food stand：屋台",
+    "stay open：営業を続ける"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/XrExE9yKIg1WjnnlVkGX_2bc70f8a18aa.mp3"
+  }
+ ],
+ "listening_239": [
+  {
+   "no": 239,
+   "en": "Why don't we split the cost of the gift?",
+   "a": "プレゼントの費用を割り勘にしませんか。",
+   "b": "食事の費用を割り勘にしませんか。",
+   "ans": "A",
+   "words": [
+    "Why don't we ～?：〜しませんか",
+    "split：〜を分ける",
+    "cost：費用"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/hpp4J3VqNfWAUOO0d1Us_da7c898a60a7.mp3"
+  },
+  {
+   "no": 240,
+   "en": "Woman: I'd like to rent a car for three days. Man: I'm sorry, we only have a small car left. Is that OK? Woman: That's fine. I'm traveling alone.",
+   "a": "女性:3日間車を借りたいのですが。男性:申し訳ありません、小さい車しか残っていません。よろしいですか。女性:大丈夫です。家族で旅行するので。",
+   "b": "女性:3日間車を借りたいのですが。男性:申し訳ありません、小さい車しか残っていません。よろしいですか。女性:大丈夫です。ひとり旅なので。",
+   "ans": "B",
+   "words": [
+    "rent：〜を借りる",
+    "left：残っている",
+    "travel alone：ひとりで旅行する"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/iP95p4xoKVk53GoZ742B_530ea72cca1d.mp3"
+  }
+ ],
+ "listening_241": [
+  {
+   "no": 241,
+   "en": "Where can I find the printer ink?",
+   "a": "プリンターのインクはどこにありますか。",
+   "b": "プリンターの紙はどこにありますか。",
+   "ans": "A",
+   "words": [
+    "Where can I find ～?：〜はどこにありますか",
+    "printer ink：プリンターのインク",
+    "find：見つける"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/nPczCjzI2devNBz1zQrb_7af3646111fb.mp3"
+  },
+  {
+   "no": 242,
+   "en": "Man: I'd like to stay one more night. Is my room still available? Woman: Let me check. Yes, you can keep the same room. Man: Great. Then I'll check out on Sunday.",
+   "a": "男性:もう1泊したいのですが。部屋はまだ空いていますか。女性:確認します。はい、同じお部屋のままで大丈夫です。男性:よかった。では土曜にチェックアウトします。",
+   "b": "男性:もう1泊したいのですが。部屋はまだ空いていますか。女性:確認します。はい、同じお部屋のままで大丈夫です。男性:よかった。では日曜にチェックアウトします。",
+   "ans": "B",
+   "words": [
+    "stay one more night：もう1泊する",
+    "available：空いている",
+    "check out：チェックアウトする"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/Xb7hH8MSUJpSbSDYk0k2_4a43016b239c.mp3"
+  }
+ ],
+ "listening_243": [
+  {
+   "no": 243,
+   "en": "Is it possible to change my seat to an aisle seat?",
+   "a": "席を通路側に変えることはできますか。",
+   "b": "席を窓側に変えることはできますか。",
+   "ans": "A",
+   "words": [
+    "Is it possible to ～?：〜できますか",
+    "aisle seat：通路側の席",
+    "change A to B：AをBに変える"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/EXAVITQu4vr4xnSDxMaL_88ed542cb2d9.mp3"
+  },
+  {
+   "no": 244,
+   "en": "Woman: The projector in Room B isn't working again. Man: I'll call the technician. Can we use Room C for now? Woman: Sure, I'll move everyone there.",
+   "a": "女性:B会議室のプロジェクターがまた動きません。男性:技術者に電話します。今はD会議室を使えますか。女性:ええ、みんなをそちらへ移します。",
+   "b": "女性:B会議室のプロジェクターがまた動きません。男性:技術者に電話します。今はC会議室を使えますか。女性:ええ、みんなをそちらへ移します。",
+   "ans": "B",
+   "words": [
+    "isn't working：動かない、故障している",
+    "technician：技術者",
+    "for now：今のところは"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/JBFqnCBsd6RMkjVDRZzb_8d2f4415a641.mp3"
+  }
+ ],
+ "listening_245": [
+  {
+   "no": 245,
+   "en": "Should I send the documents by mail or bring them in person?",
+   "a": "書類はファクスで送りますか、それとも直接持っていきますか。",
+   "b": "書類は郵送しますか、それとも直接持っていきますか。",
+   "ans": "B",
+   "words": [
+    "A or B?：AですかBですか",
+    "by mail：郵送で",
+    "in person：直接、本人が"
+   ],
+   "accent": "🇦🇺 オーストラリア英語",
+   "audio": "audio/IKne3meq5aSn9XLyUdCD_4b78b29a665e.mp3"
+  },
+  {
+   "no": 246,
+   "en": "Attention, passengers on Flight 208 to Sydney. Your departure gate has changed to Gate 14. Please show your boarding pass and ID at the gate.",
+   "a": "シドニー行き208便をご利用のお客様にお知らせします。出発ゲートは14番に変更になりました。ゲートで搭乗券と身分証をご提示ください。",
+   "b": "シドニー行き208便をご利用のお客様にお知らせします。出発ゲートは40番に変更になりました。ゲートで搭乗券と身分証をご提示ください。",
+   "ans": "A",
+   "words": [
+    "departure gate：出発ゲート",
+    "boarding pass：搭乗券",
+    "ID：身分証"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/pFZP5JQG7iQjIQuC4Bku_19ce0617e47e.mp3"
+  }
+ ],
+ "listening_247": [
+  {
+   "no": 247,
+   "en": "Did you get a chance to read my report?",
+   "a": "私の報告書を読む時間はありましたか。",
+   "b": "私の報告書を書く時間はありましたか。",
+   "ans": "A",
+   "words": [
+    "get a chance to do：〜する機会がある",
+    "report：報告書",
+    "Did you ～?：〜しましたか"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/XrExE9yKIg1WjnnlVkGX_437834dc8a31.mp3"
+  },
+  {
+   "no": 248,
+   "en": "Man: The article about local cafés is almost done. Woman: Great, but the deadline was moved up to Thursday. Man: Then I'll ask Ken to take the photos.",
+   "a": "男性:地元のカフェの記事はほぼできました。女性:よかった。でも、締め切りが金曜に早まったの。男性:では、写真はケンに頼みます。",
+   "b": "男性:地元のカフェの記事はほぼできました。女性:よかった。でも、締め切りが木曜に早まったの。男性:では、写真はケンに頼みます。",
+   "ans": "B",
+   "words": [
+    "article：記事",
+    "move up：(予定を)早める",
+    "deadline：締め切り"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/cjVigY5qzO86Huf0OWal_9785364f457a.mp3"
+  }
+ ],
+ "listening_249": [
+  {
+   "no": 249,
+   "en": "I can't log in to the company website.",
+   "a": "会社のウェブサイトが見つかりません。",
+   "b": "会社のウェブサイトにログインできません。",
+   "ans": "B",
+   "words": [
+    "log in to A：Aにログインする",
+    "can't ～：〜できない",
+    "company website：会社のウェブサイト"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/onwK4e9ZLuTAKqWW03F9_a19e9a638e6a.mp3"
+  },
+  {
+   "no": 250,
+   "en": "Hello, this is Bright Auto Repair. Your car is ready to be picked up. We're open until seven tonight, and the total is 180 dollars.",
+   "a": "こちらはブライト自動車修理です。お車の引き取りの準備ができました。今夜7時まで営業しており、合計は180ドルです。",
+   "b": "こちらはブライト自動車修理です。お車の引き取りの準備ができました。今夜9時まで営業しており、合計は180ドルです。",
+   "ans": "A",
+   "words": [
+    "be ready to be picked up：引き取りの準備ができている",
+    "until ～：〜まで",
+    "total：合計"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/hpp4J3VqNfWAUOO0d1Us_f4975dc46032.mp3"
+  }
+ ],
+ "listening_251": [
+  {
+   "no": 251,
+   "en": "Who's in charge of ordering office supplies?",
+   "a": "事務用品の配達の担当は誰ですか。",
+   "b": "事務用品の注文の担当は誰ですか。",
+   "ans": "B",
+   "words": [
+    "be in charge of A：Aを担当している",
+    "order：注文する",
+    "office supplies：事務用品"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/Xb7hH8MSUJpSbSDYk0k2_809d8c575ce4.mp3"
+  },
+  {
+   "no": 252,
+   "en": "Woman: Welcome to the team! This is your desk. Man: Thanks. I've never used this design software before, though. Woman: Don't worry. Lisa will show you how it works this afternoon.",
+   "a": "女性:チームへようこそ!ここがあなたの席です。男性:ありがとうございます。ただ、このデザインソフトは使ったことがないんです。女性:大丈夫。今日の午後、リサが使い方を教えてくれます。",
+   "b": "女性:チームへようこそ!ここがあなたの席です。男性:ありがとうございます。ただ、このデザインソフトは使ったことがないんです。女性:大丈夫。明日の午後、リサが使い方を教えてくれます。",
+   "ans": "A",
+   "words": [
+    "I've never used A：Aを使ったことがない",
+    "show you how it works：使い方を教える",
+    "though：(文末で)でも"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/iP95p4xoKVk53GoZ742B_2641de6994bb.mp3"
+  }
+ ],
+ "listening_253": [
+  {
+   "no": 253,
+   "en": "How long does it take to get to the stadium by bus?",
+   "a": "スタジアムまでバスでどのくらいかかりますか。",
+   "b": "スタジアムまで電車でどのくらいかかりますか。",
+   "ans": "A",
+   "words": [
+    "How long does it take to ～?：〜するのにどのくらいかかりますか",
+    "get to A：Aに着く",
+    "by bus：バスで"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/nPczCjzI2devNBz1zQrb_a52a447b0be8.mp3"
+  },
+  {
+   "no": 254,
+   "en": "The Riverside Film Festival opens this Saturday. Critics are praising the opening film for its beautiful music. The first show starts at six thirty.",
+   "a": "リバーサイド映画祭が今週の土曜に始まります。批評家たちはオープニング作品の美しい音楽をほめています。最初の上映は7時半に始まります。",
+   "b": "リバーサイド映画祭が今週の土曜に始まります。批評家たちはオープニング作品の美しい音楽をほめています。最初の上映は6時半に始まります。",
+   "ans": "B",
+   "words": [
+    "critic：批評家",
+    "praise A for B：AをBのことでほめる",
+    "show：上映"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/EXAVITQu4vr4xnSDxMaL_7aa3af91cf6a.mp3"
+  }
+ ],
+ "listening_255": [
+  {
+   "no": 255,
+   "en": "Do you know who won the design contest?",
+   "a": "デザインコンテストに誰が応募したか知っていますか。",
+   "b": "デザインコンテストで誰が優勝したか知っていますか。",
+   "ans": "B",
+   "words": [
+    "Do you know who ～?：誰が〜か知っていますか",
+    "win：(賞・試合に)勝つ、優勝する",
+    "contest：コンテスト"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/pFZP5JQG7iQjIQuC4Bku_d378bc001852.mp3"
+  },
+  {
+   "no": 256,
+   "en": "Man: Are the concert tickets still on sale? Woman: Yes, but there are only a few left. Man: Then I'll buy two right now.",
+   "a": "男性:コンサートのチケットはまだ売っていますか。女性:はい、でも残りわずかです。男性:じゃあ、今すぐ2枚買います。",
+   "b": "男性:コンサートのチケットはまだ売っていますか。女性:はい、でも残りわずかです。男性:じゃあ、明日2枚買います。",
+   "ans": "A",
+   "words": [
+    "on sale：販売中",
+    "only a few left：残りわずか",
+    "right now：今すぐ"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/JBFqnCBsd6RMkjVDRZzb_26a261021a78.mp3"
+  }
+ ],
+ "listening_257": [
+  {
+   "no": 257,
+   "en": "Would you like to join us for dinner after the workshop?",
+   "a": "研修のあとの夕食に、いっしょに行きませんか。",
+   "b": "研修の前の夕食に、いっしょに行きませんか。",
+   "ans": "A",
+   "words": [
+    "Would you like to ～?：〜しませんか",
+    "join A：Aに加わる",
+    "workshop：研修会"
+   ],
+   "accent": "🇦🇺 オーストラリア英語",
+   "audio": "audio/IKne3meq5aSn9XLyUdCD_4a2279ba24d6.mp3"
+  },
+  {
+   "no": 258,
+   "en": "Woman: I heard you changed jobs last month. Man: Yes, I'm working at a design firm now. It's much closer to my home. Woman: That must save you a lot of time.",
+   "a": "女性:先月、転職したんだってね。男性:うん、今は建築事務所で働いてるよ。家からずっと近いんだ。女性:それなら時間がかなり浮くね。",
+   "b": "女性:先月、転職したんだってね。男性:うん、今はデザイン事務所で働いてるよ。家からずっと近いんだ。女性:それなら時間がかなり浮くね。",
+   "ans": "B",
+   "words": [
+    "change jobs：転職する",
+    "design firm：デザイン事務所",
+    "save A time：Aの時間を節約する"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/XrExE9yKIg1WjnnlVkGX_027127c92a34.mp3"
+  }
+ ],
+ "listening_259": [
+  {
+   "no": 259,
+   "en": "Haven't you visited the new branch office yet?",
+   "a": "新しい本社には、まだ行っていないんですか。",
+   "b": "新しい支店には、まだ行っていないんですか。",
+   "ans": "B",
+   "words": [
+    "Haven't you ～ yet?：まだ〜していないのですか",
+    "branch office：支店",
+    "visit：訪れる"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/hpp4J3VqNfWAUOO0d1Us_33b3548f7ae2.mp3"
+  },
+  {
+   "no": 260,
+   "en": "Man: The price for the new office chairs is higher than we expected. Woman: Let's ask another supplier for a quote. Man: Good idea. I'll call one this afternoon.",
+   "a": "男性:新しいオフィスチェアの値段が、思ったより高いです。女性:別の業者に見積もりを頼みましょう。男性:いいですね。今日の午後に電話します。",
+   "b": "男性:新しいオフィスチェアの値段が、思ったより高いです。女性:別の業者に見積もりを頼みましょう。男性:いいですね。明日の午後に電話します。",
+   "ans": "A",
+   "words": [
+    "supplier：供給業者、仕入れ先",
+    "quote：見積もり",
+    "than we expected：思ったより"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/cjVigY5qzO86Huf0OWal_8aa349e423da.mp3"
+  }
+ ],
+ "listening_261": [
+  {
+   "no": 261,
+   "en": "Where can I buy a ticket for the airport bus?",
+   "a": "空港バスの切符は、どこで買えますか。",
+   "b": "空港行きの電車の切符は、どこで買えますか。",
+   "ans": "A",
+   "words": [
+    "Where can I ～?：どこで〜できますか",
+    "airport bus：空港バス",
+    "ticket：切符"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/onwK4e9ZLuTAKqWW03F9_f44cbf2a8cff.mp3"
+  },
+  {
+   "no": 262,
+   "en": "Our spring sale starts tomorrow at ten. Every shopper will get a free reusable bag, but we only have three hundred of them, so come early!",
+   "a": "春のセールは明日10時に始まります。お客様全員に無料のエコバッグを差し上げますが、30個しかありませんので、お早めにどうぞ!",
+   "b": "春のセールは明日10時に始まります。お客様全員に無料のエコバッグを差し上げますが、300個しかありませんので、お早めにどうぞ!",
+   "ans": "B",
+   "words": [
+    "shopper：買い物客",
+    "reusable bag：エコバッグ",
+    "come early：早めに来る"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/Xb7hH8MSUJpSbSDYk0k2_d9e0f06c197f.mp3"
+  }
+ ],
+ "listening_263": [
+  {
+   "no": 263,
+   "en": "The copy machine on the second floor is out of paper.",
+   "a": "3階のコピー機の紙が切れています。",
+   "b": "2階のコピー機の紙が切れています。",
+   "ans": "B",
+   "words": [
+    "copy machine：コピー機",
+    "be out of A：Aを切らしている",
+    "floor：階"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/EXAVITQu4vr4xnSDxMaL_1c25248301b5.mp3"
+  },
+  {
+   "no": 264,
+   "en": "Woman: Sorry I'm late. My train stopped for twenty minutes because of a power outage. Man: No worries. We haven't started yet. Woman: Thanks. I'll get my laptop ready.",
+   "a": "女性:遅れてごめんなさい。停電で電車が20分止まってしまって。男性:大丈夫。まだ始めていませんよ。女性:ありがとう。ノートパソコンを準備しますね。",
+   "b": "女性:遅れてごめんなさい。停電で電車が30分止まってしまって。男性:大丈夫。まだ始めていませんよ。女性:ありがとう。ノートパソコンを準備しますね。",
+   "ans": "A",
+   "words": [
+    "power outage：停電",
+    "No worries：気にしないで",
+    "get A ready：Aを準備する"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/iP95p4xoKVk53GoZ742B_f70943222a4a.mp3"
+  }
+ ],
+ "listening_265": [
+  {
+   "no": 265,
+   "en": "The meeting room is free this afternoon, isn't it?",
+   "a": "今日の午後、会議室は空いていますよね。",
+   "b": "明日の午後、会議室は空いていますよね。",
+   "ans": "A",
+   "words": [
+    "～, isn't it?：〜ですよね",
+    "free：空いている",
+    "meeting room：会議室"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/nPczCjzI2devNBz1zQrb_7c2e3ecc656d.mp3"
+  },
+  {
+   "no": 266,
+   "en": "Thank you for calling Green Valley Bank. Our offices are closed for the holiday. You can check your balance and send us questions through our website at any time.",
+   "a": "グリーンバレー銀行にお電話いただきありがとうございます。祝日のため窓口はお休みです。ウェブサイトから、いつでも口座の開設やご質問の送信ができます。",
+   "b": "グリーンバレー銀行にお電話いただきありがとうございます。祝日のため窓口はお休みです。ウェブサイトから、いつでも残高の確認やご質問の送信ができます。",
+   "ans": "B",
+   "words": [
+    "balance：残高",
+    "through A：Aを通じて",
+    "at any time：いつでも"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/pFZP5JQG7iQjIQuC4Bku_af5fc7c1af82.mp3"
+  }
+ ],
+ "listening_267": [
+  {
+   "no": 267,
+   "en": "Whose turn is it to clean the kitchen this week?",
+   "a": "今週キッチンを使うのは、誰の番ですか。",
+   "b": "今週キッチンを掃除するのは、誰の番ですか。",
+   "ans": "B",
+   "words": [
+    "Whose turn is it to ～?：〜するのは誰の番ですか",
+    "turn：順番",
+    "clean：掃除する"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/XrExE9yKIg1WjnnlVkGX_aeea5a4eac56.mp3"
+  },
+  {
+   "no": 268,
+   "en": "Tonight's guest is Maria Lopez. She directed the award-winning film \"Silent River,\" and her new movie opens next Friday.",
+   "a": "今夜のゲストはマリア・ロペスさんです。受賞作「サイレント・リバー」を監督し、新作は来週の金曜に公開されます。",
+   "b": "今夜のゲストはマリア・ロペスさんです。受賞作「サイレント・リバー」に出演し、新作は来週の金曜に公開されます。",
+   "ans": "A",
+   "words": [
+    "direct：監督する",
+    "award-winning：賞を取った",
+    "open：公開される"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/JBFqnCBsd6RMkjVDRZzb_86a230ec21f7.mp3"
+  }
+ ],
+ "listening_269": [
+  {
+   "no": 269,
+   "en": "Can I join tomorrow's meeting online?",
+   "a": "明日の会議に、オンラインで参加できますか。",
+   "b": "今日の会議に、オンラインで参加できますか。",
+   "ans": "A",
+   "words": [
+    "Can I ～?：〜してもいいですか",
+    "join A online：Aにオンラインで参加する",
+    "tomorrow's meeting：明日の会議"
+   ],
+   "accent": "🇦🇺 オーストラリア英語",
+   "audio": "audio/IKne3meq5aSn9XLyUdCD_69a78eba730e.mp3"
+  },
+  {
+   "no": 270,
+   "en": "Woman: Ken, can you give the product demo at the trade show? Man: Me? I've never spoken in front of a big crowd. Woman: Don't worry. We'll practice together next week.",
+   "a": "女性:ケン、展示会で製品の実演をしてくれる?男性:ぼくが?大勢の前で話したことがないんだ。女性:心配しないで。今週いっしょに練習しよう。",
+   "b": "女性:ケン、展示会で製品の実演をしてくれる?男性:ぼくが?大勢の前で話したことがないんだ。女性:心配しないで。来週いっしょに練習しよう。",
+   "ans": "B",
+   "words": [
+    "product demo：製品の実演",
+    "trade show：展示会",
+    "in front of A：Aの前で"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/hpp4J3VqNfWAUOO0d1Us_38840b96d12c.mp3"
+  }
+ ],
+ "listening_271": [
+  {
+   "no": 271,
+   "en": "Would you mind turning down the music?",
+   "a": "音楽の音を小さくしてもらえますか。",
+   "b": "音楽の音を大きくしてもらえますか。",
+   "ans": "A",
+   "words": [
+    "Would you mind ～ing?：〜してもらえますか",
+    "turn down A：Aの音を小さくする",
+    "turn up A：Aの音を大きくする"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/Xb7hH8MSUJpSbSDYk0k2_1bad2c496cf0.mp3"
+  },
+  {
+   "no": 272,
+   "en": "Attention, library visitors. We will be closing in fifteen minutes. If you would like to borrow any books, please bring them to the front desk now.",
+   "a": "図書館をご利用の皆さまにお知らせします。あと50分で閉館します。本を借りたい方は、今すぐ受付までお持ちください。",
+   "b": "図書館をご利用の皆さまにお知らせします。あと15分で閉館します。本を借りたい方は、今すぐ受付までお持ちください。",
+   "ans": "B",
+   "words": [
+    "in fifteen minutes：15分後に",
+    "borrow：借りる",
+    "front desk：受付"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/cjVigY5qzO86Huf0OWal_de722d96d4e8.mp3"
+  }
+ ],
+ "listening_273": [
+  {
+   "no": 273,
+   "en": "Why did they cancel the outdoor concert?",
+   "a": "なぜ屋外コンサートは延期になったのですか。",
+   "b": "なぜ屋外コンサートは中止になったのですか。",
+   "ans": "B",
+   "words": [
+    "cancel：中止する",
+    "outdoor：屋外の",
+    "postpone：延期する"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/onwK4e9ZLuTAKqWW03F9_ecc98f4781db.mp3"
+  },
+  {
+   "no": 274,
+   "en": "Woman: Tomorrow is Mark's birthday. Shall we get him a cake? Man: He doesn't eat sweets. How about a plant for his desk? Woman: Perfect. I'll pick one up after work.",
+   "a": "女性:明日はマークの誕生日ね。ケーキを買おうか。男性:彼は甘いものを食べないよ。机に置く植物はどう?女性:いいね。仕事のあとに買ってくる。",
+   "b": "女性:明日はマークの誕生日ね。ケーキを買おうか。男性:彼は甘いものを食べないよ。机に置く時計はどう?女性:いいね。仕事のあとに買ってくる。",
+   "ans": "A",
+   "words": [
+    "Shall we ～?：〜しましょうか",
+    "How about A?：Aはどうですか",
+    "pick up A：Aを買ってくる、受け取る"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/EXAVITQu4vr4xnSDxMaL_698316391a32.mp3"
+  }
+ ],
+ "listening_275": [
+  {
+   "no": 275,
+   "en": "Have you booked a hotel for the conference yet?",
+   "a": "会議のためのホテルは、もう予約しましたか。",
+   "b": "会議のためのホテルは、もうキャンセルしましたか。",
+   "ans": "A",
+   "words": [
+    "Have you ～ yet?：もう〜しましたか",
+    "book：予約する",
+    "conference：会議"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/pFZP5JQG7iQjIQuC4Bku_1e8ccff584b4.mp3"
+  },
+  {
+   "no": 276,
+   "en": "Welcome to Hillside Zoo. The penguin show starts at eleven by the main pond. Please don't feed the animals, and keep your ticket with you all day.",
+   "a": "ヒルサイド動物園へようこそ。ペンギンのショーは11時に大きな池のそばで始まります。動物の写真を撮らないでください。チケットは1日お持ちください。",
+   "b": "ヒルサイド動物園へようこそ。ペンギンのショーは11時に大きな池のそばで始まります。動物にえさをあげないでください。チケットは1日お持ちください。",
+   "ans": "B",
+   "words": [
+    "feed：〜にえさをあげる",
+    "pond：池",
+    "keep A with you：Aを持っておく"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/iP95p4xoKVk53GoZ742B_f6f5daaa832e.mp3"
+  }
+ ],
+ "listening_277": [
+  {
+   "no": 277,
+   "en": "Which of these laptops belongs to you?",
+   "a": "このノートパソコンのうち、どれが新しいものですか。",
+   "b": "このノートパソコンのうち、どれがあなたのものですか。",
+   "ans": "B",
+   "words": [
+    "which of A：Aのうちどれ",
+    "belong to A：Aのものである",
+    "laptop：ノートパソコン"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/nPczCjzI2devNBz1zQrb_09a4baa55435.mp3"
+  },
+  {
+   "no": 278,
+   "en": "Man: Excuse me, I think I left my umbrella on the bus this morning. Woman: What color is it? Man: It's dark green with a wooden handle.",
+   "a": "男性:すみません、今朝バスに傘を忘れたようなのですが。女性:何色ですか。男性:濃い緑色で、木の持ち手がついています。",
+   "b": "男性:すみません、今朝電車に傘を忘れたようなのですが。女性:何色ですか。男性:濃い緑色で、木の持ち手がついています。",
+   "ans": "A",
+   "words": [
+    "leave A on B：AをBに置き忘れる",
+    "dark green：濃い緑色",
+    "handle：持ち手"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/XrExE9yKIg1WjnnlVkGX_e8f097ed1e25.mp3"
+  }
+ ],
+ "listening_279": [
+  {
+   "no": 279,
+   "en": "Should I print the agenda before the meeting?",
+   "a": "会議の前に、議題を印刷しておきましょうか。",
+   "b": "会議の前に、議題を変更しておきましょうか。",
+   "ans": "A",
+   "words": [
+    "Should I ～?：〜しましょうか",
+    "agenda：議題、予定表",
+    "print：印刷する"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/hpp4J3VqNfWAUOO0d1Us_c204d0fdb7fc.mp3"
+  },
+  {
+   "no": 280,
+   "en": "Hi, this is Jason from Oak Furniture. Your new sofa will arrive on Wednesday, but our truck can't enter your street. Could you call me to choose a meeting point?",
+   "a": "オーク家具のジェイソンです。新しいソファは火曜日に届きますが、トラックがお宅の前の通りに入れません。待ち合わせ場所を決めるため、お電話いただけますか。",
+   "b": "オーク家具のジェイソンです。新しいソファは水曜日に届きますが、トラックがお宅の前の通りに入れません。待ち合わせ場所を決めるため、お電話いただけますか。",
+   "ans": "B",
+   "words": [
+    "furniture：家具",
+    "enter：〜に入る",
+    "meeting point：待ち合わせ場所"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/JBFqnCBsd6RMkjVDRZzb_9a5c0cf6f650.mp3"
+  }
+ ],
+ "listening_281": [
+  {
+   "no": 281,
+   "en": "Who left the lights on in the storage room?",
+   "a": "倉庫の電気をつけっぱなしにしたのは誰ですか。",
+   "b": "倉庫のカギをあけっぱなしにしたのは誰ですか。",
+   "ans": "A",
+   "words": [
+    "leave A on：Aをつけたままにする",
+    "light：電気、明かり",
+    "storage room：倉庫、物置"
+   ],
+   "accent": "🇦🇺 オーストラリア英語",
+   "audio": "audio/IKne3meq5aSn9XLyUdCD_76ebdcf35a90.mp3"
+  },
+  {
+   "no": 282,
+   "en": "Woman: Have you tried the new curry in the cafeteria? Man: Not yet. Is it spicy? Woman: A little, but it sells out by twelve thirty, so go early.",
+   "a": "女性:食堂の新しいカレー、もう食べた?男性:まだ。辛いの?女性:少しね。でも1時半には売り切れるから、早めに行って。",
+   "b": "女性:食堂の新しいカレー、もう食べた?男性:まだ。辛いの?女性:少しね。でも12時半には売り切れるから、早めに行って。",
+   "ans": "B",
+   "words": [
+    "cafeteria：社員食堂、食堂",
+    "spicy：辛い",
+    "sell out：売り切れる"
+   ],
+   "accent": "🇬🇧 イギリス英語",
+   "audio": "audio/Xb7hH8MSUJpSbSDYk0k2_b5d274e6c1b4.mp3"
+  }
+ ],
+ "listening_283": [
+  {
+   "no": 283,
+   "en": "How late is the pharmacy open tonight?",
+   "a": "今夜、薬局は何時に開きますか。",
+   "b": "今夜、薬局は何時まで開いていますか。",
+   "ans": "B",
+   "words": [
+    "How late ～?：何時まで〜",
+    "pharmacy：薬局",
+    "open：開いている"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/EXAVITQu4vr4xnSDxMaL_8d7eeb02daf5.mp3"
+  },
+  {
+   "no": 284,
+   "en": "Before we start walking, please check your shoes and fill your water bottles. The trail is about six kilometers long, and we'll stop for lunch at the waterfall.",
+   "a": "歩き始める前に、靴を確認して水筒に水を入れてください。道は約6キロで、滝のところで昼食の休憩をとります。",
+   "b": "歩き始める前に、靴を確認して水筒に水を入れてください。道は約6キロで、湖のところで昼食の休憩をとります。",
+   "ans": "A",
+   "words": [
+    "fill A：Aをいっぱいにする",
+    "trail：(山などの)道",
+    "waterfall：滝"
+   ],
+   "accent": "🇺🇸 アメリカ英語",
+   "audio": "audio/cjVigY5qzO86Huf0OWal_2040eab35649.mp3"
   }
  ]
 }
