@@ -9510,5 +9510,987 @@
       "note": "TOEICによく出る会社・生活の英語を、音声つきで",
       "url": "https://link.amazon/B09qOB6Ou"
     }
+  },
+  {
+    "id": 201,
+    "title": "大掃除で使える英語5選",
+    "hook": "今日こそ片づけるぞ!という日に🧹",
+    "items": [
+      [
+        "I'm decluttering my closet.",
+        "クローゼットを断捨離中",
+        "I'm decluttering my closet this weekend.",
+        "この週末はクローゼットの断捨離をするよ",
+        "👕"
+      ],
+      [
+        "Where does this go?",
+        "これ、どこにしまう?",
+        "Where does this go? — On the top shelf.",
+        "これ、どこにしまう?— 一番上の棚",
+        "📦"
+      ],
+      [
+        "wipe down",
+        "(表面を)ふく",
+        "Can you wipe down the windows?",
+        "窓をふいてくれる?",
+        "🪟"
+      ],
+      [
+        "It's spotless!",
+        "ぴかぴか!",
+        "Wow, the kitchen is spotless!",
+        "わあ、キッチンがぴかぴか!",
+        "✨"
+      ],
+      [
+        "Let's toss it.",
+        "捨てちゃおう",
+        "We never use this pan. Let's toss it.",
+        "このフライパン全然使わないね。捨てちゃおう",
+        "🗑️"
+      ]
+    ],
+    "closing": "toss は「ぽいっと捨てる」。throw away より軽い言い方📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 202,
+    "title": "TOEICで出る「銀行・口座」英語5選",
+    "hook": "窓口や留守電の問題で、よく聞く言葉🏦",
+    "items": [
+      [
+        "open an account",
+        "口座を開く",
+        "I'd like to open an account, please.",
+        "口座を開きたいのですが",
+        "📘"
+      ],
+      [
+        "withdraw",
+        "(お金を)引き出す",
+        "You can withdraw cash until nine.",
+        "9時まで現金を引き出せます",
+        "💴"
+      ],
+      [
+        "transfer",
+        "送金する・振り込む",
+        "I transferred the rent this morning.",
+        "今朝、家賃を振り込んだ",
+        "🔁"
+      ],
+      [
+        "account balance",
+        "口座の残高",
+        "Check your account balance in the app.",
+        "残高はアプリで確認してください",
+        "📱"
+      ],
+      [
+        "interest rate",
+        "金利",
+        "The interest rate went up last month.",
+        "先月、金利が上がった",
+        "📈"
+      ]
+    ],
+    "closing": "withdraw ⇔ deposit(預ける)をセットで📌",
+    "book": {
+      "name": "TOEIC L&Rテスト 聞いて覚える頻出英語フレーズ キクフレ",
+      "note": "TOEICによく出る会社・生活の英語を、音声つきで",
+      "url": "https://link.amazon/B09qOB6Ou"
+    }
+  },
+  {
+    "id": 203,
+    "title": "「ついてない…」の英語5選",
+    "hook": "なにをやってもうまくいかない日、ありますよね🌧️",
+    "items": [
+      [
+        "It's not my day.",
+        "今日はついてない",
+        "I missed my bus again. It's not my day.",
+        "またバスを逃した。今日はついてない",
+        "🚌"
+      ],
+      [
+        "Of all days!",
+        "よりによって今日!",
+        "The elevator broke today, of all days!",
+        "よりによって今日、エレベーターが故障!",
+        "🛗"
+      ],
+      [
+        "Not again.",
+        "またか…",
+        "Not again. My phone froze.",
+        "またか…。スマホが固まった",
+        "📵"
+      ],
+      [
+        "I jinxed it.",
+        "言ったそばからこれだ",
+        "I said it wouldn't rain. I jinxed it.",
+        "雨は降らないって言ったのに。言ったそばからこれだ",
+        "☔"
+      ],
+      [
+        "Things can only get better.",
+        "あとは良くなるだけ",
+        "Cheer up. Things can only get better.",
+        "元気出して。あとは良くなるだけだよ",
+        "🌈"
+      ]
+    ],
+    "closing": "最後の1つは、落ちこんでいる人への声かけにも📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 204,
+    "title": "帰省で使える英語5選",
+    "hook": "久しぶりの実家、英語で話すなら?🚄",
+    "items": [
+      [
+        "visit my folks",
+        "親に会いに行く",
+        "I'm visiting my folks for New Year's.",
+        "お正月は親に会いに行くよ",
+        "🏠"
+      ],
+      [
+        "There's no place like home.",
+        "やっぱり家が一番",
+        "I can finally relax. There's no place like home.",
+        "やっとくつろげる。やっぱり家が一番",
+        "🛋️"
+      ],
+      [
+        "home cooking",
+        "家庭の味・手料理",
+        "I really missed home cooking.",
+        "家庭の味がほんとに恋しかった",
+        "🍲"
+      ],
+      [
+        "Nothing has changed.",
+        "何も変わってないね",
+        "I love this town. Nothing has changed.",
+        "この町が好き。何も変わってない",
+        "🏘️"
+      ],
+      [
+        "I'll be back soon.",
+        "また近いうちに帰るね",
+        "Take care, Mom. I'll be back soon.",
+        "お母さん、元気でね。また近いうちに帰るね",
+        "👋"
+      ]
+    ],
+    "closing": "folks は「家族・両親」。parents よりあたたかい響き📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 205,
+    "title": "「気が変わった」の英語5選",
+    "hook": "さっきはそう言ったけど、やっぱり…🙈",
+    "items": [
+      [
+        "I changed my mind.",
+        "気が変わった",
+        "I changed my mind. I'll have the pasta.",
+        "気が変わった。パスタにする",
+        "🍝"
+      ],
+      [
+        "On second thought,",
+        "やっぱり(考え直すと)",
+        "On second thought, let's stay home.",
+        "やっぱり家にいようか",
+        "🤔"
+      ],
+      [
+        "Actually, scratch that.",
+        "あ、今のなしで",
+        "Two coffees... actually, scratch that. Three.",
+        "コーヒー2つ…あ、今のなしで。3つ",
+        "✋"
+      ],
+      [
+        "I'm having second thoughts.",
+        "迷いが出てきた",
+        "I'm having second thoughts about moving.",
+        "引っ越すかどうか、迷いが出てきた",
+        "😟"
+      ],
+      [
+        "I take it back.",
+        "前言撤回",
+        "It's easy. — I take it back. It's really hard.",
+        "簡単だよ。— 前言撤回。すごく難しい",
+        "🔙"
+      ]
+    ],
+    "closing": "mind は「心」より「考え」。change my mind で覚えよう📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 206,
+    "title": "「ハマってる」の英語5選",
+    "hook": "最近、なにに夢中ですか?😍",
+    "items": [
+      [
+        "I'm really into ~",
+        "〜にすごくハマってる",
+        "I'm really into baking these days.",
+        "最近お菓子作りにすごくハマってる",
+        "🧁"
+      ],
+      [
+        "I'm hooked.",
+        "やみつき",
+        "I watched one episode, and now I'm hooked.",
+        "1話見たら、もうやみつき",
+        "🎣"
+      ],
+      [
+        "I can't get enough of ~",
+        "〜はいくらでもいける",
+        "I can't get enough of this song.",
+        "この曲、何回でも聴ける",
+        "🎶"
+      ],
+      [
+        "It's my new favorite.",
+        "最近のお気に入り",
+        "Try this tea. It's my new favorite.",
+        "このお茶飲んでみて。最近のお気に入り",
+        "🍵"
+      ],
+      [
+        "It grew on me.",
+        "だんだん好きになった",
+        "I didn't like the color, but it grew on me.",
+        "その色は好きじゃなかったけど、だんだん好きになった",
+        "🌱"
+      ]
+    ],
+    "closing": "hook は「釣り針」。ひっかかって離れられない感じ📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 207,
+    "title": "写真を撮るときの英語5選",
+    "hook": "旅先でも、年末の集まりでも使える📸",
+    "items": [
+      [
+        "Say cheese!",
+        "はい、チーズ!",
+        "Everyone ready? Say cheese!",
+        "みんな準備いい?はい、チーズ!",
+        "🧀"
+      ],
+      [
+        "Could you take our picture?",
+        "写真を撮ってもらえますか?",
+        "Excuse me, could you take our picture?",
+        "すみません、写真を撮ってもらえますか?",
+        "🙏"
+      ],
+      [
+        "Squeeze in!",
+        "もっと寄って!",
+        "You're out of the frame. Squeeze in!",
+        "はみ出してるよ。もっと寄って!",
+        "👨‍👩‍👧"
+      ],
+      [
+        "One more, just in case.",
+        "念のためもう1枚",
+        "Great! One more, just in case.",
+        "いいね!念のためもう1枚",
+        "📷"
+      ],
+      [
+        "I blinked.",
+        "目をつぶっちゃった",
+        "Can we take it again? I blinked.",
+        "撮り直していい?目をつぶっちゃった",
+        "😆"
+      ]
+    ],
+    "closing": "squeeze は「ぎゅっとしぼる」。ぎゅっとつめて入る感じ📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 208,
+    "title": "TOEICで出る「病院・予約」英語5選",
+    "hook": "電話の会話で、毎回のように出る場面🏥",
+    "items": [
+      [
+        "make an appointment",
+        "予約を取る",
+        "I'd like to make an appointment for Friday.",
+        "金曜に予約を取りたいのですが",
+        "📅"
+      ],
+      [
+        "medical checkup",
+        "健康診断",
+        "All employees get a free medical checkup.",
+        "社員は全員、無料で健康診断を受けられる",
+        "🩺"
+      ],
+      [
+        "fill out a form",
+        "用紙に記入する",
+        "Please fill out this form while you wait.",
+        "お待ちの間にこの用紙にご記入ください",
+        "📝"
+      ],
+      [
+        "pharmacy",
+        "薬局",
+        "The pharmacy is across from the station.",
+        "薬局は駅の向かいにあります",
+        "💊"
+      ],
+      [
+        "insurance card",
+        "保険証",
+        "Did you bring your insurance card?",
+        "保険証はお持ちですか?",
+        "💳"
+      ]
+    ],
+    "closing": "人と会う約束・診察は appointment、席や部屋は reservation📌",
+    "book": {
+      "name": "TOEIC L&Rテスト 聞いて覚える頻出英語フレーズ キクフレ",
+      "note": "TOEICによく出る会社・生活の英語を、音声つきで",
+      "url": "https://link.amazon/B09qOB6Ou"
+    }
+  },
+  {
+    "id": 209,
+    "title": "「内緒だよ」の英語5選",
+    "hook": "ここだけの話、英語でこっそり🤫",
+    "items": [
+      [
+        "Keep it to yourself.",
+        "内緒にしておいて",
+        "I'm changing jobs. Keep it to yourself.",
+        "転職するんだ。内緒にしておいて",
+        "🤐"
+      ],
+      [
+        "My lips are sealed.",
+        "絶対言わない",
+        "Don't tell Mia. — My lips are sealed.",
+        "ミアには言わないで。— 絶対言わない",
+        "👄"
+      ],
+      [
+        "It's a secret.",
+        "秘密だよ",
+        "What's in the box? — It's a secret.",
+        "箱の中身は?— 秘密",
+        "🎁"
+      ],
+      [
+        "You didn't hear it from me.",
+        "私から聞いたって言わないでね",
+        "They're closing the café. You didn't hear it from me.",
+        "あのカフェ閉店するって。私から聞いたって言わないでね",
+        "👂"
+      ],
+      [
+        "I won't tell a soul.",
+        "誰にも言わない",
+        "Trust me. I won't tell a soul.",
+        "信じて。誰にも言わないから",
+        "🙊"
+      ]
+    ],
+    "closing": "lips are sealed =「くちびるに封をした」。絵が浮かぶと忘れない📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 210,
+    "title": "大晦日に使える英語5選",
+    "hook": "今年最後の日。誰に、なんて伝えますか?🔔",
+    "items": [
+      [
+        "It's New Year's Eve!",
+        "今日は大晦日!",
+        "It's New Year's Eve! Let's eat soba.",
+        "今日は大晦日!おそばを食べよう",
+        "🍜"
+      ],
+      [
+        "stay up till midnight",
+        "夜中の12時まで起きてる",
+        "Can the kids stay up till midnight?",
+        "子どもたち、12時まで起きててもいい?",
+        "🌙"
+      ],
+      [
+        "count down to ~",
+        "〜に向けてカウントダウンする",
+        "We counted down to the new year together.",
+        "みんなで新年へのカウントダウンをした",
+        "⏳"
+      ],
+      [
+        "What a year!",
+        "すごい一年だったね!",
+        "Two trips and a new job. What a year!",
+        "旅行2回に転職。すごい一年だったね!",
+        "🎢"
+      ],
+      [
+        "See you next year!",
+        "また来年!",
+        "Bye! See you next year!",
+        "じゃあね!また来年!",
+        "👋"
+      ]
+    ],
+    "closing": "12/31は New Year's Eve。eve は「前の日」のこと📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 211,
+    "reveal": true,
+    "title": "英検準1級の必須単語②",
+    "hook": "「見たことあるけど…」で止まっていませんか?👀",
+    "items": [
+      [
+        "deliberate",
+        "意図的な",
+        "It was a deliberate mistake to test us.",
+        "それは私たちを試すための意図的なまちがいだった",
+        "🎯"
+      ],
+      [
+        "plausible",
+        "もっともらしい",
+        "Her excuse sounded plausible.",
+        "彼女の言い訳はもっともらしく聞こえた",
+        "🤨"
+      ],
+      [
+        "diminish",
+        "減る・小さくなる",
+        "My interest in the show slowly diminished.",
+        "その番組への興味はだんだん薄れていった",
+        "📉"
+      ]
+    ],
+    "closing": "3つとも言えた人は、準1級の長文がぐっと楽に💪",
+    "book": {
+      "name": "大学入試英単語 OVERSIGHT",
+      "note": "「見たことはあるのに訳せない」単語をクイズ形式で",
+      "url": "https://link.amazon/B0H2BMN624"
+    }
+  },
+  {
+    "id": 212,
+    "title": "「笑える」の英語5選",
+    "hook": "ツボに入ったとき、funny だけじゃもったいない😂",
+    "items": [
+      [
+        "That's hilarious!",
+        "めっちゃウケる!",
+        "You wore two different shoes? That's hilarious!",
+        "左右ちがう靴をはいてたの?めっちゃウケる!",
+        "👟"
+      ],
+      [
+        "I can't stop laughing.",
+        "笑いが止まらない",
+        "Look at this video. I can't stop laughing.",
+        "この動画見て。笑いが止まらない",
+        "🤣"
+      ],
+      [
+        "You crack me up.",
+        "ほんと笑わせてくれるね",
+        "You crack me up with those jokes.",
+        "その冗談、ほんと笑わせてくれるね",
+        "🥚"
+      ],
+      [
+        "I laughed so hard I cried.",
+        "笑いすぎて涙出た",
+        "His speech was great. I laughed so hard I cried.",
+        "彼のスピーチ最高。笑いすぎて涙出た",
+        "😭"
+      ],
+      [
+        "What's so funny?",
+        "何がそんなにおかしいの?",
+        "Why are you smiling? What's so funny?",
+        "なんで笑ってるの?何がそんなにおかしいの?",
+        "🙃"
+      ]
+    ],
+    "closing": "funny より強いのが hilarious。発音は「ヒレアリアス」📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 213,
+    "title": "お正月に使える英語5選",
+    "hook": "あけましておめでとうございます🎍",
+    "items": [
+      [
+        "Happy New Year!",
+        "あけましておめでとう!",
+        "Happy New Year! Did you sleep well?",
+        "あけましておめでとう!よく眠れた?",
+        "🌅"
+      ],
+      [
+        "the first sunrise of the year",
+        "初日の出",
+        "We got up early to see the first sunrise of the year.",
+        "初日の出を見るために早起きした",
+        "☀️"
+      ],
+      [
+        "visit a shrine",
+        "神社にお参りする",
+        "We visit a shrine on January 1.",
+        "1月1日は神社にお参りする",
+        "⛩️"
+      ],
+      [
+        "make a wish",
+        "願いごとをする",
+        "Close your eyes and make a wish.",
+        "目をとじて、願いごとをして",
+        "🙏"
+      ],
+      [
+        "All the best for the new year.",
+        "新年もお元気で",
+        "All the best for the new year, Emma.",
+        "エマ、新年もお元気で",
+        "💌"
+      ]
+    ],
+    "closing": "年が明けたら A をつけずに Happy New Year! でOK📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 214,
+    "title": "「初めて」を伝える英語5選",
+    "hook": "今年、初めてやってみたいことは?🌟",
+    "items": [
+      [
+        "It's my first time.",
+        "初めてなんです",
+        "Have you been here before? — No, it's my first time.",
+        "来たことある?— いいえ、初めてです",
+        "🔰"
+      ],
+      [
+        "I've never tried ~",
+        "〜はやったことがない",
+        "I've never tried yoga before.",
+        "ヨガは一度もやったことがない",
+        "🧘"
+      ],
+      [
+        "I'm new to this.",
+        "これは初心者なんです",
+        "Sorry, I'm new to this. Can you show me?",
+        "すみません、初心者で。教えてくれますか?",
+        "🙋"
+      ],
+      [
+        "There's a first time for everything.",
+        "何事にも初めてはある",
+        "Me, skiing? Well, there's a first time for everything.",
+        "私がスキー?まあ、何事にも初めてはあるか",
+        "⛷️"
+      ],
+      [
+        "Beginner's luck!",
+        "初心者の幸運だね!",
+        "I won! — That's just beginner's luck!",
+        "勝った!— それはただの初心者の幸運だよ!",
+        "🍀"
+      ]
+    ],
+    "closing": "旅先でも職場でも、It's my first time. は出番が多い📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 215,
+    "title": "「また今度ね」の英語5選",
+    "hook": "さみしくならない、気持ちのいい別れぎわに👋",
+    "items": [
+      [
+        "Some other time.",
+        "また別のときにね",
+        "I'm busy tonight. Some other time?",
+        "今夜は忙しくて。また別のときに?",
+        "🗓️"
+      ],
+      [
+        "Next time for sure.",
+        "次はぜったいね",
+        "I couldn't come today. Next time for sure!",
+        "今日は行けなかったけど、次はぜったいね!",
+        "🤙"
+      ],
+      [
+        "I'll see you around.",
+        "またどこかで",
+        "It was nice talking to you. I'll see you around.",
+        "話せてよかった。またどこかで",
+        "🚶"
+      ],
+      [
+        "Don't be a stranger.",
+        "また連絡してね",
+        "Come back anytime. Don't be a stranger!",
+        "いつでも来てね。また連絡してよ!",
+        "📱"
+      ],
+      [
+        "Until next time!",
+        "それじゃ、また次回!",
+        "Thanks for coming. Until next time!",
+        "来てくれてありがとう。それじゃ、また次回!",
+        "✨"
+      ]
+    ],
+    "closing": "Don't be a stranger. は「他人みたいにならないでね」📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 216,
+    "title": "学校英語 vs ネイティブ英語5選⑤",
+    "hook": "まちがいじゃない。でも、会話ではこっちが自然👇",
+    "items": [
+      [
+        "How have you been?",
+        "元気だった?(久しぶりの相手に)",
+        "Hi, Tom! How have you been?",
+        "やあトム!元気だった?",
+        "🙂"
+      ],
+      [
+        "I'm off to ~",
+        "〜に行ってくる(I'm going to のかわりに)",
+        "I'm off to the gym. See you!",
+        "ジムに行ってくる。またね!",
+        "🏃"
+      ],
+      [
+        "I've got you covered.",
+        "まかせて(I will help you. のかわりに)",
+        "I forgot my wallet. — I've got you covered.",
+        "財布忘れた。— まかせて",
+        "💳"
+      ],
+      [
+        "Wanna come?",
+        "来る?(Do you want to come? のかわりに)",
+        "We're getting ramen. Wanna come?",
+        "ラーメン食べに行くよ。来る?",
+        "🍜"
+      ],
+      [
+        "You bet.",
+        "もちろん(Of course. のかわりに)",
+        "Can you pick me up? — You bet.",
+        "迎えに来てくれる?— もちろん",
+        "👌"
+      ]
+    ],
+    "closing": "wanna は書くときより、話すとき・メッセージ向き📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 217,
+    "title": "TOEICで出る「表彰・スピーチ」英語5選",
+    "hook": "Part 4 のトークで定番の場面🏆",
+    "items": [
+      [
+        "It is my pleasure to ~",
+        "〜できて光栄です",
+        "It is my pleasure to introduce our guest.",
+        "ゲストをご紹介できて光栄です",
+        "🎤"
+      ],
+      [
+        "outstanding",
+        "とてもすぐれた",
+        "She received a prize for outstanding service.",
+        "彼女はすぐれた接客で賞を受けた",
+        "🌟"
+      ],
+      [
+        "dedication",
+        "献身・熱心さ",
+        "Thank you for your dedication to this team.",
+        "このチームへの献身に感謝します",
+        "🤝"
+      ],
+      [
+        "recognize",
+        "(功績を)たたえる",
+        "Tonight we recognize five employees.",
+        "今夜は5人の社員をたたえます",
+        "👏"
+      ],
+      [
+        "Please join me in ~ing",
+        "一緒に〜しましょう",
+        "Please join me in welcoming Dr. Reed.",
+        "一緒にリード博士をお迎えしましょう",
+        "🙌"
+      ]
+    ],
+    "closing": "recognize の「たたえる」は、表彰の場面のカギ📌",
+    "book": {
+      "name": "TOEIC L&Rテスト 聞いて覚える頻出英語フレーズ キクフレ",
+      "note": "TOEICによく出る会社・生活の英語を、音声つきで",
+      "url": "https://link.amazon/B09qOB6Ou"
+    }
+  },
+  {
+    "id": 218,
+    "title": "「食べすぎた…」ときの英語5選",
+    "hook": "お正月あるある、英語で言ってみよう🍡",
+    "items": [
+      [
+        "I went overboard.",
+        "やりすぎちゃった",
+        "I went overboard at the buffet.",
+        "ビュッフェで食べすぎちゃった",
+        "🍽️"
+      ],
+      [
+        "My pants feel tight.",
+        "ズボンがきつい",
+        "My pants feel tight after the holidays.",
+        "休み明け、ズボンがきつい",
+        "👖"
+      ],
+      [
+        "I need to watch what I eat.",
+        "食べるものに気をつけないと",
+        "I need to watch what I eat this month.",
+        "今月は食べるものに気をつけないと",
+        "🥗"
+      ],
+      [
+        "I'm skipping dinner.",
+        "夕飯は抜く",
+        "Lunch was huge. I'm skipping dinner.",
+        "お昼がすごい量だった。夕飯は抜くよ",
+        "🙅"
+      ],
+      [
+        "It was worth every calorie.",
+        "カロリー分の価値はあった",
+        "That cake was worth every calorie.",
+        "あのケーキはカロリー分の価値があった",
+        "🍰"
+      ]
+    ],
+    "closing": "go overboard は「船から落ちる」→「やりすぎる」📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 219,
+    "title": "「夜ふかしした」の英語5選",
+    "hook": "休みの終わり、生活リズムは大丈夫?🦉",
+    "items": [
+      [
+        "I'm a night owl.",
+        "夜型なんだ",
+        "I'm a night owl. I work best after ten.",
+        "夜型なんだ。10時すぎが一番はかどる",
+        "🦉"
+      ],
+      [
+        "I was up late.",
+        "遅くまで起きてた",
+        "I was up late reading a novel.",
+        "小説を読んで遅くまで起きてた",
+        "📖"
+      ],
+      [
+        "I couldn't fall asleep.",
+        "寝つけなかった",
+        "I had coffee at night and couldn't fall asleep.",
+        "夜にコーヒーを飲んで寝つけなかった",
+        "☕"
+      ],
+      [
+        "My sleep schedule is a mess.",
+        "生活リズムがめちゃくちゃ",
+        "After the holidays, my sleep schedule is a mess.",
+        "休み明けで生活リズムがめちゃくちゃ",
+        "🌀"
+      ],
+      [
+        "I need an early night.",
+        "今日は早く寝なきゃ",
+        "Work starts tomorrow. I need an early night.",
+        "明日から仕事。今日は早く寝なきゃ",
+        "🛏️"
+      ]
+    ],
+    "closing": "反対の「朝型」は an early bird🐦",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 220,
+    "reveal": true,
+    "title": "知ってる単語の意外な意味⑤",
+    "hook": "address に「取り組む」の意味があるの、覚えてる?では、この3つは?🤔",
+    "items": [
+      [
+        "company",
+        "一緒にいること・仲間",
+        "Thanks for tonight. I enjoyed your company.",
+        "今夜はありがとう。一緒にいて楽しかった",
+        "👫"
+      ],
+      [
+        "bear",
+        "耐える",
+        "I can't bear the noise anymore.",
+        "もうこの騒音には耐えられない",
+        "🐻"
+      ],
+      [
+        "stand for",
+        "〜を表す",
+        "What does the M stand for?",
+        "その M は何を表しているの?",
+        "🔤"
+      ]
+    ],
+    "closing": "いくつわかった?コメントで教えてね💬",
+    "book": {
+      "name": "大学入試英単語 OVERSIGHT",
+      "note": "「見たことはあるのに訳せない」単語をクイズ形式で",
+      "url": "https://link.amazon/B0H2BMN624"
+    }
+  },
+  {
+    "id": 221,
+    "title": "「明日から仕事…」の英語5選",
+    "hook": "休みの最後の夜、みんな同じ気持ち🥲",
+    "items": [
+      [
+        "The holidays flew by.",
+        "休みがあっという間だった",
+        "The holidays flew by this year.",
+        "今年は休みがあっという間だった",
+        "💨"
+      ],
+      [
+        "Back to reality.",
+        "現実に戻るか…",
+        "It was a great trip. Back to reality now.",
+        "最高の旅行だった。さて現実に戻るか",
+        "🏢"
+      ],
+      [
+        "I'm not ready for this.",
+        "まだ心の準備が…",
+        "Work tomorrow? I'm not ready for this.",
+        "明日仕事?まだ心の準備が…",
+        "😮‍💨"
+      ],
+      [
+        "I wish I had one more day.",
+        "あと1日休みがあれば",
+        "I wish I had one more day to relax.",
+        "ゆっくりできる日があと1日あればなあ",
+        "🛌"
+      ],
+      [
+        "Let's ease into it.",
+        "ゆっくり慣らしていこう",
+        "It's the first day back. Let's ease into it.",
+        "休み明け初日だし、ゆっくり慣らしていこう",
+        "🐢"
+      ]
+    ],
+    "closing": "明日がつらい人に、最後の1つを送ってあげてね📌",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
   }
 ]
