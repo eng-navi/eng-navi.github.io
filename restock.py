@@ -66,6 +66,10 @@ def main():
             print(f"■ No.{no} の予約に失敗\n" + out[-400:])
             sys.exit(1)
         print(f"予約 No.{no} {at}")
+        if args[0] in ("seidoku", "mimitore") and no < 900:  # TikTok の表紙(大きい英文)つきの動画も作る(2026-12-16)
+            code, out = run([VPY, "tiktok_cover.py", "make", args[0], str(no)])
+            if code != 0:
+                print(f"⚠ No.{no} の TikTok 表紙つき動画を作れませんでした(TikTok は元の動画の 2.5 秒目を表紙にします)\n" + out[-300:])
 
     # 3) commit + push
     if push:

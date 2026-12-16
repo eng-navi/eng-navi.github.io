@@ -154,7 +154,8 @@ def tiktok_channel(key, name="quizify_english"):
     return next(c["id"] for c in chs if c["service"] == "tiktok" and c["name"] == name)
 
 
-def send_tiktok(video_url, caption, due=None, channel="quizify_english", key_env="BUFFER_TIKTOK_API_KEY"):
+def send_tiktok(video_url, caption, due=None, channel="quizify_english", key_env="BUFFER_TIKTOK_API_KEY", cover_ms=None, draft=False):
+    # cover_ms:TikTok の表紙にするコマ(ミリ秒)。tiktok_cover.py の表紙つき動画は 0(2026-12-16)
     # TikTok は別の無料アカウント(YouTube だけ有料のアカウントに置いている)。
     # 無料は1アカウント3チャンネルまでなので、2つ目の Buffer は BUFFER_TIKTOK2_API_KEY(耳トレ用 engbites)
     key = os.environ.get(key_env)
@@ -165,7 +166,8 @@ def send_tiktok(video_url, caption, due=None, channel="quizify_english", key_env
         res = gql(MUTATION, {"input": {
             "channelId": tiktok_channel(key, channel), "text": tiktok_text(caption), "schedulingType": "automatic",
             **({"mode": "customScheduled", "dueAt": due} if due else {"mode": "shareNow"}),
-            "assets": [{"video": {"url": video_url}}],
+            **({"saveToDraft": True} if draft else {}),
+            "assets": [{"video": {"url": video_url, **({"metadata": {"thumbnailOffset": int(cover_ms)}} if cover_ms is not None else {})}}],
         }}, key)
         out = (res.get("data") or {}).get("createPost") or {}
         if out.get("post"):

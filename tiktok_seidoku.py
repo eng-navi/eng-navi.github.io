@@ -35,6 +35,24 @@ def text_for(no):
     return f"{body}\n\n━━ 答えと解説 ━━\n{t['comment']}\n\n{music}".strip()
 
 
+DONE_FILES = []
+
+
+def cover_video(acc, no, url):
+    """表紙つきの動画(docs/tiktok/、tiktok_cover.py make で作る)が公開されていればそれを表紙0ミリ秒で。
+    なければ元の動画で、最初の白いコマを避けて 2.5 秒目を表紙に(2026-12-16)"""
+    import urllib.request
+    tv = ROOT / "docs" / "tiktok" / f"{acc}_{no:03d}.mp4"
+    if tv.exists():
+        u = f"{SITE}/tiktok/{tv.name}"
+        try:
+            urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=20)
+            return u, 0, tv
+        except Exception:
+            print(f"表紙つきの動画がまだ公開されていないので元の動画で出します: {u}")
+    return url, 2500, None
+
+
 def run():
     st = load()
     now = datetime.now(post.JST)
@@ -50,10 +68,14 @@ def run():
         print("TikTok(seidoku):前の投稿から2時間たっていないので待ちます"); return False
     if done_today >= due:
         print(f"TikTok(seidoku):次の時刻まで待ちます(今日 {done_today} 本)"); return False
-    pid = youtube_buffer.send_tiktok(f"{SITE}/seidoku/seidoku_{nxt:03d}.mp4", text_for(nxt), channel="seidoku.lab")
+    url, cover_ms, tv = cover_video("seidoku", nxt, f"{SITE}/seidoku/seidoku_{nxt:03d}.mp4")
+    pid = youtube_buffer.send_tiktok(url, text_for(nxt), channel="seidoku.lab", cover_ms=cover_ms)
     if not pid:
         return False
     st["last"] = nxt
+    if tv:
+        tv.unlink()  # 表紙つきの動画は送ったら消す(サイトを重くしない)
+        DONE_FILES.append(str(tv))
     st["log"].append({"no": nxt, "post": pid, "at": now.isoformat(timespec="seconds")})
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=2) + "\n")
     print(f"✓ TikTok(seidoku.lab)に No.{nxt} を出しました")
@@ -69,7 +91,7 @@ if __name__ == "__main__":
             post.git("config", "user.email", "41898299+github-actions[bot]@users.noreply.github.com")
         if run():
             import manga_post as mp
-            mp.push([str(STATE)], "TikTok(seidoku.lab)に投稿")
+            mp.push([str(STATE)] + DONE_FILES, "TikTok(seidoku.lab)に投稿")
     else:
         st = load()
         print("最後に出した No.", st["last"], "/ 記録", len(st["log"]), "本")

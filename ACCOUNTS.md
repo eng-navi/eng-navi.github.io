@@ -155,6 +155,7 @@
 - **札の表記(統一)**:文全体の要素は S・V・O・C・M(文字の下・青い札)、カタマリの中の要素は S′・V′・O′・C′・M′(文字の上・スレートグレーの白抜きの小さな札。5色から選択。解説が進んでから出す)。修飾のカタマリは文全体では M。
 
 ## TikTok(Buffer の無料アカウント・BUFFER_TIKTOK_API_KEY)
+- **表紙(2026-12-16 ユーザー):** 差がつく(seidoku.lab)・耳トレ(engbites)は最初のコマが白く、グリッドが「透明」に見えていた → 動画の先頭に0.25秒の表紙(白い方眼+アカウントの色+英文を大きく)を足した TikTok 用の動画を `tiktok_cover.py make <seidoku|mimitore> A B` で docs/tiktok/ に作り、Buffer の thumbnailOffset=0 で表紙にする(送ったら消す)。restock.py が予約のときに自動で作る。なければ元の動画の 2.5 秒目を表紙に。**eng_navi は今のまま**(表紙は足さない)。投稿済みの表紙は API では変えられない。
 - チャンネルが複数(quizify_english=eng_navi の動画 / seidoku.lab)。**投稿先は必ず名前で選ぶ**(youtube_buffer.send_tiktok の channel=)。最初の1つを選ぶと投稿先を間違える(11/29 修正)。
 - **耳トレ → TikTok engbites(テスト・2026-11-29〜)**:2つ目の無料 Buffer(鍵 BUFFER_TIKTOK2_API_KEY)。`tiktok_mimitore.py`(インスタに出た順・1日3本・説明文に答えと解説)。記録 tiktok_mimitore_posted.json。やさしい英文読解の TikTok は再生0が続いたので、使っていなかった engbites でリスニングを試す。
 - seidoku.lab:`tiktok_seidoku.py`(インスタに出た回を番号順に、1日3本 08:00/18:30/21:00・2時間あける・説明文にキャプション+答えと解説)。記録 tiktok_seidoku_posted.json。
