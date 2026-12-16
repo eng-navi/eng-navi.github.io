@@ -20,6 +20,7 @@ PEOPLE = [("person1", False), ("person2", False), ("person3", False), ("person4"
           # (前に英検・TOEIC で使った写真 person8〜13 は「前に見た」と言われたので外した)
           ("person14", False), ("person18", False), ("person15", False), ("person20", True), ("person16", False), ("person19", True),
           ("person17", True), ("person21", False), ("person22", False), ("person23", False), ("person24", False), ("person25", False)]
+RIGHT_EDGE = {"person16"}  # 写真の右端で体が切れている人。画面の右端にぴったり寄せて、切れ目を見せない
 LOG = ROOT / "thumb_people_log.json"  # {人物: [使った動画, ...]}
 
 
@@ -69,7 +70,7 @@ def make(big, sub, n, unit, person, out, seed=3):
     d.text((40, 0 + (330 - size) // 3), big, font=dela(size), fill=(255, 255, 255))
     name, flip = person
     p = cut(name, 640 if not flip else 660, flip)
-    x = W - p.width - (0 if flip else 60)
+    x = W - p.width - (0 if flip or name in RIGHT_EDGE else 60)
     sh = Image.new("RGBA", p.size, (0, 0, 0, 0)); sh.putalpha(p.split()[3].point(lambda v: v * 100 // 255))
     a.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)), (x - 14, H - p.height + 10)); a.alpha_composite(p, (x, H - p.height))
     d = ImageDraw.Draw(a)

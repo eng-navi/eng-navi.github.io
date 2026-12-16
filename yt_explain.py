@@ -74,12 +74,13 @@ def header(base, t, l1, l2, y=50, s1=40, s2=60):
 
 def step_pill(base, t, no, label, x=70, y=60):
     fn, fl = gr.jp(28), gr.jp(34)
-    w = 100 + int(fl.getlength(label)) + 40
+    ex = max(0, int(fn.getlength(no)) + 14 - 72)  # 「No.11」など長い番号は札を広げる(短い番号は前と同じ)
+    w = 100 + ex + int(fl.getlength(label)) + 40
     lay = Image.new("RGBA", (w, 70), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
     g.rounded_rectangle([0, 0, w - 1, 69], 35, fill=BLUE + (255,))
-    g.rounded_rectangle([14, 13, 86, 57], 12, fill=(108, 148, 242, 255))
-    g.text((50, 35), no, font=fn, fill=(255, 255, 255, 255), anchor="mm")
-    g.text((104, 35), label, font=fl, fill=(255, 255, 255, 255), anchor="lm")
+    g.rounded_rectangle([14, 13, 86 + ex, 57], 12, fill=(108, 148, 242, 255))
+    g.text((50 + ex / 2, 35), no, font=fn, fill=(255, 255, 255, 255), anchor="mm")
+    g.text((104 + ex, 35), label, font=fl, fill=(255, 255, 255, 255), anchor="lm")
     appear(base, lay, x, y, t, 0.0, rise=0)
 
 
