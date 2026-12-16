@@ -4939,5 +4939,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 259,
+    "category": "接続詞",
+    "question": "The workshop is open to ( ) new and current employees.",
+    "options": [
+      "both",
+      "either"
+    ],
+    "answer": 1,
+    "translation": "その研修は新入社員と現在の社員の両方が参加できる。",
+    "explanation": "空所のうしろに and があります。\n〈both A and B〉で「AもBも両方」という意味です。\neither は〈either A or B〉の形で使うので、and とは組みません。\n\nしたがって、①both が正解。",
+    "audio": "audio/q259.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
