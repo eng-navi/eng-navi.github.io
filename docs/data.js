@@ -4996,5 +4996,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 262,
+    "category": "代名詞",
+    "question": "The team could not have finished the project without ( ).",
+    "options": [
+      "she",
+      "her"
+    ],
+    "answer": 2,
+    "translation": "彼女がいなければ、チームはそのプロジェクトを終えられなかっただろう。",
+    "explanation": "空所の前に前置詞 without があります。\n前置詞のうしろに代名詞を置くときは目的格を使います。\n\nしたがって、②her が正解。",
+    "audio": "audio/q262.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
