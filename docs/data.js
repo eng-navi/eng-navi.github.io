@@ -4977,5 +4977,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 261,
+    "text": "I wanted to be a pilot as a child, but somewhere along the way, I fell in love with cooking.",
+    "target": "somewhere along the way",
+    "glossary": [
+      "as a child：子どものころ",
+      "somewhere along the way：途中のどこかで、いつのまにか",
+      "fall in love with A：Aが大好きになる"
+    ],
+    "translation": "子どものころはパイロットになりたかったけれど、いつのまにか料理が大好きになっていた。",
+    "explanation": "somewhere along the way は「途中のどこかで、いつのまにか」という意味です。\nthe way は人生や物事の「道のり」を指しています。\nはっきりいつとは言えないけれど、その間に変化が起きた、というときに使います。",
+    "audio": "audio/q261.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
