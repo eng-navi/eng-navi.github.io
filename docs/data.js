@@ -5015,5 +5015,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 263,
+    "category": "分詞",
+    "question": "The kids sat on the floor ( ) by piles of presents.",
+    "options": [
+      "surrounded",
+      "surrounding"
+    ],
+    "answer": 1,
+    "translation": "子どもたちはプレゼントの山に囲まれて床に座っていた。",
+    "explanation": "〈sit + 分詞〉で「〜の状態で座っている」という意味です。\n子どもたちはプレゼントに「囲まれている」ので、受け身の意味の過去分詞を使います。\nうしろの by もヒントです。\n\nしたがって、①surrounded が正解。",
+    "audio": "audio/q263.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
