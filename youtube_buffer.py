@@ -111,7 +111,15 @@ def make_description(caption, topic=None, n=0):
     return head + text[: 4800 - len(note) - len(head)] + note
 
 
+# YouTube ショートに送るのは eng_navi の7秒の2択だけ(2026-12-17)。1日17本に増やしたら合計再生も中央値も落ちたため。
+# 25秒以上の回(耳トレ・差がつく・やさしい・クイズファイ)はインスタ・TikTok だけに出す。戻すときはここに topic を足す
+SHORTS_TOPICS = {"grammar", "idiom", "toeic"}
+
+
 def send(video_url, caption, title=None, privacy="public", due=None, topic=None, n=0):
+    if topic and topic not in SHORTS_TOPICS:
+        print(f"YouTube: {topic} はショートに出さない設定なので送りません(出しすぎ防止)")
+        return None
     if not os.environ.get("BUFFER_API_KEY"):
         print("YouTube: BUFFER_API_KEY がないので送りません")
         return None

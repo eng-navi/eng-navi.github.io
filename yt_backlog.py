@@ -4,7 +4,7 @@
     python3 yt_backlog.py status
 
 - 新しい回(インスタに出たもの)は post.py がその場で YouTube にも送る。ここは #1 からの昔の回だけ
-- 1日の YouTube ショートは 新しい分6本+ここの2本=8本までにする(出しすぎない)
+- 1日の YouTube ショートは eng_navi の新しい分3本(8:00/13:00/19:00)+ここの2本=5本(2026-12-17。出しすぎない)
 """
 import json
 import os
