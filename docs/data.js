@@ -5053,5 +5053,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 265,
+    "category": "関係詞",
+    "question": "The internship was an experience ( ) I learned how to work in a team.",
+    "options": [
+      "where",
+      "which"
+    ],
+    "answer": 1,
+    "translation": "そのインターンは、チームで働く方法を学んだ経験だった。",
+    "explanation": "空所のうしろは I learned how to work in a team と、文が欠けずにそろっています。\nうしろが完全な文のときは関係副詞を使います。\nexperience は「場面・状況」として where で受けることができます。\nwhich だとうしろに名詞が欠けている必要があります。\n\nしたがって、①where が正解。",
+    "audio": "audio/q265.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
