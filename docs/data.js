@@ -5034,5 +5034,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 264,
+    "text": "I turned my bag inside out looking for my house key, but it was in my pocket the whole time.",
+    "target": "turned my bag inside out",
+    "glossary": [
+      "turn A inside out：Aを裏返す、Aをくまなくさがす",
+      "look for A：Aをさがす",
+      "the whole time：その間ずっと"
+    ],
+    "translation": "家の鍵をさがしてかばんをひっくり返したけど、ずっとポケットに入っていた。",
+    "explanation": "turn A inside out は、もとは「Aを裏返す」という意味です。\nそこから「中身を全部出すようにして、くまなくさがす」という意味でも使います。\nここでは、鍵を見つけようとかばんの中をひっくり返してさがした、ということです。",
+    "audio": "audio/q264.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
