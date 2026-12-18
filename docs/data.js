@@ -5072,5 +5072,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 266,
+    "category": "不定詞",
+    "question": "We missed the last ferry. ( ), it started to rain heavily.",
+    "options": [
+      "To make matters worse",
+      "To tell the truth"
+    ],
+    "answer": 1,
+    "translation": "最終のフェリーに乗り遅れた。さらに悪いことに、雨が激しく降り出した。",
+    "explanation": "〈to make matters worse〉は「さらに悪いことに」という意味の独立不定詞です。\nフェリーに乗り遅れたうえに雨、と悪いことが重なっています。\nto tell the truth は「実を言うと」なので、流れに合いません。\n\nしたがって、①To make matters worse が正解。",
+    "audio": "audio/q266.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
