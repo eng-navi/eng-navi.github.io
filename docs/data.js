@@ -5129,5 +5129,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 269,
+    "category": "動名詞",
+    "question": "There is no ( ) what will happen tomorrow.",
+    "options": [
+      "knowing",
+      "to know"
+    ],
+    "answer": 1,
+    "translation": "明日何が起こるかはわからない。",
+    "explanation": "〈There is no + 動名詞〉で「〜することはできない」という意味です。\nThere is no knowing で「知ることはできない、わからない」となります。\n\nしたがって、①knowing が正解。",
+    "audio": "audio/q269.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
