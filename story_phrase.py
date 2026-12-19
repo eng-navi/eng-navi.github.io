@@ -96,6 +96,13 @@ STORIES = [
     ("heres_to_a_great_year", "Here's to a great year!", "いい一年に乾杯!", "Cheers, everyone! Here's to a great year!", "みんな、乾杯!いい一年にしよう!", "Here's to 〜 は乾杯のときの決まり文句"),
     ("i_overdid_it", "I overdid it.", "やりすぎちゃった", "My legs hurt. I overdid it at the gym.", "足が痛い。ジムでやりすぎちゃった", "食べすぎ・運動しすぎ、どちらにも使える"),
     ("back_to_the_grind", "Back to the grind.", "また仕事の日々だ", "The holidays are over. Back to the grind.", "休みは終わり。また仕事の日々だ", "grind =「こつこつ続く大変な仕事」"),
+    ("rise_and_shine", "Rise and shine!", "朝だよ、起きて!", "Rise and shine! Breakfast is ready.", "朝だよ!朝ごはんできてるよ", "明るく起こすときの決まり文句"),
+    ("running_on_empty", "I'm running on empty.", "もう気力ゼロ", "Two exams today. I'm running on empty.", "今日は試験が2つ。もう気力ゼロ", "ガソリンが空のまま走るイメージ"),
+    ("touch_base", "touch base", "連絡を取り合う", "Let's touch base next week.", "来週また連絡を取り合おう", "仕事でもよく使う軽い言い方"),
+    ("beat_around_the_bush", "beat around the bush", "遠回しに言う", "Don't beat around the bush. What happened?", "遠回しにしないで。何があったの?", "やぶのまわりをたたくだけで本題に入らない"),
+    ("hits_the_spot", "That hits the spot.", "これこれ、最高", "Hot soup on a cold day really hits the spot.", "寒い日の熱いスープ、最高", "ちょうど欲しかったものに「命中」"),
+    ("go_the_extra_mile", "go the extra mile", "ひと手間かける", "She always goes the extra mile for her customers.", "彼女はいつもお客さんのためにひと手間かける", "必要な道のりより1マイル多く進むイメージ"),
+    ("get_cold_feet", "get cold feet", "怖じ気づく", "I got cold feet before the interview.", "面接の前に怖じ気づいた", "直前で足がすくむ感じ"),
 ]
 
 

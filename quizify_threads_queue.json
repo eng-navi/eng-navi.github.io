@@ -2238,5 +2238,369 @@
    "sneak",
    "courtesy"
   ]
+ },
+ {
+  "key": "v6_list5_black_117",
+  "at": "2027-01-04 07:00",
+  "kind": "list5_black",
+  "idx": 117,
+  "words": [
+   "alliance",
+   "compliment",
+   "narrowly",
+   "disrupt",
+   "prosper"
+  ]
+ },
+ {
+  "key": "v6_list5_white_61",
+  "at": "2027-01-04 12:00",
+  "kind": "list5_white",
+  "idx": 61,
+  "words": [
+   "a colleague of mine",
+   "be content with A",
+   "take pains to do",
+   "have no option but to do",
+   "commit a crime"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_61",
+  "at": "2027-01-04 18:30",
+  "kind": "list5_listening",
+  "idx": 61,
+  "words": [
+   "out of the office",
+   "a boarding pass",
+   "a sales representative",
+   "a utility bill",
+   "a fire drill"
+  ]
+ },
+ {
+  "key": "v6_list5_black_118",
+  "at": "2027-01-04 21:00",
+  "kind": "list5_black",
+  "idx": 118,
+  "words": [
+   "irrational",
+   "devastate",
+   "virtually",
+   "mobility",
+   "modify"
+  ]
+ },
+ {
+  "key": "v6_list5_black_119",
+  "at": "2027-01-05 07:00",
+  "kind": "list5_black",
+  "idx": 119,
+  "words": [
+   "quota",
+   "exotic",
+   "preservative",
+   "oversee",
+   "disturbance"
+  ]
+ },
+ {
+  "key": "v6_list5_white_62",
+  "at": "2027-01-05 12:00",
+  "kind": "list5_white",
+  "idx": 62,
+  "words": [
+   "come into conflict with A",
+   "heavy traffic",
+   "feed on A",
+   "the human race",
+   "social status"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_62",
+  "at": "2027-01-05 18:30",
+  "kind": "list5_listening",
+  "idx": 62,
+  "words": [
+   "a connecting flight",
+   "an expense report",
+   "a security deposit",
+   "a keynote speaker",
+   "lost and found"
+  ]
+ },
+ {
+  "key": "v6_list5_black_120",
+  "at": "2027-01-05 21:00",
+  "kind": "list5_black",
+  "idx": 120,
+  "words": [
+   "competent",
+   "substitute",
+   "distinguish",
+   "attribute",
+   "passionate"
+  ]
+ },
+ {
+  "key": "v6_list5_black_121",
+  "at": "2027-01-06 07:00",
+  "kind": "list5_black",
+  "idx": 121,
+  "words": [
+   "doom",
+   "precedent",
+   "misleading",
+   "literally",
+   "patent"
+  ]
+ },
+ {
+  "key": "v6_list5_white_63",
+  "at": "2027-01-06 12:00",
+  "kind": "list5_white",
+  "idx": 63,
+  "words": [
+   "reward A for B",
+   "struggle to do",
+   "air pollution",
+   "lose one's balance",
+   "pay the bill"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_63",
+  "at": "2027-01-06 18:30",
+  "kind": "list5_listening",
+  "idx": 63,
+  "words": [
+   "a carry-on bag",
+   "a performance review",
+   "a lease agreement",
+   "light refreshments",
+   "a tracking number"
+  ]
+ },
+ {
+  "key": "v6_list5_black_122",
+  "at": "2027-01-06 21:00",
+  "kind": "list5_black",
+  "idx": 122,
+  "words": [
+   "fatigue",
+   "convey",
+   "intentionally",
+   "indispensable",
+   "aspire"
+  ]
+ },
+ {
+  "key": "v6_list5_black_123",
+  "at": "2027-01-07 07:00",
+  "kind": "list5_black",
+  "idx": 123,
+  "words": [
+   "subsequent",
+   "boast",
+   "faulty",
+   "facilitate",
+   "collaborate"
+  ]
+ },
+ {
+  "key": "v6_list5_white_64",
+  "at": "2027-01-07 12:00",
+  "kind": "list5_white",
+  "idx": 64,
+  "words": [
+   "be in fashion",
+   "on a daily basis",
+   "aim to do",
+   "put A into practice",
+   "develop a strategy"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_64",
+  "at": "2027-01-07 18:30",
+  "kind": "list5_listening",
+  "idx": 64,
+  "words": [
+   "baggage claim",
+   "a job applicant",
+   "renovate A",
+   "an estimate",
+   "a business card"
+  ]
+ },
+ {
+  "key": "v6_list5_black_124",
+  "at": "2027-01-07 21:00",
+  "kind": "list5_black",
+  "idx": 124,
+  "words": [
+   "accumulate",
+   "commemorate",
+   "inventory",
+   "hospitality",
+   "reinforce"
+  ]
+ },
+ {
+  "key": "v6_list5_black_125",
+  "at": "2027-01-08 07:00",
+  "kind": "list5_black",
+  "idx": 125,
+  "words": [
+   "intervene",
+   "drastic",
+   "migration",
+   "sue",
+   "envision"
+  ]
+ },
+ {
+  "key": "v6_list5_white_65",
+  "at": "2027-01-08 12:00",
+  "kind": "list5_white",
+  "idx": 65,
+  "words": [
+   "It is obvious that SV",
+   "as a consequence",
+   "a heated debate",
+   "take legal action",
+   "raise crops"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_65",
+  "at": "2027-01-08 18:30",
+  "kind": "list5_listening",
+  "idx": 65,
+  "words": [
+   "an itinerary",
+   "a time sheet",
+   "a parking lot",
+   "a technician",
+   "a product launch"
+  ]
+ },
+ {
+  "key": "v6_list5_black_126",
+  "at": "2027-01-08 21:00",
+  "kind": "list5_black",
+  "idx": 126,
+  "words": [
+   "probability",
+   "selective",
+   "initiate",
+   "erode",
+   "amicable"
+  ]
+ },
+ {
+  "key": "v6_list5_black_127",
+  "at": "2027-01-09 07:00",
+  "kind": "list5_black",
+  "idx": 127,
+  "words": [
+   "odor",
+   "duration",
+   "cite",
+   "assure",
+   "collide"
+  ]
+ },
+ {
+  "key": "v6_list5_white_66",
+  "at": "2027-01-09 12:00",
+  "kind": "list5_white",
+  "idx": 66,
+  "words": [
+   "natural resources",
+   "under stress",
+   "at an extra cost",
+   "a vast amount of A",
+   "in this context"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_66",
+  "at": "2027-01-09 18:30",
+  "kind": "list5_listening",
+  "idx": 66,
+  "words": [
+   "call in sick",
+   "a receipt",
+   "an annual budget",
+   "a branch office",
+   "a projector"
+  ]
+ },
+ {
+  "key": "v6_list5_black_128",
+  "at": "2027-01-09 21:00",
+  "kind": "list5_black",
+  "idx": 128,
+  "words": [
+   "annoyance",
+   "spotless",
+   "bleak",
+   "calamity",
+   "clutter"
+  ]
+ },
+ {
+  "key": "v6_list5_black_129",
+  "at": "2027-01-10 07:00",
+  "kind": "list5_black",
+  "idx": 129,
+  "words": [
+   "coincidence",
+   "formidable",
+   "paraphrase",
+   "remainder",
+   "converge"
+  ]
+ },
+ {
+  "key": "v6_list5_white_67",
+  "at": "2027-01-10 12:00",
+  "kind": "list5_white",
+  "idx": 67,
+  "words": [
+   "an urban area",
+   "a rare opportunity",
+   "follow the trend",
+   "an efficient way to do",
+   "in an ideal world"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_67",
+  "at": "2027-01-10 18:30",
+  "kind": "list5_listening",
+  "idx": 67,
+  "words": [
+   "headquarters",
+   "postpone A",
+   "sales figures",
+   "a merger",
+   "a job interview"
+  ]
+ },
+ {
+  "key": "v6_list5_black_130",
+  "at": "2027-01-10 21:00",
+  "kind": "list5_black",
+  "idx": 130,
+  "words": [
+   "admittedly",
+   "invariably",
+   "dominance",
+   "memoir",
+   "rusty"
+  ]
  }
 ]
