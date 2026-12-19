@@ -5091,5 +5091,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 267,
+    "text": "At first she didn't like my plan, but she slowly came around to my way of thinking.",
+    "target": "came around to my way of thinking",
+    "glossary": [
+      "at first：最初は",
+      "come around to A：(考えを変えて)Aに同意する",
+      "way of thinking：考え方"
+    ],
+    "translation": "最初は彼女も私の計画を気に入らなかったが、だんだん私の考えに賛成してくれた。",
+    "explanation": "come around to A は「(最初は反対だったが)考えを変えてAに同意する」という意味です。\nmy way of thinking は「私の考え方」で、合わせて「私の考えに歩みよる」となります。\nslowly や at first と一緒に使うと、気持ちの変化がよく伝わります。",
+    "audio": "audio/q267.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
