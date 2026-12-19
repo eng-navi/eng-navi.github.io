@@ -5110,5 +5110,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 268,
+    "category": "前置詞・接続詞",
+    "question": "( ) the heavy rain, the outdoor concert was held as planned.",
+    "options": [
+      "Despite",
+      "Although"
+    ],
+    "answer": 1,
+    "translation": "大雨にもかかわらず、野外コンサートは予定どおり行われた。",
+    "explanation": "空所のうしろは the heavy rain と名詞だけで、主語と動詞がありません。\n名詞の前に置けるのは前置詞の despite です。\nalthough は接続詞なので、うしろに主語と動詞が必要です。\n\nしたがって、①Despite が正解。",
+    "audio": "audio/q268.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
