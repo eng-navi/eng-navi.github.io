@@ -103,6 +103,13 @@ STORIES = [
     ("hits_the_spot", "That hits the spot.", "これこれ、最高", "Hot soup on a cold day really hits the spot.", "寒い日の熱いスープ、最高", "ちょうど欲しかったものに「命中」"),
     ("go_the_extra_mile", "go the extra mile", "ひと手間かける", "She always goes the extra mile for her customers.", "彼女はいつもお客さんのためにひと手間かける", "必要な道のりより1マイル多く進むイメージ"),
     ("get_cold_feet", "get cold feet", "怖じ気づく", "I got cold feet before the interview.", "面接の前に怖じ気づいた", "直前で足がすくむ感じ"),
+    ("blessing_in_disguise", "a blessing in disguise", "不幸中の幸い", "Missing the bus was a blessing in disguise.", "バスに乗り遅れたのは、かえってよかった", "変装(disguise)した幸運"),
+    ("once_in_a_blue_moon", "once in a blue moon", "ごくまれに", "I eat fast food once in a blue moon.", "ファストフードはごくまれに食べる", "「青い月」はめったに見られない"),
+    ("cut_to_the_chase", "cut to the chase", "本題に入る", "Let's cut to the chase. What do you need?", "本題に入ろう。何が必要?", "映画で、退屈な場面を飛ばして追いかけっこへ"),
+    ("on_thin_ice", "on thin ice", "危ない立場に", "You've been late three times. You're on thin ice.", "もう3回遅刻だよ。あぶないよ", "うすい氷の上=いつ割れるかわからない"),
+    ("in_hot_water", "in hot water", "まずい立場に", "He's in hot water with his boss.", "彼は上司とまずいことになってる", "熱いお湯につかって出られない"),
+    ("ball_in_your_court", "The ball is in your court.", "次はあなたの番", "I sent my offer. The ball is in your court.", "条件は送ったよ。次はそっちの番", "テニスで、ボールが相手のコートにある"),
+    ("call_the_shots", "call the shots", "仕切る・決める", "In this house, my mom calls the shots.", "この家では、母がすべて仕切っている", "ビリヤードで、どの球をねらうか宣言する人"),
 ]
 
 
