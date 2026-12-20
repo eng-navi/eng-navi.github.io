@@ -5186,5 +5186,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 272,
+    "category": "不定詞",
+    "question": "The old bridge seems ( ) repaired many times in the past.",
+    "options": [
+      "to have been",
+      "to be"
+    ],
+    "answer": 1,
+    "translation": "その古い橋は、過去に何度も修理されたようだ。",
+    "explanation": "文の最後に in the past があり、「修理された」のは今より前のことです。\nseems(今そう見える)より前のことを表すときは、完了不定詞 to have been を使います。\nto be だと「今〜されているようだ」になり、in the past と合いません。\n\nしたがって、①to have been が正解。",
+    "audio": "audio/q272.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
