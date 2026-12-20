@@ -5167,5 +5167,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 271,
+    "category": "前置詞",
+    "question": "The new policy will take effect ( ) April 1.",
+    "options": [
+      "on",
+      "in"
+    ],
+    "answer": 1,
+    "translation": "新しい方針は4月1日に施行される。",
+    "explanation": "空所のうしろは April 1 という特定の日付です。\n日付や曜日の前には on を使います。\nin は in April のように月だけのときに使います。\n\nしたがって、①on が正解。",
+    "audio": "audio/q271.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
