@@ -243,5 +243,63 @@ def qq_story():
     return im
 
 
+def qq_story2():
+    """ストーリー2回目(12/20 本人「文字が詰まっていてダサい。画像を入れて、パッと見でわかるように」):文字は4かたまりだけ・余白多め"""
+    NAVY, GOLD, WHITE, SUB, CREAM, INK, RED = (16, 27, 58), (232, 190, 110), (255, 255, 255), (150, 160, 190), (246, 241, 232), (22, 22, 22), (210, 60, 48)
+    proof = pp.proof_layer([(pq.PROOF / "total_hours.png", (480, 285, 1070, 445))], width=760)
+    books = pp.proof_layer([(pq.PROOF / "progress_books.png", (560, 1180, 1700, 1590))], width=700)
+    outs = {}
+
+    def pill(g, y, text, bg, fg, size=50):
+        f = gr.jp(size); w = gr.text_w(f, text) + 110
+        g.rounded_rectangle([W / 2 - w / 2, y - 55, W / 2 + w / 2, y + 55], 55, fill=bg)
+        g.text((W / 2, y), text, font=f, fill=fg, anchor="mm")
+        g.text((W / 2, y + 100), "QQ English|カランメソッド(12/20時点)", font=gr.jp(30, bold=False), fill=(150, 150, 160), anchor="mm")
+
+    def link_slot(g, y, col):
+        g.rounded_rectangle([300, y - 70, W - 300, y + 70], 70, outline=col, width=3)
+        g.text((W / 2, y), "LINK", font=serif(44), fill=col, anchor="mm")
+
+    def pr(g, col):
+        g.text((1000, 170), "PR", font=serif(34), fill=col, anchor="mm")
+
+    # S1:紺のミニマル(大きな 850 が主役)
+    im = Image.new("RGB", (W, H), NAVY); g = ImageDraw.Draw(im)
+    spaced(g, (W / 2, 300), "TOEIC SCORE", serif(36), SUB, gap=10)
+    g.text((W / 2, 560), "850+", font=serif(380), fill=GOLD, anchor="mm")
+    g.text((W / 2, 790), "やってよかった、英語の100本ノック", font=gr.jp(46, bold=False), fill=WHITE, anchor="mm")
+    shadow_paste(im, proof, W // 2 - 390, 900, angle=-3)
+    g = ImageDraw.Draw(im)
+    pill(g, 1330, "今だけ 初月999円+無料体験", RED, WHITE)
+    link_slot(g, 1560, GOLD); pr(g, SUB)
+    outs["S1"] = im
+    # S2:クリームの雑誌風(本物の画面を大きく)
+    im = Image.new("RGB", (W, H), CREAM); g = ImageDraw.Draw(im)
+    g.text((W / 2, 330), "Good.", font=serif(200, italic=True), fill=INK, anchor="mm")
+    g.text((W / 2, 500), "やってよかった、英語の100本ノック", font=gr.jp(46, bold=False), fill=INK, anchor="mm")
+    g.line([(W / 2 - 50, 570), (W / 2 + 50, 570)], fill=RED, width=3)
+    shadow_paste(im, books, W // 2 - 370, 640, angle=2)
+    shadow_paste(im, proof, W // 2 - 380, 1010, angle=-3)
+    g = ImageDraw.Draw(im)
+    pill(g, 1380, "今だけ 初月999円+無料体験", RED, WHITE)
+    link_slot(g, 1600, INK); pr(g, (110, 105, 98))
+    outs["S2"] = im
+    # S3:上下2色(上=結果、下=証拠とお得)
+    im = Image.new("RGB", (W, H), CREAM); g = ImageDraw.Draw(im)
+    g.rectangle([0, 0, W, 900], fill=NAVY)
+    spaced(g, (W / 2, 330), "TOEIC", serif(60), WHITE, gap=18)
+    g.text((W / 2, 560), "850+", font=serif(300), fill=GOLD, anchor="mm")
+    g.text((W / 2, 780), "1日4コマ × 約半年", font=gr.jp(48), fill=WHITE, anchor="mm")
+    shadow_paste(im, proof, W // 2 - 390, 830, angle=-3)
+    g = ImageDraw.Draw(im)
+    g.text((W / 2, 1200), "やってよかった、英語の100本ノック", font=gr.jp(46, bold=False), fill=INK, anchor="mm")
+    pill(g, 1360, "今だけ 初月999円+無料体験", RED, WHITE)
+    link_slot(g, 1580, NAVY); pr(g, SUB)
+    outs["S3"] = im
+    for k, im in outs.items():
+        im.save(OUT / f"story_qq_{k}.jpg", quality=93)
+    return outs
+
+
 if __name__ == "__main__":
-    {"qq": qq, "qq2": qq2, "hl": hl_icons, "hl2": hl_icons2, "story": qq_story}[sys.argv[1]]()
+    {"qq": qq, "qq2": qq2, "hl": hl_icons, "hl2": hl_icons2, "story": qq_story, "story2": qq_story2}[sys.argv[1]]()

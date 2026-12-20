@@ -11,7 +11,7 @@ ROOT = Path(__file__).parent
 SITE = os.environ.get("SITE_URL", "https://eng-navi.github.io")
 SCHEDULE, LOG = ROOT / "reel_schedule.json", ROOT / "reel_posted.json"
 SLOTS = {"toeic": ["10:00", "18:30", "22:00"], "eiken": ["09:30", "18:00", "21:30"]}
-ENV = {"toeic": "IVY", "eiken": "SEA", "eng_navi": ""}  # eng_navi=紹介の回(Audible など・901〜)。鍵は IG_*(接頭なし)
+ENV = {"toeic": "IVY", "eiken": "SEA", "eng_navi": "", "seidoku": "GEO", "yasashii": "EASY", "mimitore": "EAR", "quizify": "QUIZIFY"}  # 紹介の回(901〜)は全アカウント(2026-12-20)  # eng_navi=紹介の回(Audible など・901〜)。鍵は IG_*(接頭なし)
 TAGS = {"toeic": "#TOEIC #TOEICリーディング #Part7 #TOEIC勉強 #英語学習", "eiken": "#英検 #英検準1級 #英検2級 #英検対策 #英語長文"}
 
 def use(kind):
