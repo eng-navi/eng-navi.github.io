@@ -214,5 +214,34 @@ def hl_icons2():
     return out
 
 
+def qq_story():
+    """ハイライト「やってよかった」に置くストーリー(リンクスタンプは本人が手動で y≈1400 の空きに貼る)。カバー D と同じ紺×金"""
+    NAVY, GOLD, WHITE, SUB = (16, 27, 58), (232, 190, 110), (255, 255, 255), (170, 180, 205)
+    im = Image.new("RGB", (W, H), NAVY); g = ImageDraw.Draw(im)
+    spaced(g, (W / 2, 260), "MY ENGLISH ROUTINE", serif(34), SUB, gap=8)
+    g.line([(W / 2 - 60, 310), (W / 2 + 60, 310)], fill=GOLD, width=3)
+    g.text((W / 2, 420), "やってよかった、", font=gr.jp(64), fill=WHITE, anchor="mm")
+    g.text((W / 2, 510), "英語の100本ノック", font=gr.jp(80), fill=GOLD, anchor="mm")
+    g.text((W / 2, 610), "QQ English(カランメソッド)", font=gr.jp(44, bold=False), fill=SUB, anchor="mm")
+    proof = pp.proof_layer([(pq.PROOF / "total_hours.png", (480, 285, 1070, 445))], width=640)
+    shadow_paste(im, proof, W // 2 - 330, 690)
+    g = ImageDraw.Draw(im)
+    g.text((W / 2, 960), "1日4コマ × 約半年 で TOEIC 850超え", font=gr.jp(44), fill=WHITE, anchor="mm")
+    # 今だけの札
+    f1, f2 = gr.jp(58), gr.jp(30, bold=False)
+    g.rounded_rectangle([110, 1050, W - 110, 1230], 36, fill=(222, 48, 48))
+    g.text((W / 2, 1120), "今だけ 初月999円+無料体験", font=f1, fill=WHITE, anchor="mm")
+    g.text((W / 2, 1192), "全プラン・新規入会・条件あり(12/20時点)", font=f2, fill=(255, 230, 230), anchor="mm")
+    # リンクスタンプを貼る場所
+    g.rounded_rectangle([240, 1320, W - 240, 1480], 30, outline=GOLD, width=4)
+    g.text((W / 2, 1400), "ここにリンク", font=gr.jp(40, bold=False), fill=GOLD, anchor="mm")
+    g.text((W / 2, 1560), "合う人:基礎はある社会人の学び直し", font=gr.jp(36, bold=False), fill=SUB, anchor="mm")
+    g.text((W / 2, 1615), "合わない人:自由な会話を楽しみたい人", font=gr.jp(36, bold=False), fill=SUB, anchor="mm")
+    g.rounded_rectangle([960, 230, 1030, 270], 10, outline=SUB, width=2)
+    g.text((995, 250), "PR", font=gr.jp(26), fill=SUB, anchor="mm")
+    im.save(OUT / "story_qq_yatte.jpg", quality=93)
+    return im
+
+
 if __name__ == "__main__":
-    {"qq": qq, "qq2": qq2, "hl": hl_icons, "hl2": hl_icons2}[sys.argv[1]]()
+    {"qq": qq, "qq2": qq2, "hl": hl_icons, "hl2": hl_icons2, "story": qq_story}[sys.argv[1]]()

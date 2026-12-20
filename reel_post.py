@@ -58,13 +58,17 @@ def add_promo(kind, no, at):
     items = [s for s in mp.load(SCHEDULE, []) if s["key"] != key]
     items.append({"key": key, "kind": kind, "at": at, "video": f"{SITE}/reels/{dst.name}", "caption": post.keep_blank_lines(T["caption"]),
                   "comment": post.keep_blank_lines(T["comment"]), "thumb_ms": int((starts[1] + 1.2) * 1000)})  # カバー=「この英文、訳せる?」の画面
+    cov = ROOT / "out" / "promo" / f"{key}_cover.jpg"  # 専用のカバー画像があれば使う(2026-12-20・promo_cover.py)
+    if cov.exists():
+        cdst = dst.with_name(f"{key}_cover.jpg"); shutil.copy(cov, cdst)
+        items[-1]["cover"] = f"{SITE}/reels/{cdst.name}"
     items.sort(key=lambda s: s["at"]); SCHEDULE.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n")
-    return [str(dst), str(SCHEDULE)]
+    return [str(dst), str(SCHEDULE)] + ([str(dst.with_name(f"{key}_cover.jpg"))] if cov.exists() else [])
 
 def publish(s):
     use(s["kind"]); user = os.environ["IG_USER_ID"]
     c = post.api("POST", f"{user}/media", media_type="REELS", video_url=s["video"], caption=s["caption"], share_to_feed="false",
-                 **({"thumb_offset": str(s["thumb_ms"])} if s.get("thumb_ms") is not None else {}))["id"]  # カバー=問題の画面
+                 **({"cover_url": s["cover"]} if s.get("cover") else {"thumb_offset": str(s["thumb_ms"])} if s.get("thumb_ms") is not None else {}))["id"]  # カバー=専用画像 or 問題の画面
     post.wait_until_ready(c)
     mid = post.api("POST", f"{user}/media_publish", creation_id=c)["id"]
     post.api("POST", f"{mid}/comments", message=s["comment"])
