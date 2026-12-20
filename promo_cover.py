@@ -257,8 +257,11 @@ def qq_story2():
         g.text((W / 2, y + 100), "QQ English|カランメソッド(12/20時点)", font=gr.jp(30, bold=False), fill=(150, 150, 160), anchor="mm")
 
     def link_slot(g, y, col):
-        g.rounded_rectangle([300, y - 70, W - 300, y + 70], 70, outline=col, width=3)
-        g.text((W / 2, y), "LINK", font=serif(44), fill=col, anchor="mm")
+        """リンクスタンプを置く帯(12/20 本人:「LINK」の字はいらない。背景を目立たせて、スタンプを置きやすく)"""
+        g.rectangle([0, y - 110, W, y + 110], fill=col)
+        for k in range(3):  # 下向きの小さな矢印(帯の上)
+            yy = y - 190 + k * 22
+            g.line([(W / 2 - 22, yy), (W / 2, yy + 18), (W / 2 + 22, yy)], fill=col, width=5)
 
     def pr(g, col):
         g.text((1000, 170), "PR", font=serif(34), fill=col, anchor="mm")
@@ -271,7 +274,7 @@ def qq_story2():
     shadow_paste(im, proof, W // 2 - 390, 900, angle=-3)
     g = ImageDraw.Draw(im)
     pill(g, 1330, "今だけ 初月999円+無料体験", RED, WHITE)
-    link_slot(g, 1560, GOLD); pr(g, SUB)
+    link_slot(g, 1730, GOLD); pr(g, SUB)
     outs["S1"] = im
     # S2:クリームの雑誌風(本物の画面を大きく)
     im = Image.new("RGB", (W, H), CREAM); g = ImageDraw.Draw(im)
@@ -282,7 +285,7 @@ def qq_story2():
     shadow_paste(im, proof, W // 2 - 380, 1010, angle=-3)
     g = ImageDraw.Draw(im)
     pill(g, 1380, "今だけ 初月999円+無料体験", RED, WHITE)
-    link_slot(g, 1600, INK); pr(g, (110, 105, 98))
+    link_slot(g, 1730, NAVY); pr(g, (110, 105, 98))
     outs["S2"] = im
     # S3:上下2色(上=結果、下=証拠とお得)
     im = Image.new("RGB", (W, H), CREAM); g = ImageDraw.Draw(im)
@@ -294,7 +297,7 @@ def qq_story2():
     g = ImageDraw.Draw(im)
     g.text((W / 2, 1200), "やってよかった、英語の100本ノック", font=gr.jp(46, bold=False), fill=INK, anchor="mm")
     pill(g, 1360, "今だけ 初月999円+無料体験", RED, WHITE)
-    link_slot(g, 1580, NAVY); pr(g, SUB)
+    link_slot(g, 1730, NAVY); pr(g, SUB)
     outs["S3"] = im
     for k, im in outs.items():
         im.save(OUT / f"story_qq_{k}.jpg", quality=93)
