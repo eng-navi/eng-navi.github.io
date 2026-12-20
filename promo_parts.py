@@ -67,12 +67,33 @@ def headphones(g, cx, cy, s, col):
         g.rounded_rectangle([cx + sx * s * 0.95 - s * 0.22, cy - s * 0.05, cx + sx * s * 0.95 + s * 0.22, cy + s * 0.7], s * 0.12, fill=col)
 
 
-def hl_cover():
-    """ハイライトの丸の中の絵(ヘッドホン+洋書)。会社のロゴは使わない"""
+def hl_cover(text=None):
+    """ハイライトの丸の中の絵。既定=ヘッドホン+洋書(Audible)。text を渡すと星+その文字(QQ English など)。会社のロゴは使わない"""
     im = Image.new("RGB", (300, 300), sr.BLUE); g = ImageDraw.Draw(im)
-    headphones(g, 150, 120, 80, (255, 255, 255))
-    g.text((150, 235), "洋書", font=gr.jp(60), fill=(255, 255, 255), anchor="mm")
+    if not text:
+        headphones(g, 150, 120, 80, (255, 255, 255))
+        g.text((150, 235), "洋書", font=gr.jp(60), fill=(255, 255, 255), anchor="mm")
+        return im
+    pts = [(150 + r * math.cos(math.radians(-90 + 36 * i)), 105 + r * math.sin(math.radians(-90 + 36 * i)))
+           for i, r in zip(range(10), [70, 30] * 5)]
+    g.polygon(pts, fill=(255, 255, 255))
+    g.text((150, 230), text, font=gr.jp(56 if len(text) <= 3 else 44), fill=(255, 255, 255), anchor="mm")
     return im
+
+
+def proof_layer(items, width=760):
+    """本人の画面の切り抜き(証拠)を縦に並べた白いカード。items=[(画像のパス, (左, 上, 右, 下))]。ユーザー名などは切り抜きの外に"""
+    ims = []
+    for path, box in items:
+        im = Image.open(path).convert("RGB").crop(box)
+        ims.append(im.resize((width - 60, int(im.height * (width - 60) / im.width))))
+    h = sum(i.height for i in ims) + 30 * (len(ims) + 1)
+    lay = Image.new("RGBA", (width, h), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+    g.rounded_rectangle([0, 0, width - 1, h - 1], 26, fill=(255, 255, 255, 255), outline=(200, 205, 215, 255), width=3)
+    y = 30
+    for im in ims:
+        lay.paste(im, (30, y)); y += im.height + 30
+    return lay
 
 
 def scenes(S, pm, start=4):
@@ -83,6 +104,12 @@ def scenes(S, pm, start=4):
         def promo(bb, t, sc=sc, ptot=ptot):
             sr.headline(bb, t, *sc["head"])
             sr.text_card(bb, t, sc["rows"], y=650, title=sc.get("title", ""), size=sc.get("size", 40))
+            if sc.get("proof"):  # 本人の画面(証拠)をカードの下に
+                lay = sc["_proof"] = sc.get("_proof") or proof_layer(sc["proof"], sc.get("proof_w", 760))
+                yy = 650 + 100 + int(sc.get("size", 40) * 1.7) * len(sc["rows"]) + 40
+                sr.appear(bb, lay, W // 2 - lay.width // 2, yy, t, 0.6)
+                if sc.get("proof_note"):
+                    ImageDraw.Draw(bb).text((W // 2, yy + lay.height + 30), sc["proof_note"], font=gr.jp(26, bold=False), fill=(110, 110, 120), anchor="mm")
             pr_tag(bb)
             phrase_sub(bb, t, text_of(sc["say"]), ptot)
         sr.scene(S, promo, sc["say"], (f"{start + k:02d}", sc.get("rail", "耳ならし")))
@@ -94,7 +121,7 @@ def hl_scene(S, hl):
     import promo_speak as ps  # 読み込むと JA_TEMPO が 1.6 になるので戻す
     gr.JA_TEMPO = t0
     tot = say_dur(hl["say"])
-    cov = hl_cover()
+    cov = hl_cover(hl.get("cover"))
 
     my = 800 if hl.get("deal") else 700  # 「今だけ」の札があるときは見本を少し下に
 
