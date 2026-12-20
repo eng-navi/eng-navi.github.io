@@ -4379,5 +4379,471 @@
     "translation": "うちのパン屋は、地元の材料だけを使っていることを誇りにしています。",
     "explanation": "〈pride oneself on 〜〉で「〜を誇りにする」という意味です。\n主語と目的語が同じものを指すときは、再帰代名詞を使います。\n主語は Our bakery なので、それを受ける itself になります。\n\nしたがって、①itself が正解。",
     "caption": "pride のうしろ、どっち?🍞\n再帰代名詞を使う決まった言い方。TOEIC でときどき見かけます。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #再帰代名詞 #ビジネス英語"
+  },
+  {
+    "no": 335,
+    "category": "仮定法",
+    "question": "If the sun ( ) to rise in the west, what would you do?",
+    "options": [
+      "were",
+      "will"
+    ],
+    "answer": 1,
+    "translation": "もし仮に太陽が西からのぼったら、あなたはどうしますか?",
+    "explanation": "あり得ないことを「仮に〜したら」と言うときは、〈If S were to do〉を使います。\n後半が would do なので、仮定法の文だとわかります。\nwill は現実に起こりそうな未来の話で使う形です。\n\nしたがって、①were が正解。",
+    "caption": "太陽が西から…なら、どっち?🌅\nwere to の仮定法は、英検2級の文法問題の定番です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#仮定法 #英検2級 #英文法"
+  },
+  {
+    "no": 336,
+    "text": "The new bridge opened last spring, and with it came a flood of tourists.",
+    "target": "and with it came",
+    "translation": "新しい橋が去年の春に開通し、それとともに観光客がどっと押し寄せた。",
+    "glossary": [
+      "and with it came 〜：それとともに〜がやってきた",
+      "a flood of 〜：大量の〜、〜の殺到",
+      "open：開通する"
+    ],
+    "explanation": "「and with it came 〜」は「それとともに〜もやってきた」という意味です。\nit は前の文の内容(橋の開通)を指します。\n\nもとは 〜 came with it の語順で、with it を前に出したため、came と主語が入れかわっています。\nある出来事に別のことがついてきた、と言うときに使います。",
+    "caption": "and with it came、意味わかる?🌉\n語順がふつうと逆になっているのがポイント。長文で出ると止まりやすい形です。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #倒置 #英検準1級"
+  },
+  {
+    "no": 337,
+    "category": "語法",
+    "question": "Many customers found the new menu ( ).",
+    "options": [
+      "helpful",
+      "help"
+    ],
+    "answer": 1,
+    "translation": "多くのお客さんが、新しいメニューを便利だと思った。",
+    "explanation": "〈find O C〉は「O を C だと思う」という形です。\nC(補語)には O の状態を表す形容詞が入ります。\nhelp は動詞・名詞なので、ここには入りません。\n\nしたがって、①helpful が正解。",
+    "caption": "find のあと、どっち?🍽\nfind O C の補語は品詞がポイント。TOEIC Part 5 でよく狙われます。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #TOEIC文法 #品詞問題"
+  },
+  {
+    "no": 338,
+    "category": "動名詞",
+    "question": "I had difficulty ( ) a parking space downtown.",
+    "options": [
+      "to find",
+      "finding"
+    ],
+    "answer": 2,
+    "translation": "街の中心で駐車場所を見つけるのに苦労した。",
+    "explanation": "「〜するのに苦労する」は〈have difficulty (in) doing〉で表します。\nもとは in doing なので、動名詞が続きます。\nto 不定詞は使いません。\n\nしたがって、②finding が正解。",
+    "caption": "difficulty のあと、どっち?🚗\nto find を選びがちな、動名詞の定番表現です。英検2級の対策にどうぞ。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#動名詞 #英検対策 #大学受験英語"
+  },
+  {
+    "no": 339,
+    "text": "I know from experience that late-night snacks ruin my morning runs.",
+    "target": "know from experience",
+    "translation": "夜食を食べると朝のランニングがだめになることを、私は経験から知っている。",
+    "glossary": [
+      "know from experience：経験から知っている",
+      "late-night snack：夜食",
+      "ruin：だめにする"
+    ],
+    "explanation": "「know from experience」は「経験から知っている」という意味です。\n本や人の話ではなく、自分が実際にやってみてわかった、というニュアンスです。\n\nうしろに that 節を続けて、何を知っているのかを言えます。",
+    "caption": "know from experience、意味わかる?🏃\n日常会話でも長文でも使える、自然な言い方です。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 340,
+    "category": "TOEIC",
+    "question": "( ) rain, the outdoor concert will move to the hall.",
+    "options": [
+      "In case of",
+      "As soon as"
+    ],
+    "answer": 1,
+    "translation": "雨の場合は、野外コンサートはホールに移ります。",
+    "explanation": "空所のあとは rain という名詞だけで、主語と動詞がありません。\n名詞が続くので、前置詞の働きをする in case of(〜の場合は)が入ります。\nas soon as は接続詞なので、うしろに SV が必要です。\n\nしたがって、①In case of が正解。",
+    "caption": "雨の場合は、どっち?☔\n前置詞か接続詞か。うしろの形を見るのが TOEIC Part 5 の基本です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #TOEIC対策 #前置詞"
+  },
+  {
+    "no": 341,
+    "category": "分詞構文",
+    "question": "( ) from the long line, this ramen shop must be popular.",
+    "options": [
+      "Judging",
+      "Judged"
+    ],
+    "answer": 1,
+    "translation": "長い行列から判断すると、このラーメン屋は人気にちがいない。",
+    "explanation": "〈judging from 〜〉は「〜から判断すると」という決まった言い方です。\n分詞構文の慣用表現で、話し手が判断しているので -ing の形を使います。\n\nしたがって、①Judging が正解。",
+    "caption": "行列を見て…どっち?🍜\n分詞構文の慣用表現。英検2級や共通テストでも見かけます。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#分詞構文 #英検2級 #英文法"
+  },
+  {
+    "no": 342,
+    "text": "Thanks to a curious student, an old error in the map was brought to light.",
+    "target": "brought to light",
+    "translation": "ある好奇心の強い生徒のおかげで、地図の昔からの誤りが明らかになった。",
+    "glossary": [
+      "be brought to light：明るみに出る、明らかになる",
+      "curious：好奇心の強い",
+      "error：誤り"
+    ],
+    "explanation": "「be brought to light」は「明るみに出る」という意味です。\nそれまで知られていなかったことが、光の当たる場所に持ち出されるイメージです。\n\n事実や問題が明らかになるときによく使われます。",
+    "caption": "brought to light、意味わかる?🗺\nニュースや長文で出てくる表現です。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 343,
+    "category": "代名詞",
+    "question": "The kids decorated the classroom ( ).",
+    "options": [
+      "them",
+      "themselves"
+    ],
+    "answer": 2,
+    "translation": "子どもたちが自分たちで教室を飾りつけた。",
+    "explanation": "文は The kids decorated the classroom で、すでに完成しています。\n文の最後で「自分たちで」と強めるときは、再帰代名詞を使います。\nthem を置くと、decorated の目的語が2つになってしまいます。\n\nしたがって、②themselves が正解。",
+    "caption": "文の最後、どっち?🎨\n完成した文につける再帰代名詞。TOEIC でときどき見かけます。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #再帰代名詞 #英語初心者"
+  },
+  {
+    "no": 344,
+    "category": "比較",
+    "question": "The more you practice, ( ) you will get.",
+    "options": [
+      "the better",
+      "better"
+    ],
+    "answer": 1,
+    "translation": "練習すればするほど、上手になる。",
+    "explanation": "〈the 比較級 〜, the 比較級 …〉で「〜すればするほど…」という意味です。\n前半が The more なので、後半も the をつけた比較級にします。\n\nしたがって、①the better が正解。",
+    "caption": "〜すればするほど、どっち?🎹\nthe を忘れやすい比較の形。英検2級でよく出ます。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#比較級 #英検2級 #高校英語"
+  },
+  {
+    "no": 345,
+    "text": "The shop sells socks in every color, so there are plenty to choose from.",
+    "target": "to choose from",
+    "translation": "その店はあらゆる色の靴下を売っているので、選べるものがたくさんある。",
+    "glossary": [
+      "to choose from：選べる(選ぶ対象となる)",
+      "plenty：たくさん",
+      "in every color：あらゆる色の"
+    ],
+    "explanation": "「to choose from」は「選ぶための」という意味で、前の plenty を説明しています。\nchoose from 〜(〜の中から選ぶ)の from が、最後に残った形です。\n\n「選べるものがたくさんある」と言うときの決まった言い方です。",
+    "caption": "to choose from、意味わかる?🧦\n最後の from を忘れがちな表現です。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 346,
+    "category": "受動態",
+    "question": "Free tickets ( ) to all volunteers next week.",
+    "options": [
+      "will offer",
+      "will be offered"
+    ],
+    "answer": 2,
+    "translation": "来週、すべてのボランティアに無料のチケットが提供されます。",
+    "explanation": "主語は Free tickets で、チケットは「提供される」側です。\n空所のあとに目的語がないので、受動態にします。\nnext week なので、未来の受動態 will be done の形です。\n\nしたがって、②will be offered が正解。",
+    "caption": "チケットは…どっち?🎫\n能動か受動か、目的語の有無で見分けます。TOEIC Part 5 の頻出パターン。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #受動態 #TOEIC600"
+  },
+  {
+    "no": 347,
+    "category": "仮定法",
+    "question": "( ) your advice, I would have given up on the exam.",
+    "options": [
+      "Without",
+      "Unless"
+    ],
+    "answer": 1,
+    "translation": "あなたのアドバイスがなかったら、私は試験をあきらめていただろう。",
+    "explanation": "空所のあとは your advice という名詞だけです。\n名詞を続けて「〜がなければ」と言えるのは、前置詞の without です。\nunless は接続詞なので、うしろに SV が必要です。\n\nしたがって、①Without が正解。",
+    "caption": "〜がなかったら、どっち?📖\n仮定法で使う without。英検2級・大学入試の定番です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#仮定法 #英検2級 #大学入試"
+  },
+  {
+    "no": 348,
+    "text": "I'm tempted to say this is the best pizza I've ever had, but I'm hungry, so who knows.",
+    "target": "I'm tempted to say",
+    "translation": "これまで食べた中で一番のピザだと言いたくなるけど、おなかがすいているから、どうだろう。",
+    "glossary": [
+      "be tempted to say：〜と言いたくなる",
+      "who knows：どうだろうね、わからない"
+    ],
+    "explanation": "「I'm tempted to say」は「〜と言いたくなる」という意味です。\n言い切るのではなく、少し控えめに自分の意見を言うときに使います。\n\nここでは、おなかがすいているせいかもしれない、とあとで軽く引いています。",
+    "caption": "I'm tempted to say、意味わかる?🍕\n言い切らずに意見を言う、大人の英語です。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 349,
+    "category": "関係詞",
+    "question": "( ) interested in the workshop should sign up by Friday.",
+    "options": [
+      "Anyone",
+      "Whoever"
+    ],
+    "answer": 1,
+    "translation": "ワークショップに興味のある人は、金曜日までに申し込んでください。",
+    "explanation": "Anyone interested in 〜 で「〜に興味のある人はだれでも」という意味です。\ninterested 以下が、うしろから anyone を説明しています。\nwhoever は関係詞なので、うしろに動詞(is など)が必要です。\n\nしたがって、①Anyone が正解。",
+    "caption": "興味のある人は…どっち?📝\nwhoever を選ぶとワナ。TOEIC の案内文でよく見る形です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #TOEIC文法 #ビジネス英語"
+  },
+  {
+    "no": 350,
+    "category": "動名詞",
+    "question": "It is no use ( ) about the past.",
+    "options": [
+      "worrying",
+      "to worry"
+    ],
+    "answer": 1,
+    "translation": "過去のことをくよくよしても仕方がない。",
+    "explanation": "〈It is no use doing〉で「〜しても無駄だ」という意味です。\nuse のあとには動名詞を続けます。\n\nしたがって、①worrying が正解。",
+    "caption": "くよくよしても…どっち?🌧\n動名詞を使う決まった言い方。英検2級の文法問題でよく見ます。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#動名詞 #英検2級 #英語の勉強"
+  },
+  {
+    "no": 351,
+    "text": "Lack of sleep was the underlying cause of his constant headaches.",
+    "target": "the underlying cause",
+    "translation": "睡眠不足が、彼のずっと続く頭痛の根本的な原因だった。",
+    "glossary": [
+      "underlying cause：根本的な原因",
+      "lack of 〜：〜の不足",
+      "constant：絶え間ない"
+    ],
+    "explanation": "「underlying cause」は「根本的な原因」という意味です。\nunderlying は「下にある」で、表に見えている問題の下にある本当の理由を指します。\n\n健康・社会問題の長文でよく出る組み合わせです。",
+    "caption": "underlying cause、意味わかる?😴\n英検の長文でよく見る組み合わせです。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 352,
+    "category": "前置詞",
+    "question": "Please send your answer ( ) three days.",
+    "options": [
+      "within",
+      "by"
+    ],
+    "answer": 1,
+    "translation": "3日以内に返事を送ってください。",
+    "explanation": "three days は「3日間」という期間です。\n期間の中で「〜以内に」と言うときは within を使います。\nby は「〜までに」で、うしろには Friday のような時点が来ます。\n\nしたがって、①within が正解。",
+    "caption": "3日以内に、どっち?📩\nwithin と by の使い分けは TOEIC Part 5 の定番です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #前置詞 #TOEIC対策"
+  },
+  {
+    "no": 353,
+    "category": "比較",
+    "question": "Their new house is three times ( ) size of ours.",
+    "options": [
+      "the",
+      "as"
+    ],
+    "answer": 1,
+    "translation": "彼らの新しい家は、うちの3倍の大きさだ。",
+    "explanation": "〈X times the size of 〜〉で「〜のX倍の大きさ」という意味です。\nas を使うなら three times as large as ours の形になります。\nsize of の前に置けるのは the です。\n\nしたがって、①the が正解。",
+    "caption": "3倍の大きさ、どっち?🏠\n倍数の表現は2つの形があります。英検2級・大学入試でよく出ます。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#比較 #英検2級 #倍数表現"
+  },
+  {
+    "no": 354,
+    "text": "The trip itself was short, but planning it in itself was half the fun.",
+    "target": "in itself",
+    "translation": "旅行そのものは短かったが、計画を立てること自体が楽しみの半分だった。",
+    "glossary": [
+      "in itself：それ自体で、それ自体が",
+      "half the fun：楽しみの半分"
+    ],
+    "explanation": "「in itself」は「それ自体が」という意味です。\nほかのことと切り離して、そのもの単体で見ると、というニュアンスです。\n\nここでは、旅行に行く前の計画もそれだけで楽しかった、と言っています。",
+    "caption": "in itself、意味わかる?🧳\n短いけれど、長文で意味を取りにくい表現です。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 355,
+    "category": "時制",
+    "question": "The coach ( ) new uniforms to the team last Monday.",
+    "options": [
+      "handing out",
+      "handed out"
+    ],
+    "answer": 2,
+    "translation": "コーチは先週の月曜日、チームに新しいユニフォームを配った。",
+    "explanation": "この文には主語 The coach の動詞がありません。\n空所には述語動詞が必要で、last Monday なので過去形にします。\nhanding out は -ing だけなので、述語動詞になれません。\n\nしたがって、②handed out が正解。",
+    "caption": "動詞はどこ?どっち?👕\n文に述語動詞があるか確かめるのが、TOEIC Part 5 の第一歩です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #TOEIC初心者 #英文法"
+  },
+  {
+    "no": 356,
+    "category": "仮定法",
+    "question": "I wish I ( ) more photos on that trip.",
+    "options": [
+      "took",
+      "had taken"
+    ],
+    "answer": 2,
+    "translation": "あの旅行で、もっと写真を撮っておけばよかった。",
+    "explanation": "on that trip は過去の話です。\n過去にできなかったことを悔やむときは〈wish+had done〉(仮定法過去完了)を使います。\ntook にすると、今の気持ちを表す形になってしまいます。\n\nしたがって、②had taken が正解。",
+    "caption": "撮っておけば…どっち?📷\nwish のあとの時制は英検2級の頻出ポイントです。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#仮定法 #英検2級 #英語の文法"
+  },
+  {
+    "no": 357,
+    "text": "She loves baking bread, and in a similar vein, she enjoys making her own jam.",
+    "target": "in a similar vein",
+    "translation": "彼女はパンを焼くのが大好きで、同じような流れで、ジャムを手作りするのも楽しんでいる。",
+    "glossary": [
+      "in a similar vein：同じような調子で、同様に",
+      "bake：焼く",
+      "her own 〜：自分の〜"
+    ],
+    "explanation": "「in a similar vein」は「同じような調子で」という意味です。\nvein はもともと「静脈・鉱脈」で、そこから「(話や考えの)流れ・調子」の意味になりました。\n\n前に言ったことと同じ方向の話を続けるときに使います。",
+    "caption": "in a similar vein、意味わかる?🍞\nvein の意味を知らないと止まる表現です。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 358,
+    "category": "品詞",
+    "question": "The game was canceled due to a ( ) of players.",
+    "options": [
+      "shortage",
+      "short"
+    ],
+    "answer": 1,
+    "translation": "その試合は選手不足のため中止になった。",
+    "explanation": "空所の前に冠詞 a、あとに of があるので、ここには名詞が入ります。\nshortage は「不足」という名詞です。\nshort は形容詞なので、a のあとに単独では置けません。\n\nしたがって、①shortage が正解。",
+    "caption": "a と of のあいだ、どっち?⚽\n品詞問題は前後を見ればすぐ解けます。TOEIC の時間かせぎに。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #品詞問題 #TOEIC600"
+  },
+  {
+    "no": 359,
+    "category": "分詞構文",
+    "question": "We'll have dinner on the balcony, weather ( ).",
+    "options": [
+      "permitting",
+      "permitted"
+    ],
+    "answer": 1,
+    "translation": "天気がよければ、バルコニーで夕食にします。",
+    "explanation": "weather permitting は「天気が許せば」という決まった言い方です。\nweather が自分で「許す」ので、-ing の形を使います。\n主語が残っている独立分詞構文の一つです。\n\nしたがって、①permitting が正解。",
+    "caption": "天気が許せば、どっち?🌙\n独立分詞構文の定番。英検2級の文法対策にどうぞ。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#分詞構文 #英検2級 #英語表現"
+  },
+  {
+    "no": 360,
+    "text": "New staff often worry about what is expected of them in the first week.",
+    "target": "what is expected of them",
+    "translation": "新人は、最初の1週間に自分たちに何が求められているのかを気にしがちだ。",
+    "glossary": [
+      "what is expected of 〜：〜に求められていること",
+      "expect A of B：B に A を期待する",
+      "staff：スタッフ"
+    ],
+    "explanation": "「what is expected of them」は「彼らに求められていること」という意味です。\nexpect A of B(B に A を期待する)の受け身の形で、of のあとに期待される人がきます。\n\n仕事や学校で「自分の役割」を話すときによく使います。",
+    "caption": "what is expected of them、意味わかる?💼\nof の使い方がポイント。仕事の英語でよく出ます。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 361,
+    "category": "接続詞",
+    "question": "( ) the café was full, we got a table quickly.",
+    "options": [
+      "In spite of",
+      "Even though"
+    ],
+    "answer": 2,
+    "translation": "カフェは満席だったのに、すぐに席につけた。",
+    "explanation": "空所のあとは the café was full という SV のある節です。\n節をつなげられるのは、接続詞の even though です。\nin spite of は前置詞なので、うしろには名詞がきます。\n\nしたがって、②Even though が正解。",
+    "caption": "満席だったのに、どっち?☕\n同じ意味でも、前置詞と接続詞で形が変わります。TOEIC 頻出。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #接続詞 #英語学習"
+  },
+  {
+    "no": 362,
+    "category": "動名詞",
+    "question": "On ( ) at the hotel, we went straight to the beach.",
+    "options": [
+      "arrive",
+      "arriving"
+    ],
+    "answer": 2,
+    "translation": "ホテルに着くとすぐ、私たちはまっすぐビーチに行った。",
+    "explanation": "〈on doing〉で「〜するとすぐに」という意味です。\n前置詞 on のあとなので、動名詞にします。\n\nしたがって、②arriving が正解。",
+    "caption": "着くとすぐ、どっち?🏖\non doing は意味を知っていれば一瞬。英検2級でよく出る表現です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#動名詞 #英検2級 #英熟語"
+  },
+  {
+    "no": 363,
+    "text": "Online orders now account for more than half of the shop's sales.",
+    "target": "account for",
+    "translation": "今ではオンラインの注文が、その店の売り上げの半分以上を占めている。",
+    "glossary": [
+      "account for 〜：(割合を)占める",
+      "order：注文",
+      "sales：売り上げ"
+    ],
+    "explanation": "「account for」は、ここでは「(割合を)占める」という意味です。\nうしろに half や 30% などの割合が続くときは、この意味になります。\n\nほかに「〜を説明する」「〜の原因となる」という意味もあるので、うしろの語で見分けます。",
+    "caption": "account for、意味わかる?🛒\n意味がいくつもある熟語。グラフの長文で必ずと言っていいほど出ます。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 364,
+    "category": "接続詞",
+    "question": "( ) you leave the room, please close the windows.",
+    "options": [
+      "Therefore",
+      "Before"
+    ],
+    "answer": 2,
+    "translation": "部屋を出る前に、窓を閉めてください。",
+    "explanation": "空所のあとは you leave the room という節で、カンマのあとにもう1つ節があります。\n2つの節をつなげられるのは、接続詞の before です。\ntherefore は副詞なので、節をつなげません。\n\nしたがって、②Before が正解。",
+    "caption": "部屋を出る前に、どっち?🪟\n接続詞か副詞か。TOEIC Part 5 で毎回のように出るポイントです。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #TOEIC文法 #接続詞"
+  },
+  {
+    "no": 365,
+    "category": "不定詞",
+    "question": "He knows better ( ) skip breakfast before a match.",
+    "options": [
+      "than to",
+      "to"
+    ],
+    "answer": 1,
+    "translation": "彼は試合の前に朝食を抜くほど愚かではない。",
+    "explanation": "〈know better than to do〉で「〜するほど愚かではない」という意味です。\n「〜するよりも分別がある」というところから来ています。\nbetter は比較級なので、than が必要です。\n\nしたがって、①than to が正解。",
+    "caption": "knows better のあと、どっち?🍳\n直訳ではわかりにくい表現。英検2級・大学入試でよく出ます。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#不定詞 #英検2級 #英語イディオム"
+  },
+  {
+    "no": 366,
+    "text": "Our team calls the quarterly review meeting \"the QRM\" for short.",
+    "target": "for short",
+    "translation": "私たちのチームは、四半期ごとの振り返り会議を略して「QRM」と呼んでいる。",
+    "glossary": [
+      "for short：略して",
+      "quarterly：四半期ごとの",
+      "review meeting：振り返りの会議"
+    ],
+    "explanation": "「for short」は「略して」という意味です。\n長い名前を短く呼ぶときに、最後に添えます。\n\ncall A B for short で「A を略して B と呼ぶ」という形でよく使います。",
+    "caption": "for short、意味わかる?📅\n会話でも仕事でもよく使う、短い表現です。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 367,
+    "category": "時制",
+    "question": "Since last spring, the shop ( ) to hire enough staff.",
+    "options": [
+      "struggles",
+      "has been struggling"
+    ],
+    "answer": 2,
+    "translation": "去年の春から、その店はスタッフを十分に雇えずに苦労している。",
+    "explanation": "since last spring は「去年の春から(今まで)」という意味です。\n過去から今まで続いている動作には、現在完了進行形 has been doing を使います。\n現在形の struggles では、「いつから」が表せません。\n\nしたがって、②has been struggling が正解。",
+    "caption": "since のある文、どっち?🧑‍🍳\n時制の手がかりは since。TOEIC Part 5 の定番です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #時制 #現在完了"
+  },
+  {
+    "no": 368,
+    "category": "比較",
+    "question": "For her, cooking is not so much a chore ( ) a way to relax.",
+    "options": [
+      "as",
+      "than"
+    ],
+    "answer": 1,
+    "translation": "彼女にとって料理は、家事というよりむしろリラックスする方法だ。",
+    "explanation": "〈not so much A as B〉で「A というよりむしろ B」という意味です。\nso と組むのは as なので、than は使いません。\n\nしたがって、①as が正解。",
+    "caption": "家事というより…どっち?🥘\nnot so much A as B は英検2級・大学入試の定番です。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#比較 #英検2級 #英語構文"
+  },
+  {
+    "no": 369,
+    "text": "Despite the fact that it rained all day, the festival drew a huge crowd.",
+    "target": "Despite the fact that",
+    "translation": "一日中雨が降っていたにもかかわらず、お祭りには大勢の人が集まった。",
+    "glossary": [
+      "despite the fact that 〜：〜という事実にもかかわらず",
+      "draw a crowd：人を集める",
+      "huge：とても大きい"
+    ],
+    "explanation": "「despite the fact that 〜」は「〜という事実にもかかわらず」という意味です。\ndespite は前置詞なので、うしろに SV を続けるときは the fact that をはさみます。\n\n意味は although とほぼ同じで、書きことばでよく使われます。",
+    "caption": "Despite the fact that、意味わかる?🎆\ndespite のうしろに文が続くときの形です。\n答えと解説はコメント欄で👇\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#英語フレーズ #英語学習のコツ #英検準1級"
+  },
+  {
+    "no": 370,
+    "category": "接続詞",
+    "question": "The new app is ( ) easy to use and free.",
+    "options": [
+      "both",
+      "either"
+    ],
+    "answer": 1,
+    "translation": "その新しいアプリは、使いやすくて、しかも無料だ。",
+    "explanation": "空所のあとに and があります。\n〈both A and B〉で「A も B も」という意味です。\neither は〈either A or B〉で、or と組みます。\n\nしたがって、①both が正解。",
+    "caption": "and とペアになるのは、どっち?📱\nセットで覚える相関接続詞。TOEIC Part 5 でよく出ます。\n①か②か、コメントで答えてね\n\n🔊 音声つきで復習できるページは、プロフィールのリンクから\n\n#TOEIC #TOEIC文法 #英単語"
   }
 ]
