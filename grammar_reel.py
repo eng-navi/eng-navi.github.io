@@ -548,10 +548,16 @@ def tts(kind, text):
                              "voice_settings": {"stability": 0.5, "similarity_boost": 0.75} if MODEL[kind] == "eleven_v3"
                              else {"stability": 0.5, "similarity_boost": 0.75, "speed": SPEED[kind]}}).encode(),
             headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
-        try:
-            mp3.write_bytes(urllib.request.urlopen(req).read())
-        except urllib.error.HTTPError as e:
-            sys.exit(f"ElevenLabs エラー {e.code}: {e.read()[:200]} (クレジット切れの可能性。声の差し替えはしません)")
+        for _try in range(3):  # 通信が止まったまま待ち続けないように(2分で切ってやり直す)
+            try:
+                mp3.write_bytes(urllib.request.urlopen(req, timeout=120).read())
+                break
+            except urllib.error.HTTPError as e:
+                sys.exit(f"ElevenLabs エラー {e.code}: {e.read()[:200]} (クレジット切れの可能性。声の差し替えはしません)")
+            except (urllib.error.URLError, TimeoutError, OSError) as e:
+                if _try == 2:
+                    sys.exit(f"ElevenLabs に3回つながりませんでした: {e}")
+                print(f"  通信エラー({e})。やり直します", file=sys.stderr)
     # 前後の無音を削る(+日本語は少し速く)。テンポを詰めるため
     trim = mp3.with_name(mp3.stem + (f"_t{int(JA_TEMPO*100)}" if kind == "ja" else "_t") + ".wav")
     if not trim.exists():
