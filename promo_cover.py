@@ -69,5 +69,98 @@ def qq():
     return outs
 
 
+FONTS = Path(__file__).parent / "assets" / "fonts"
+
+
+def serif(size, italic=False):
+    from PIL import ImageFont
+    f = ImageFont.truetype(str(FONTS / ("EBGaramond-Italic%5Bwght%5D.ttf" if italic else "EBGaramond%5Bwght%5D.ttf")), size)
+    try: f.set_variation_by_axes([600])
+    except Exception: pass
+    return f
+
+
+def shadow_paste(im, lay, x, y, angle=-4):
+    """影つきで少し傾けて置く(写真をデスクに置いた感じ)"""
+    from PIL import ImageFilter
+    lay = lay.rotate(angle, expand=True, resample=Image.BICUBIC)
+    sh = Image.new("RGBA", (lay.width + 80, lay.height + 80), (0, 0, 0, 0))
+    a = lay.split()[3].point(lambda v: 90 if v else 0)
+    sh.paste((0, 0, 0, 255), (40, 52), a)
+    sh = sh.filter(ImageFilter.GaussianBlur(18))
+    im.paste(sh, (x - 40, y - 40), sh)
+    im.paste(lay, (x, y), lay)
+
+
+def spaced(g, xy, s, f, fill, gap=10, anchor_center=True):
+    w = sum(g.textlength(c, font=f) for c in s) + gap * (len(s) - 1)
+    x = xy[0] - w / 2 if anchor_center else xy[0]
+    for c in s:
+        g.text((x, xy[1]), c, font=f, fill=fill, anchor="lm"); x += g.textlength(c, font=f) + gap
+
+
+def qq2():
+    """おしゃれ版(12/20 本人「ダサい・850超えで」):D=紺×金、E=クリーム×黒の雑誌風"""
+    proof = pp.proof_layer([(pq.PROOF / "total_hours.png", (480, 285, 1070, 445))], width=700)
+    outs = {}
+    for k, (bg, ink, sub, acc) in {"D": ((16, 27, 58), (255, 255, 255), (170, 180, 205), (232, 190, 110)),
+                                   "E": ((246, 241, 232), (22, 22, 22), (110, 105, 98), (200, 70, 50))}.items():
+        im = Image.new("RGB", (W, H), bg); g = ImageDraw.Draw(im)
+        spaced(g, (W / 2, 420), "MY ENGLISH ROUTINE", serif(34), sub, gap=8)
+        g.line([(W / 2 - 60, 470), (W / 2 + 60, 470)], fill=acc, width=3)
+        spaced(g, (W / 2, 560), "TOEIC", serif(64), ink, gap=18)
+        f = serif(330)
+        nw = g.textlength("850", font=f); pw = gr.text_w(gr.jp(70), "超え")
+        x0 = W / 2 - (nw + 20 + pw) / 2
+        g.text((x0, 760), "850", font=f, fill=acc, anchor="lm")
+        g.text((x0 + nw + 20, 840), "超え", font=gr.jp(70), fill=ink, anchor="lm")
+        g.text((W / 2, 1000), "1日4コマ × 約半年", font=gr.jp(54), fill=ink, anchor="mm")
+        g.text((W / 2, 1075), "653 lessons", font=serif(52, italic=True), fill=sub, anchor="mm")
+        shadow_paste(im, proof, W // 2 - 360, 1150)
+        g = ImageDraw.Draw(im)
+        g.text((W / 2, 1520), "やってよかった、英語の100本ノック", font=gr.jp(44, bold=False), fill=ink, anchor="mm")
+        f30 = gr.jp(26); g.rounded_rectangle([960, 380, 1030, 420], 10, outline=sub, width=2)
+        g.text((995, 400), "PR", font=f30, fill=sub, anchor="mm")
+        outs[k] = im
+        im.save(OUT / f"cover_qq_{k}.jpg", quality=93)
+    return outs
+
+
+
+
+def hl_icons():
+    """ハイライト「やってよかった」のカバー(遠目でもわかる記号1つ+無地。カバー D の紺×金にそろえる)。丸く切り抜かれる中央 約700px に収める"""
+    from PIL import ImageFont
+    NAVY, GOLD, WHITE = (16, 27, 58), (232, 190, 110), (255, 255, 255)
+    out = {}
+    def base(bg):
+        return Image.new("RGB", (W, H), bg)
+    # 1:紺に金のチェック(やった!)
+    im = base(NAVY); g = ImageDraw.Draw(im)
+    g.ellipse([W / 2 - 300, H / 2 - 300, W / 2 + 300, H / 2 + 300], outline=GOLD, width=34)
+    g.line([(W / 2 - 160, H / 2 + 10), (W / 2 - 40, H / 2 + 140), (W / 2 + 180, H / 2 - 130)], fill=GOLD, width=70, joint="curve")
+    out["check"] = im
+    # 2:金に紺の星(おすすめ)
+    im = base(GOLD); g = ImageDraw.Draw(im)
+    import math
+    pts = [(W / 2 + r * math.cos(math.radians(-90 + 36 * i)), H / 2 + 20 + r * math.sin(math.radians(-90 + 36 * i)))
+           for i, r in zip(range(10), [330, 140] * 5)]
+    g.polygon(pts, fill=NAVY)
+    out["star"] = im
+    # 3:紺に金の親指(グッド)
+    im = base(NAVY); g = ImageDraw.Draw(im)
+    cx, cy = W / 2 + 20, H / 2 + 20
+    g.rounded_rectangle([cx - 260, cy - 60, cx - 150, cy + 250], 30, fill=GOLD)          # 手首
+    g.rounded_rectangle([cx - 120, cy - 80, cx + 200, cy + 250], 70, fill=GOLD)          # こぶし
+    g.polygon([(cx - 110, cy - 40), (cx - 30, cy - 330), (cx + 60, cy - 300), (cx + 40, cy - 40)], fill=GOLD)  # 親指
+    g.ellipse([cx - 40, cy - 370, cx + 70, cy - 260], fill=GOLD)
+    for k in range(3):
+        g.line([(cx - 60, cy + 20 + k * 75), (cx + 190, cy + 20 + k * 75)], fill=NAVY, width=10)
+    out["thumb"] = im
+    for k, im in out.items():
+        im.save(OUT / f"hl_yatte_{k}.jpg", quality=93)
+    return out
+
+
 if __name__ == "__main__":
-    {"qq": qq}[sys.argv[1]]()
+    {"qq": qq, "qq2": qq2, "hl": hl_icons}[sys.argv[1]]()

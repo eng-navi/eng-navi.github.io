@@ -6,7 +6,7 @@ LESSONS = [dict(
     no=902, theme="mind + 動名詞+QQ English の紹介",
     hook=("mind のあと、", "speak? speaking?"),
     en="Would you mind speaking a little more slowly?",
-    lines=[[("Would", "M"), ("you", "S"), ("mind", "V")], [("speaking a little more slowly?", "G")]],
+    lines=[[("Would", "M"), (" you", "S"), (" mind", "V")], [("speaking a little more slowly?", "G")]],
     labels={"V": "V(気にする)", "G": "〜すること(動名詞)"},
     steps=[
         ("01", "mind", "mind のあとは", "*動名詞*", {"S", "V"},
