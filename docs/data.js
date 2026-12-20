@@ -5148,5 +5148,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 270,
+    "text": "Our neighbors are always kind to us, and the same goes for their kids.",
+    "target": "the same goes for",
+    "glossary": [
+      "neighbor：近所の人",
+      "be kind to A：Aに親切だ",
+      "the same goes for A：Aについても同じことが言える"
+    ],
+    "translation": "うちの近所の人たちはいつも親切で、それは子どもたちも同じだ。",
+    "explanation": "the same goes for A は「Aについても同じことが言える、Aも同じだ」という意味です。\nこの go は「(話・ことが)当てはまる」という意味で使われています。\n前の文の内容を受けて、ほかの人や物にも当てはまる、と言いたいときに便利です。",
+    "audio": "audio/q270.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
