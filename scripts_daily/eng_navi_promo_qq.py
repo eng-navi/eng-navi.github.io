@@ -24,4 +24,4 @@ LESSONS = [dict(
                       "eng_navi"),
 )]
 
-DISP = {"マインド": "mind", "スピーキング": "speaking", "キューキューイングリッシュ": "QQ English", "エルとアール": "L と R", "ティーエイチ": "TH"}
+DISP = {**promo_qq.DISP, "マインド": "mind", "スピーキング": "speaking"}

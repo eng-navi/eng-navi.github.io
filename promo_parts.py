@@ -30,13 +30,35 @@ def say_dur(parts):
     return sum(sr.dur(k, x) + 0.08 for k, x in parts)
 
 
-def phrase_sub(base, t, text, total, y=1560):
-    """字幕:ひとこと(、。?まで)ずつ。*語* を含むひとことは青(listening_reel.phrase_sub と同じ)"""
-    ps = [x for x in re.split(r"(?<=[、。?])", text) if x.strip()]
-    n = sum(len(p.replace("*", "")) for p in ps); acc, cur, t0 = 0.08, ps[-1], 0
-    for p in ps:
-        if t < acc + total * len(p.replace("*", "")) / n: cur, t0 = p, acc; break
-        acc += total * len(p.replace("*", "")) / n
+def phrase_sub(base, t, text, total, y=1560, parts=None):
+    """字幕:ひとこと(、。?まで)ずつ。*語* を含むひとことは青(listening_reel.phrase_sub と同じ)。
+    parts(声の部品)を渡すと、部品ごとの本当の長さで時間を割る(字幕と声のずれを防ぐ・2026-12-20)。
+    表示はカタカナの英語を英字に(sr.DISP:キューキューイングリッシュ → QQ English など)"""
+    segs = []  # (ひとこと, 始まり, 終わり)
+    if parts:
+        acc = 0.0
+        for k, x in parts:
+            d = sr.dur(k, x) + 0.08
+            if k == "gap": acc += d; continue
+            txt = x if k == "ja" else x.rstrip(".?") + "、"
+            ps = [p for p in re.split(r"(?<=[、。?])", txt) if p.strip()]
+            n = sum(len(p.replace("*", "")) for p in ps) or 1
+            a = acc + 0.08
+            for p in ps:
+                b = a + (d - 0.08) * len(p.replace("*", "")) / n
+                segs.append((p, a, b)); a = b
+            acc += d
+    else:
+        ps = [x for x in re.split(r"(?<=[、。?])", text) if x.strip()]
+        n = sum(len(p.replace("*", "")) for p in ps); a = 0.08
+        for p in ps:
+            b = a + total * len(p.replace("*", "")) / n
+            segs.append((p, a, b)); a = b
+    cur, t0 = segs[-1][0], segs[-1][1]
+    for p, a, b in segs:
+        if t < b: cur, t0 = p, a; break
+    for k_, v_ in sorted(sr.DISP.items(), key=lambda kv: -len(kv[0])):
+        cur = cur.replace(k_, v_)
     f = gr.jp(46)
     plain = cur.replace("*", "").rstrip("、")
     words, lines, line = re.findall(r"[A-Za-z0-9'’]+[.,?!]?\s*|\s+|.", plain), [], ""
@@ -111,7 +133,7 @@ def scenes(S, pm, start=4):
                 if sc.get("proof_note"):
                     ImageDraw.Draw(bb).text((W // 2, yy + lay.height + 30), sc["proof_note"], font=gr.jp(26, bold=False), fill=(110, 110, 120), anchor="mm")
             pr_tag(bb)
-            phrase_sub(bb, t, text_of(sc["say"]), ptot)
+            phrase_sub(bb, t, text_of(sc["say"]), ptot, parts=sc["say"])
         sr.scene(S, promo, sc["say"], (f"{start + k:02d}", sc.get("rail", "耳ならし")))
 
 
@@ -121,7 +143,11 @@ def hl_scene(S, hl):
     import promo_speak as ps  # 読み込むと JA_TEMPO が 1.6 になるので戻す
     gr.JA_TEMPO = t0
     tot = say_dur(hl["say"])
-    cov = hl_cover(hl.get("cover"))
+    if hl.get("cover_img"):  # 本物のハイライトのアイコン(中央を正方形に切って使う)
+        ci = Image.open(hl["cover_img"]).convert("RGB"); m = min(ci.size)
+        cov = ci.crop(((ci.width - m) // 2, (ci.height - m) // 2, (ci.width + m) // 2, (ci.height + m) // 2)).resize((300, 300))
+    else:
+        cov = hl_cover(hl.get("cover"))
 
     my = 800 if hl.get("deal") else 700  # 「今だけ」の札があるときは見本を少し下に
 
@@ -141,7 +167,7 @@ def hl_scene(S, hl):
                 g.ellipse([ox - r, oy - r, ox + r, oy + r], outline=(222, 60, 48), width=6)
         if hl.get("deal"): deal_badge(bb, t, *hl["deal"])
         pr_tag(bb)
-        phrase_sub(bb, t, hl["sub"], tot, y=1660 if hl.get("deal") else 1560)
+        phrase_sub(bb, t, hl["sub"], tot, y=1660 if hl.get("deal") else 1560, parts=hl["say"])
     sr.scene(S, cta, hl["say"], ("→", "ハイライト"))
 
 
