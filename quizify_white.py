@@ -279,6 +279,58 @@ REELS = [
     {'intro': '幅広さと理解を表す2つ🧩\n今日は「幅広い〜」「〜を理解する」です。', 'tags': '#英会話 #英検2級 #英語学習', 'items': [(227, 'a wide range of A', '幅広いA', '幅広い', 'その店では幅広い商品を扱っている。', 'The store sells a wide range of products.', ['A は複数形の名詞', 'range は「範囲」', 'a variety of A とほぼ同じ']), (228, 'figure out A', 'Aを理解する、解決する', 'を理解する', 'この機械の使い方がわからない。', "I can't figure out how to use this machine.", ['how to do / why SV などがよく続く', 'understand より口語的', 'figure は名詞で「数字、姿」'])]},
     {'intro': '決意と生き残りの2つ💪\n今日は「〜しようと決心している」「〜を生き延びる」です。', 'tags': '#大学受験 #英単語 #英文法', 'items': [(229, 'be determined to do', '〜しようと固く決心している', '決心している', '彼は試験に合格しようと固く決心している。', 'He is determined to pass the exam.', ['determine to do より強い決意', '名詞は determination(決意)', 'determine は「決める、決定する」']), (230, 'survive A', 'Aを生き延びる、Aより長生きする', 'を生き延びる', 'その木は大きな台風を生き延びた。', 'The tree survived the big typhoon.', ['前置詞はいらない(× survive from)', '名詞は survival(生存)', 'survivor は「生存者」'])]},
 ]
+
+REELS += [
+    dict(intro='くつろぎと道具の2つ📱\n今日は「くつろいだ気分になる」「電子機器」です。', tags='#英検2級 #英単語 #共通テスト',
+         items=[
+             (303, 'feel relaxed', 'くつろいだ気分になる', 'くつろいだ気分になる', 'お風呂に入ると、くつろいだ気分になる。', 'I feel relaxed after a hot bath.',
+              ['relaxed は人の気分、relaxing は「くつろがせる」もの(-ed と -ing の区別がよく出る)', '動詞 relax は「くつろぐ」', 'a relaxing holiday で「のんびりした休日」']),
+             (304, 'an electronic device', '電子機器', '電子機器', '試験中は、電子機器の電源を切ってください。', 'Please turn off all electronic devices during the test.',
+              ['device は数えられる名詞(devices)', 'a mobile device で「携帯端末」', '動詞 devise(考え出す)とつづりが違う']),
+         ]),
+    dict(intro='長文で効く2つ🧠\n今日は「概念をつかむ」「この文脈では」です。', tags='#大学受験 #英語長文 #英単語',
+         items=[
+             (305, 'grasp the concept', '概念をつかむ、理解する', '概念をつかむ', '例を見ると、その概念をつかみやすい。', 'Examples help you grasp the concept.',
+              ['grasp は「しっかりつかむ」→「理解する」', 'concept は「考え方、概念」', 'the concept of A で「Aという考え方」']),
+             (306, 'in this context', 'この文脈では', 'この文脈では', 'この文脈では、その語は「冷たい」という意味だ。', 'In this context, the word means "unfriendly."',
+              ['context は「文脈、状況」', '長文の語彙問題は文脈で意味を決める', 'out of context で「文脈を無視して」']),
+         ]),
+    dict(intro='長文でよく見る2つ📊\n今日は「都市部で」「Aが〜するのは珍しい」です。', tags='#共通テスト #英語長文 #大学受験',
+         items=[
+             (307, 'in urban areas', '都市部で', '都市部で', '都市部では、家賃が高い。', 'Rent is high in urban areas.',
+              ['反対は in rural areas(農村部で)', 'urban は名詞の前で使う', '名詞 urbanization は「都市化」']),
+             (308, 'It is rare for A to do', 'Aが〜するのは珍しい', 'Aがするのは珍しい', '彼が遅刻するのは珍しい。', 'It is rare for him to be late.',
+              ['for A は to do の主語', '反対は It is common for A to do', '副詞 rarely は「めったに〜ない」']),
+         ]),
+    dict(intro='人前に立つ2つ🎤\n今日は「大勢の観客」「技術を身につける」です。', tags='#英検2級 #英単語 #英作文',
+         items=[
+             (309, 'a large audience', '大勢の観客', '大勢の観客', 'その歌手は、大勢の観客の前で歌った。', 'The singer sang in front of a large audience.',
+              ['many audience とは言わない(large / small を使う)', 'audience は観客全体のまとまり', 'speaker と audience はセットで出る']),
+             (310, 'master the technique', '技術を身につける', '技術を身につける', 'その技術を身につけるには、何年もかかる。', 'It takes years to master the technique.',
+              ['master は動詞で「習得する」', 'technique は「やり方、技術」', 'technology(科学技術)との区別がよく問われる']),
+         ]),
+    dict(intro='流行と時間の2つ👗\n今日は「流行に乗る」「その前日」です。', tags='#英検2級 #英熟語 #大学受験',
+         items=[
+             (311, 'follow the trend', '流行に乗る', '流行に乗る', '彼女は、いつも流行に乗っている。', 'She always follows the latest trends.',
+              ['the latest trend で「最新の流行」', 'set a trend で「流行を作る」', 'グラフの「傾向」の意味でもよく出る']),
+             (312, 'the previous day', 'その前日', 'その前日', '私は、その前日に荷造りをすませていた。', 'I had packed my bags the previous day.',
+              ['the day before とほぼ同じ', 'previous は「前の」', '話した時から見た「昨日」は yesterday']),
+         ]),
+    dict(intro='受け継ぐ・効率の2つ🏯\n今日は「先祖から受け継がれる」「効率のよいやり方」です。', tags='#大学受験 #英単語 #共通テスト',
+         items=[
+             (313, 'be handed down from our ancestors', '先祖から受け継がれる', '先祖から受け継がれる', 'この祭りは、先祖から受け継がれてきた。', 'This festival has been handed down from our ancestors.',
+              ['ancestor は「先祖」、反対は descendant(子孫)', 'hand down は「伝える」', 'pass down もほぼ同じ']),
+             (314, 'an efficient way to do', '〜する効率のよいやり方', '効率のよいやり方', '単語を覚える効率のよいやり方を教えて。', 'Tell me an efficient way to learn new words.',
+              ['名詞 efficiency は「効率」', 'effective は「効果のある」(区別がよく出る)', 'energy-efficient で「省エネの」']),
+         ]),
+    dict(intro='からだと量の2つ🩹\n今日は「痛がって」「膨大な量の」です。', tags='#英検2級 #英熟語 #高校英語',
+         items=[
+             (315, 'be in pain', '痛がっている、苦しんでいる', '痛がっている', 'その犬は、足を痛がっている。', 'The dog is in pain because of its leg.',
+              ['pain は「痛み」', 'painful は「痛い」', 'take pains で「苦労する」(複数形に注意)']),
+             (316, 'a vast amount of A', '膨大な量のA', '膨大な量の', 'AIは、膨大な量のデータから学ぶ。', 'AI learns from a vast amount of data.',
+              ['amount は数えられない名詞に使う', '数えられる名詞なら a vast number of', 'vast は「広大な、膨大な」']),
+         ]),
+]
 REELS += [
     {'intro': '場面にふさわしいか、どこでするか🎤\n今日は「〜にふさわしい」「人前で」です。', 'tags': '#英検2級 #英単語 #大学受験', 'items': [(231, 'be appropriate for A', 'Aにふさわしい、適切な', 'にふさわしい', 'この服は面接にふさわしくない。', 'These clothes are not appropriate for an interview.', ['前置詞は for(to も可)', '反対は inappropriate', 'suitable とほぼ同じ意味']), (232, 'in public', '人前で、公然と', '人前で', '彼は人前で話すのが苦手だ。', 'He is not good at speaking in public.', ['public の前に冠詞はつけない', '反対は in private(内密に)', 'the public は「一般の人々」'])]},
     {'intro': '比べるときに使う2つ⚖️\n今日は「〜とは対照的に」「〜に等しい」です。', 'tags': '#英検2級 #英文法 #共通テスト', 'items': [(233, 'in contrast to A', 'Aとは対照的に', 'とは対照的に', '兄とは対照的に、弟はとても静かだ。', 'In contrast to his older brother, he is very quiet.', ['with も使える(in contrast with A)', '文と文をつなぐ in contrast(対照的に)も頻出', '名詞 contrast は第1音節を強く読む']), (234, 'be equal to A', 'Aに等しい、Aに匹敵する', 'に等しい', '1キロは1000メートルに等しい。', 'One kilometer is equal to 1,000 meters.', ['前置詞は to', '「(仕事などに)対応できる」の意味も', '名詞は equality(平等)'])]},
