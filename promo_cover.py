@@ -162,5 +162,57 @@ def hl_icons():
     return out
 
 
+def hl_icons2():
+    """ハイライト「やってよかった」2回目(12/20 本人「ダサい。かっこよく、文言に合う形」):紺×金・カバー D とそろえる"""
+    import math
+    from PIL import ImageFilter
+    NAVY, GOLD, GOLD2 = (16, 27, 58), (232, 190, 110), (196, 150, 72)
+    cx, cy = W / 2, H / 2
+    out = {}
+
+    def draw_laurel(im, r=330, col=GOLD):
+        """月桂樹の輪:下から上へ伸びる枝に、外・内の葉を交互に"""
+        g = ImageDraw.Draw(im)
+        for side in (-1, 1):
+            pts = [(cx + r * math.cos(math.radians(90 + side * d)), cy + r * math.sin(math.radians(90 + side * d))) for d in range(20, 150, 2)]
+            g.line(pts, fill=col, width=10)
+            for n, d in enumerate(range(30, 150, 13)):
+                th = math.radians(90 + side * d)
+                x, y = cx + r * math.cos(th), cy + r * math.sin(th)
+                tx, ty = -side * math.sin(th), side * math.cos(th)   # 上へ進む向き
+                base_ang = math.degrees(math.atan2(-ty, tx))
+                for k, tilt in enumerate((35, -35)):
+                    L = 120 - d * 0.35
+                    leaf = Image.new("RGBA", (int(L), 46), (0, 0, 0, 0))
+                    ImageDraw.Draw(leaf).ellipse([0, 0, int(L) - 1, 45], fill=col + (255,))
+                    big = Image.new("RGBA", (int(L) * 2, int(L) * 2), (0, 0, 0, 0))
+                    big.paste(leaf, (int(L), int(L) - 23), leaf)   # 葉の付け根を中心に
+                    lf = big.rotate(base_ang + tilt, resample=Image.BICUBIC)
+                    im.paste(lf, (int(x - lf.width / 2), int(y - lf.height / 2)), lf)
+
+    # 1:月桂樹+Good(よかった)
+    im = Image.new("RGB", (W, H), NAVY)
+    draw_laurel(im)
+    g = ImageDraw.Draw(im)
+    g.text((cx, cy - 10), "Good", font=serif(190, italic=True), fill=GOLD, anchor="mm")
+    out["laurel_good"] = im
+    # 2:月桂樹+チェック(やった)
+    im = Image.new("RGB", (W, H), NAVY)
+    draw_laurel(im)
+    g = ImageDraw.Draw(im)
+    g.line([(cx - 130, cy + 5), (cx - 30, cy + 110), (cx + 150, cy - 110)], fill=GOLD, width=58, joint="curve")
+    out["laurel_check"] = im
+    # 3:金のメダル(ふちの細い二重線+Best)
+    im = Image.new("RGB", (W, H), NAVY); g = ImageDraw.Draw(im)
+    g.ellipse([cx - 300, cy - 300, cx + 300, cy + 300], fill=GOLD)
+    g.ellipse([cx - 265, cy - 265, cx + 265, cy + 265], outline=NAVY, width=6)
+    g.text((cx, cy - 40), "My", font=serif(110, italic=True), fill=NAVY, anchor="mm")
+    g.text((cx, cy + 80), "Best", font=serif(150), fill=NAVY, anchor="mm")
+    out["medal"] = im
+    for k, im in out.items():
+        im.save(OUT / f"hl_yatte_{k}.jpg", quality=93)
+    return out
+
+
 if __name__ == "__main__":
-    {"qq": qq, "qq2": qq2, "hl": hl_icons}[sys.argv[1]]()
+    {"qq": qq, "qq2": qq2, "hl": hl_icons, "hl2": hl_icons2}[sys.argv[1]]()
