@@ -5243,5 +5243,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 275,
+    "category": "動名詞",
+    "question": "My father is accustomed to ( ) up before sunrise.",
+    "options": [
+      "get",
+      "getting"
+    ],
+    "answer": 2,
+    "translation": "父は日の出前に起きることに慣れている。",
+    "explanation": "be accustomed to は「〜に慣れている」という意味です。\nこの to は不定詞ではなく前置詞なので、うしろには名詞か動名詞が続きます。\nlook forward to doing と同じ形ですね。\n\nしたがって、②getting が正解。",
+    "audio": "audio/q275.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
