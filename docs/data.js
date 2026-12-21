@@ -5205,5 +5205,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 273,
+    "text": "After a slow start to the season, the coach finally got the team back on track.",
+    "target": "got the team back on track",
+    "glossary": [
+      "a slow start：もたついた出だし",
+      "the season：(スポーツの)シーズン",
+      "get X back on track：Xを立て直す、元の調子に戻す"
+    ],
+    "translation": "シーズンの出だしはもたついたが、コーチがついにチームを立て直した。",
+    "explanation": "get X back on track は「Xを元の軌道に戻す」、つまり「立て直す」という意味です。\ntrack は線路やコースのことで、外れかけたものをコースに戻すイメージです。\nチームや計画、生活などがうまくいかなくなったあとに、よく使われます。",
+    "audio": "audio/q273.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
