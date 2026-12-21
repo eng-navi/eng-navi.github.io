@@ -5224,5 +5224,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 274,
+    "category": "数・比較",
+    "question": "Each of the hotel rooms ( ) a small balcony.",
+    "options": [
+      "has",
+      "have"
+    ],
+    "answer": 1,
+    "translation": "そのホテルの部屋には、どれも小さなバルコニーがついている。",
+    "explanation": "主語は Each of the hotel rooms です。\nrooms につられやすいですが、中心は Each で、「それぞれ1つ」なので単数として扱います。\nそのため、動詞は3人称単数の has になります。\n\nしたがって、①has が正解。",
+    "audio": "audio/q274.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
