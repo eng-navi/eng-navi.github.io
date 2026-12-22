@@ -5262,5 +5262,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 276,
+    "text": "From the train window, we caught a glimpse of Mt. Fuji between the clouds.",
+    "target": "caught a glimpse of",
+    "glossary": [
+      "train window：電車の窓",
+      "catch a glimpse of X：Xをちらっと見る",
+      "between the clouds：雲のあいだに"
+    ],
+    "translation": "電車の窓から、雲のあいだに富士山がちらっと見えた。",
+    "explanation": "catch a glimpse of X は「Xをちらっと見る、一瞬見かける」という意味です。\nglimpse は「ちらっと見えること」で、じっくり見る look at とは違い、ほんの一瞬だけ目に入る感じです。\n有名人や景色など、「見られてうれしいもの」によく使います。",
+    "audio": "audio/q276.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
