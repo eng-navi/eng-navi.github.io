@@ -5281,5 +5281,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 277,
+    "category": "数・比較",
+    "question": "This year, we received many ( ) applications than last year.",
+    "options": [
+      "more",
+      "most"
+    ],
+    "answer": 1,
+    "translation": "今年は、去年よりもずっと多くの応募があった。",
+    "explanation": "うしろに than last year があるので、比較級の more を選びます。\nmany more + 複数名詞で「ずっと多くの〜」という意味です。\napplications は数えられる名詞なので、much ではなく many で強めています。\n\nしたがって、①more が正解。",
+    "audio": "audio/q277.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
