@@ -5300,5 +5300,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 278,
+    "category": "動名詞",
+    "question": "There is no point in ( ) about something you can't change.",
+    "options": [
+      "worrying",
+      "to worry"
+    ],
+    "answer": 1,
+    "translation": "変えられないことを心配しても意味がない。",
+    "explanation": "There is no point in doing で「〜しても意味がない、むだだ」という意味です。\nin は前置詞なので、うしろは動名詞になります。\n前置詞のあとに不定詞は来ません。\n\nしたがって、①worrying が正解。",
+    "audio": "audio/q278.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
