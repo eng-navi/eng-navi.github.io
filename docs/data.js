@@ -5338,5 +5338,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 280,
+    "category": "数・比較",
+    "question": "The new laptop is ( ) lighter than the old model.",
+    "options": [
+      "very",
+      "far"
+    ],
+    "answer": 2,
+    "translation": "新しいノートパソコンは、前のモデルよりはるかに軽い。",
+    "explanation": "lighter は比較級です。\n比較級を強めて「はるかに〜」と言うときは、far や much を使います。\nvery は原級(light)を強める語で、比較級には使えません。\n\nしたがって、②far が正解。",
+    "audio": "audio/q280.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
