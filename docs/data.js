@@ -5319,5 +5319,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 279,
+    "text": "The café serves drinks from all over the world — Turkish coffee, Indian chai, and Vietnamese egg coffee, to name a few.",
+    "target": "to name a few",
+    "glossary": [
+      "serve：(飲食物を)出す",
+      "from all over the world：世界中から",
+      "to name a few：いくつか例を挙げると"
+    ],
+    "translation": "そのカフェは世界中の飲み物を出している。いくつか例を挙げると、トルココーヒー、インドのチャイ、ベトナムのエッグコーヒーなどだ。",
+    "explanation": "to name a few は「いくつか例を挙げると、ほんの一例だが」という意味です。\n例を並べたあとに置いて、「ほかにもまだたくさんある」ことを伝えます。\nname はここでは動詞で「名前を挙げる」という意味です。",
+    "audio": "audio/q279.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
