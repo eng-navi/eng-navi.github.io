@@ -5357,5 +5357,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 281,
+    "category": "不定詞",
+    "question": "( ) to say, the children were thrilled to see the snow.",
+    "options": [
+      "Needless",
+      "Useless"
+    ],
+    "answer": 1,
+    "translation": "言うまでもなく、子どもたちは雪を見て大喜びした。",
+    "explanation": "Needless to say は「言うまでもなく」という意味の決まった言い方です。\nto tell the truth(実を言うと)などと同じ、独立不定詞の仲間です。\nUseless to say という言い方はありません。\n\nしたがって、①Needless が正解。",
+    "audio": "audio/q281.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
