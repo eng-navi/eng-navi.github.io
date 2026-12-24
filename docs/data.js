@@ -5396,5 +5396,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 283,
+    "category": "接続詞",
+    "question": "You can borrow my bike ( ) you bring it back by Sunday.",
+    "options": [
+      "as long as",
+      "even though"
+    ],
+    "answer": 1,
+    "translation": "日曜までに返してくれるなら、自転車を貸してあげるよ。",
+    "explanation": "「自転車を貸す」と「日曜までに返す」の関係を考えます。\n「返してくれるなら」という条件なので、as long as(〜する限り、〜しさえすれば)が入ります。\neven though は「〜なのに」で、事実をつなぐ逆接です。\n\nしたがって、①as long as が正解。",
+    "audio": "audio/q283.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
