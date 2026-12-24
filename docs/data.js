@@ -5415,5 +5415,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 284,
+    "category": "動名詞",
+    "question": "We spent the whole afternoon ( ) the garage.",
+    "options": [
+      "to clean",
+      "cleaning"
+    ],
+    "answer": 2,
+    "translation": "私たちは午後ずっと、ガレージの掃除をしていた。",
+    "explanation": "spend + 時間 + doing で「〜して時間を過ごす」という意味です。\n時間のあとには動名詞(-ing形)が続きます。\nto clean にはなりません。\n\nしたがって、②cleaning が正解。",
+    "audio": "audio/q284.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
