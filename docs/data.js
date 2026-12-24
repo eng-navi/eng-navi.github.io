@@ -5376,5 +5376,25 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 282,
+    "text": "Many older people fall victim to phone scams because the callers sound so convincing.",
+    "target": "fall victim to",
+    "glossary": [
+      "older people：高齢者",
+      "fall victim to X：Xの犠牲になる、被害にあう",
+      "phone scam：電話詐欺",
+      "convincing：もっともらしい、説得力のある"
+    ],
+    "translation": "電話をかけてくる人の話がとてももっともらしいので、多くの高齢者が電話詐欺の被害にあう。",
+    "explanation": "fall victim to X は「Xの犠牲になる、Xの被害にあう」という意味です。\nこの fall は「(ある状態に)なる」という意味で、fall asleep(眠りにつく)と同じ使い方です。\nvictim の前に a がつかないのもポイントです。\nニュースや英検の長文でよく見かけます。",
+    "audio": "audio/q282.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
