@@ -5471,5 +5471,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 287,
+    "category": "動名詞",
+    "question": "Most of the staff objected to ( ) on weekends.",
+    "options": [
+      "working",
+      "work"
+    ],
+    "answer": 1,
+    "translation": "スタッフの多くが、週末に働くことに反対した。",
+    "explanation": "object to は「〜に反対する」という意味です。\nこの to は前置詞なので、うしろには動名詞が来ます。\nbe accustomed to や look forward to と同じ仲間です。\n\nしたがって、①working が正解。",
+    "audio": "audio/q287.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
