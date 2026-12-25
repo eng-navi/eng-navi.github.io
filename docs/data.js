@@ -5452,5 +5452,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 286,
+    "category": "前置詞",
+    "question": "The library will be closed from December 28 ( ) January 3.",
+    "options": [
+      "by",
+      "until"
+    ],
+    "answer": 2,
+    "translation": "図書館は12月28日から1月3日まで休館する。",
+    "explanation": "閉まっている状態が1月3日まで続く、という意味です。\n「〜まで(ずっと)」と継続を表すのは until です。\nby は「〜までに」で、締め切りを表します。\n\nしたがって、②until が正解。",
+    "audio": "audio/q286.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
