@@ -5434,5 +5434,23 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 285,
+    "text": "The hotel was small, but its service left nothing to be desired.",
+    "target": "left nothing to be desired",
+    "glossary": [
+      "service：サービス",
+      "leave nothing to be desired：申し分ない、文句のつけようがない"
+    ],
+    "translation": "そのホテルは小さかったが、サービスは申し分なかった。",
+    "explanation": "leave nothing to be desired は「望まれることを何も残さない」、つまり「申し分ない、完ぺきだ」という意味です。\ndesire は「望む」で、「これ以上望むことがない」と考えるとわかりやすいです。\n逆に leave a lot to be desired は「改善の余地が大いにある、物足りない」という意味になります。",
+    "audio": "audio/q285.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
