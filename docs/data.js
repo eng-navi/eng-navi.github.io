@@ -5490,5 +5490,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 288,
+    "text": "Scientists are still grappling with the question of why we need to sleep.",
+    "target": "grappling with",
+    "glossary": [
+      "scientist：科学者",
+      "grapple with X：X(難しい問題)に取り組む、格闘する",
+      "the question of why SV：なぜ〜かという問題"
+    ],
+    "translation": "科学者たちは、なぜ人は眠る必要があるのかという問題に今も取り組んでいる。",
+    "explanation": "grapple with X は「X(難しい問題)に取り組む、格闘する」という意味です。\ngrapple はもともと「取っ組み合う」という意味で、簡単には解けない問題と組み合っているイメージです。\ndeal with より「苦労している」感じが強く、英検の長文や新聞でよく出ます。",
+    "audio": "audio/q288.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
