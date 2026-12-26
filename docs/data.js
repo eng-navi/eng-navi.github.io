@@ -5528,5 +5528,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 290,
+    "category": "不定詞",
+    "question": "The stranger was ( ) show us the way to the station.",
+    "options": [
+      "kind enough to",
+      "enough kind to"
+    ],
+    "answer": 1,
+    "translation": "知らない人が、親切にも駅までの道を教えてくれた。",
+    "explanation": "〈形容詞 + enough to do〉で「〜するのに十分…だ」という意味です。\nenough は形容詞のうしろに置くのがルールです。\nkind enough to do で「親切にも〜してくれる」となります。\n\nしたがって、①kind enough to が正解。",
+    "audio": "audio/q290.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
