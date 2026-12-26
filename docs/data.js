@@ -5509,5 +5509,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 289,
+    "category": "品詞",
+    "question": "Most of the vegetables in this restaurant are grown ( ).",
+    "options": [
+      "local",
+      "locally"
+    ],
+    "answer": 2,
+    "translation": "このレストランの野菜は、ほとんどが地元で育てられている。",
+    "explanation": "are grown で文の形はもうそろっています。\nそのあとに加えるのは、動詞 grown を説明する副詞です。\n形容詞の local は名詞を説明する語なので、ここには入りません。\n\nしたがって、②locally が正解。",
+    "audio": "audio/q289.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
