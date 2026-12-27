@@ -334,5 +334,33 @@
   {
     "key": "call_the_shots",
     "at": "2027-01-17 18:00"
+  },
+  {
+    "key": "hit_the_road",
+    "at": "2027-01-18 18:00"
+  },
+  {
+    "key": "keep_an_eye_on",
+    "at": "2027-01-19 18:00"
+  },
+  {
+    "key": "bite_the_bullet",
+    "at": "2027-01-20 18:00"
+  },
+  {
+    "key": "hit_the_sack",
+    "at": "2027-01-21 18:00"
+  },
+  {
+    "key": "go_with_the_flow",
+    "at": "2027-01-22 18:00"
+  },
+  {
+    "key": "out_of_the_blue",
+    "at": "2027-01-23 18:00"
+  },
+  {
+    "key": "no_brainer",
+    "at": "2027-01-24 18:00"
   }
 ]

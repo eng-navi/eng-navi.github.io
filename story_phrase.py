@@ -110,6 +110,13 @@ STORIES = [
     ("in_hot_water", "in hot water", "まずい立場に", "He's in hot water with his boss.", "彼は上司とまずいことになってる", "熱いお湯につかって出られない"),
     ("ball_in_your_court", "The ball is in your court.", "次はあなたの番", "I sent my offer. The ball is in your court.", "条件は送ったよ。次はそっちの番", "テニスで、ボールが相手のコートにある"),
     ("call_the_shots", "call the shots", "仕切る・決める", "In this house, my mom calls the shots.", "この家では、母がすべて仕切っている", "ビリヤードで、どの球をねらうか宣言する人"),
+    ("hit_the_road", "hit the road", "そろそろ出発", "It's getting late. Let's hit the road.", "遅くなってきた。そろそろ出よう", "道をたたく=歩き出すイメージ"),
+    ("keep_an_eye_on", "keep an eye on", "〜を見ておく", "Can you keep an eye on my bag?", "バッグ見ててくれる?", "目をひとつ置いておくイメージ"),
+    ("bite_the_bullet", "bite the bullet", "腹をくくる", "I bit the bullet and called the dentist.", "腹をくくって歯医者に電話した", "弾をかんで痛みにたえる"),
+    ("hit_the_sack", "hit the sack", "寝る", "I'm exhausted. Time to hit the sack.", "くたくた。もう寝よう", "sack=わらを詰めた昔の布団"),
+    ("go_with_the_flow", "go with the flow", "流れに任せる", "No plans. I'll go with the flow.", "予定なし。流れに任せる", "川の流れに乗るように"),
+    ("out_of_the_blue", "out of the blue", "突然", "My old friend called me out of the blue.", "昔の友だちから突然電話がきた", "青空から急に雷が落ちるイメージ"),
+    ("no_brainer", "a no-brainer", "考えるまでもない", "Free coffee? That's a no-brainer.", "無料のコーヒー?考えるまでもない", "脳(brain)を使わなくていい"),
 ]
 
 
