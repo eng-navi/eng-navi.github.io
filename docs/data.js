@@ -5585,5 +5585,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 293,
+    "category": "動名詞",
+    "question": "My sister is busy ( ) for her final exams.",
+    "options": [
+      "preparing",
+      "to prepare"
+    ],
+    "answer": 1,
+    "translation": "姉は期末試験の準備で忙しい。",
+    "explanation": "「〜するのに忙しい」は〈be busy + doing〉で表します。\nbusy のうしろは to 不定詞ではなく、動名詞(-ing)をとるのがルールです。\n\nしたがって、①preparing が正解。",
+    "audio": "audio/q293.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
