@@ -5566,5 +5566,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 292,
+    "category": "時制",
+    "question": "( ) she joined our team, sales have nearly doubled.",
+    "options": [
+      "Though",
+      "Since"
+    ],
+    "answer": 2,
+    "translation": "彼女がチームに入ってから、売り上げはほぼ倍になった。",
+    "explanation": "主節が have nearly doubled という現在完了です。\n「入ってから今まで」の流れなので、起点を表す Since を使います。\nThough は「〜だけれども」で、意味がつながりません。\n\nしたがって、②Since が正解。",
+    "audio": "audio/q292.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
