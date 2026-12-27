@@ -669,6 +669,73 @@ REELS += [
     {'intro': '🎧 1回で聞き取れるか、試してみよう。\n今日は「何時まで?の質問」と「山のツアーガイド」です。', 'tags': '#TOEICリスニング #英語耳 #TOEIC600点', 'items': [(283, None, 'How late is the pharmacy open tonight?', '今夜、薬局は何時に開きますか。', '今夜、薬局は何時まで開いていますか。', 'B', ['How late ～?：何時まで〜', 'pharmacy：薬局', 'open：開いている']), (284, None, "Before we start walking, please check your shoes and fill your water bottles. The trail is about six kilometers long, and we'll stop for lunch at the waterfall.", '歩き始める前に、靴を確認して水筒に水を入れてください。道は約6キロで、滝のところで昼食の休憩をとります。', '歩き始める前に、靴を確認して水筒に水を入れてください。道は約6キロで、湖のところで昼食の休憩をとります。', 'A', ['fill A：Aをいっぱいにする', 'trail：(山などの)道', 'waterfall：滝'])]},
 ]
 
+REELS += [
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「どこに置く?の質問」と「プールのお知らせ」です。', tags='#TOEICリスニング #英語耳 #TOEIC対策',
+         items=[
+             (299, None, 'Where should I put these boxes?', 'この箱は、どこに置けばいいですか。', 'この箱は、どこに送ればいいですか。', 'A',
+              ['Where should I ~?：どこに〜すればいいですか', 'put：置く', 'box：箱']),
+             (300, None, 'Attention, swimmers. The pool will close thirty minutes early today for cleaning. The sauna and showers will stay open until nine.',
+              '水泳中のみなさまにお知らせします。本日、プールは清掃のため15分早く閉まります。サウナとシャワーは9時までご利用いただけます。',
+              '水泳中のみなさまにお知らせします。本日、プールは清掃のため30分早く閉まります。サウナとシャワーは9時までご利用いただけます。', 'B',
+              ['Attention, ~：〜のみなさまにお知らせします', 'for cleaning：清掃のため', 'stay open：開いたままである']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「最終電車の質問」と「サイズ交換のお願い」です。', tags='#TOEIC #リスニング #英語学習',
+         items=[
+             (301, None, 'What time does the last train leave?', '最終電車は何時に出ますか。', '始発電車は何時に出ますか。', 'A',
+              ['last train：最終電車', 'leave：出発する', 'first train：始発電車']),
+             (302, None, "Man: Hi, I bought this jacket yesterday, but it's too small. Can I exchange it? Woman: Of course. Do you have the receipt? Man: Yes, here it is.",
+              '男性:昨日このジャケットを買ったのですが、大きすぎます。交換できますか。女性:もちろんです。レシートはお持ちですか。男性:はい、これです。',
+              '男性:昨日このジャケットを買ったのですが、小さすぎます。交換できますか。女性:もちろんです。レシートはお持ちですか。男性:はい、これです。', 'B',
+              ['exchange：交換する', 'receipt：レシート、領収書', 'Here it is.：はい、これです']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「支払い方法の質問」と「海岸清掃のお知らせ」です。', tags='#TOEICリスニング #TOEIC600点 #スキマ時間',
+         items=[
+             (303, None, 'Can I pay by credit card?', 'クレジットカードで払えますか。', 'クレジットカードを作れますか。', 'A',
+              ['pay by A：Aで払う', 'credit card：クレジットカード', 'in cash：現金で']),
+             (304, None, "Our company's beach cleanup is this Saturday at eight a.m. Please bring gloves and a hat. Lunch will be provided after the event.",
+              '会社の海岸清掃は、今週土曜の朝8時からです。手袋と水筒を持ってきてください。終わったあとに昼食が出ます。',
+              '会社の海岸清掃は、今週土曜の朝8時からです。手袋と帽子を持ってきてください。終わったあとに昼食が出ます。', 'B',
+              ['cleanup：清掃', 'gloves：手袋', 'be provided：用意される、出される']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「歩く?タクシー?の質問」と「コピー機の紙づまり」です。', tags='#TOEICリスニング #ビジネス英語 #英語耳',
+         items=[
+             (305, None, 'Should we walk or take a taxi to the station?', '駅まで歩く?それともタクシーにする?', '駅まで歩く?それともバスにする?', 'A',
+              ['A or B：AかBか', 'take a taxi：タクシーに乗る', 'Should we ~?：〜しようか']),
+             (306, None, "Woman: The copy machine is jammed again. Man: I'll call the repair company. They usually come within an hour. Woman: Thanks. I need forty copies by three.",
+              '女性:コピー機がまた紙づまりしています。男性:修理会社に電話します。たいてい1時間以内に来てくれます。女性:ありがとう。3時までに40部必要なんです。',
+              '女性:コピー機がまた紙づまりしています。男性:修理会社に電話します。たいてい1時間以内に来てくれます。女性:ありがとう。2時までに40部必要なんです。', 'A',
+              ['be jammed：(紙が)つまっている', 'within an hour：1時間以内に', 'copy：(コピーの)1部']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「働いてどのくらい?の質問」と「ホテルのチェックアウト」です。', tags='#TOEIC #リスニング対策 #英語学習',
+         items=[
+             (307, None, 'How long have you worked here?', 'ここまで通勤に、どのくらいかかりますか。', 'ここで働いて、どのくらいになりますか。', 'B',
+              ['How long have you ~?：どのくらい〜していますか', 'work here：ここで働く', 'How long does it take?：どのくらいかかりますか']),
+             (308, None, 'Thank you for staying at Lakeview Hotel. Checkout is at eleven. If you need a late checkout, please call the front desk by nine.',
+              'レイクビューホテルにお泊まりいただき、ありがとうございます。チェックアウトは11時です。遅めのチェックアウトをご希望の方は、10時までにフロントにお電話ください。',
+              'レイクビューホテルにお泊まりいただき、ありがとうございます。チェックアウトは11時です。遅めのチェックアウトをご希望の方は、9時までにフロントにお電話ください。', 'B',
+              ['checkout：チェックアウト', 'late checkout：遅めのチェックアウト', 'front desk：フロント']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「〜しませんでした?の質問」と「送別会のさそい」です。', tags='#TOEICリスニング #TOEIC対策 #スキマ時間',
+         items=[
+             (309, None, "Didn't you order more paper last week?", '先週、紙を追加で注文しませんでしたか。', '先週、インクを追加で注文しませんでしたか。', 'A',
+              ["Didn't you ~?：〜しませんでしたか", 'order：注文する', 'more A：追加のA']),
+             (310, None, "Man: Are you coming to Tom's farewell party on Friday? Woman: I'd love to, but I have a dentist appointment. Could you give him this card for me?",
+              '男性:金曜のトムの送別会、来る?女性:行きたいけど、病院の予約があるの。このカードを代わりに渡してくれる?',
+              '男性:金曜のトムの送別会、来る?女性:行きたいけど、歯医者の予約があるの。このカードを代わりに渡してくれる?', 'B',
+              ['farewell party：送別会', "I'd love to, but ~：ぜひ行きたいけど〜", 'appointment：(医者などの)予約']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「〜してもらえますか?のお願い」と「バラ園のツアー」です。', tags='#TOEIC #リスニング #英語耳',
+         items=[
+             (311, None, 'Would you mind closing the window?', '窓を閉めてもらえますか。', '窓を開けてもらえますか。', 'A',
+              ['Would you mind -ing?：〜してもらえますか', 'close：閉める', 'Not at all.：いいですよ(返事)']),
+             (312, None, 'Welcome to the rose garden. Our tour takes about forty minutes. Please stay on the path, and feel free to take photos.',
+              'バラ園へようこそ。ツアーは約14分です。道から外れないようにしてください。写真はご自由にどうぞ。',
+              'バラ園へようこそ。ツアーは約40分です。道から外れないようにしてください。写真はご自由にどうぞ。', 'B',
+              ['forty：40(fourteen=14 とまぎらわしい)', 'stay on the path：道から外れない', 'feel free to do：自由に〜してよい']),
+         ]),
+]
+
+
 if __name__ == "__main__":
     import sys
     mr.load_env()

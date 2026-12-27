@@ -463,6 +463,59 @@ REELS += [
     {'intro': '負担が増える2つ😮\u200d💨\n今日は「ストレスを感じて」「追加料金で」です。', 'tags': '#英検2級 #英熟語 #共通テスト', 'items': [(301, 'under stress', 'ストレスを感じて', 'ストレスを感じている', '多くの学生が試験前にストレスを感じている。', 'Many students are under stress before exams.', ['under pressure は「プレッシャーを受けて」', 'relieve stress で「ストレスを解消する」', '形容詞 stressful は「ストレスの多い」']), (302, 'at an extra cost', '追加料金で', '追加料金で', '追加料金で、朝食をつけられます。', 'You can add breakfast at an extra cost.', ['反対は at no extra cost(追加料金なしで)', 'extra は「追加の・余分の」', 'at any cost は「どんな犠牲を払っても」'])]},
 ]
 
+REELS += [
+    dict(intro='急ぐときの2つ⏰\n今日は「できるだけ早く」「制限時間」です。', tags='#英検3級 #英熟語 #英会話',
+         items=[
+             (317, 'as soon as possible', 'できるだけ早く', 'できるだけ早く', 'できるだけ早く、返事をください。', 'Please reply as soon as possible.',
+              ['メールでは ASAP と略すことも', 'as soon as SV は「〜するとすぐに」', 'as ~ as possible で「できるだけ〜」(as fast as possible など)']),
+             (318, 'a time limit', '制限時間', '制限時間', 'このテストには、30分の制限時間がある。', 'This test has a time limit of thirty minutes.',
+              ['limit は「限度、制限」', 'a speed limit で「制限速度」', 'within the time limit で「制限時間内に」']),
+         ]),
+    dict(intro='心と人づきあいの2つ🫶\n今日は「心の健康」「コミュニケーション能力」です。', tags='#英検2級 #英単語 #英作文',
+         items=[
+             (319, 'mental health', '心の健康', '心の健康', 'よく眠ることは、心の健康に大切だ。', 'Good sleep is important for mental health.',
+              ['mental は「心の、精神の」', '反対は physical health(体の健康)', '自由英作文のテーマでよく出る']),
+             (320, 'communication skills', 'コミュニケーション能力', 'コミュニケーション能力', 'その仕事には、コミュニケーション能力が必要だ。', 'The job requires good communication skills.',
+              ['skills と複数形で使うことが多い', '動詞 communicate は「伝え合う」', 'improve one\'s skills で「能力を高める」']),
+         ]),
+    dict(intro='学校と仕事の2つ🏫\n今日は「学業成績」「会社を設立する」です。', tags='#大学受験 #英単語 #共通テスト',
+         items=[
+             (321, 'academic performance', '学業成績', '学業成績', '朝ごはんは、学業成績に影響する。', 'Breakfast affects academic performance.',
+              ['academic は「学問の、学業の」', 'performance は「出来ばえ、成績」', '長文の調査・研究の話でよく出る']),
+             (322, 'establish a company', '会社を設立する', '会社を設立した', '彼女は25歳で会社を設立した。', 'She established a company at the age of 25.',
+              ['establish は「設立する、確立する」', 'set up a company と言いかえられる', 'be established in 1990 で「1990年に設立された」']),
+         ]),
+    dict(intro='歴史の長文の2つ🏭\n今日は「産業革命」「何十年も」です。', tags='#大学受験 #英語長文 #世界史',
+         items=[
+             (323, 'the Industrial Revolution', '産業革命', '産業革命', '産業革命は、イギリスで始まった。', 'The Industrial Revolution began in Britain.',
+              ['大文字で始めて the をつける', 'revolution は「革命、大変革」', 'industrial は「産業の」、industrious は「勤勉な」']),
+             (324, 'for decades', '何十年も', '何十年も', 'その店は、何十年もこの通りにある。', 'The shop has been on this street for decades.',
+              ['decade は「10年間」', 'for years は「何年も」', 'in the last decade で「この10年で」']),
+         ]),
+    dict(intro='かぜをひいた日の2つ🤧\n今日は「薬を飲む」「〜せざるを得ない」です。', tags='#英検3級 #英熟語 #英会話',
+         items=[
+             (325, 'take medicine', '薬を飲む', '薬を飲んだ', '寝る前に、かぜ薬を飲んだ。', 'I took cold medicine before bed.',
+              ['薬は drink ではなく take', 'medicine は数えられない名詞', '錠剤なら take a pill']),
+             (326, 'be forced to do', '〜せざるを得ない', '休まざるを得なかった', '熱が出て、学校を休まざるを得なかった。', 'I had a fever and was forced to stay home from school.',
+              ['force A to do で「Aに無理やり〜させる」', '受け身で「〜せざるを得ない」', 'have no choice but to do とほぼ同じ']),
+         ]),
+    dict(intro='伝え方の2つ📰\n今日は「誤った情報」「具体例」です。', tags='#英検2級 #英作文 #大学受験',
+         items=[
+             (327, 'false information', '誤った情報', '誤った情報', 'ネットには、誤った情報も多い。', 'There is a lot of false information online.',
+              ['false は「誤った、うその」', 'information は数えられない(an information は×)', 'true or false で「正しいか、誤りか」']),
+             (328, 'a specific example', '具体例', '具体例', '意見には、具体例をつけよう。', 'Give a specific example to support your opinion.',
+              ['specific は「具体的な、特定の」', 'for example のあとに具体例を書く', '自由英作文で説得力が出る']),
+         ]),
+    dict(intro='前向きになれる2つ🎵\n今日は「世界共通の言語」「前向きな態度」です。', tags='#英検2級 #英単語 #英語学習',
+         items=[
+             (329, 'a universal language', '世界共通の言語', '世界共通の言語', '音楽は、世界共通の言語だ。', 'Music is a universal language.',
+              ['universal は「全世界の、だれにでも当てはまる」', 'universe は「宇宙」', 'university(大学)と同じ仲間の語']),
+             (330, 'a positive attitude', '前向きな態度', '前向きな態度', '彼はいつも前向きな態度で仕事をする。', 'He always works with a positive attitude.',
+              ['positive は「前向きな、肯定的な」', '反対は negative', 'attitude toward A で「Aに対する態度」']),
+         ]),
+]
+
+
 if __name__ == "__main__":
     import sys
     import quizify_words as qw

@@ -598,6 +598,73 @@ REELS += [
     {'intro': '思いきって動く3語🛠️\n今日は「補強する」「介入する」「思い切った」です。', 'tags': '#英検準1級 #英単語 #長文読解', 'items': [(484, 'reinforce', '補強する、強める', '補強した', '台風の前に、屋根を補強した。', 'We reinforced the roof before the typhoon.', ['名詞 reinforcement は「補強」', '考え・習慣を「強める」にも使う', 'enforce は「(法律を)施行する」']), (485, 'intervene', '介入する、間に入る', '止めに入った', 'けんかになる前に、先生が止めに入った。', 'The teacher intervened before a fight started.', ['intervene in A で「Aに介入する」', '名詞 intervention は「介入」', 'inter(間に)+vene(来る)']), (486, 'drastic', '思い切った、抜本的な', '思い切った', '会社には思い切った変化が必要だ。', 'The company needs a drastic change.', ['drastic measures で「抜本的な対策」', '副詞 drastically は「大幅に」(グラフの説明で便利)', 'dramatic(劇的な)と近い意味'])]},
 ]
 
+REELS += [
+    dict(intro='空と天気の3語☁️\n今日は「湿気」「くもった」「蒸発する」です。', tags='#英検準1級 #英単語 #瞬間英作文',
+         items=[
+             (508, 'humidity', '湿気、湿度', '湿気', '夏は湿気で、髪が広がる。', 'In summer, my hair gets frizzy because of the humidity.',
+              ['形容詞 humid は「蒸し暑い」', 'high humidity で「高い湿度」', 'moisture は「水分、しめり気」']),
+             (509, 'overcast', 'くもった、どんよりした', 'くもっていた', '朝から空はどんよりくもっていた。', 'The sky was overcast all morning.',
+              ['cloudy より「空一面くもった」', '天気予報で出る語', 'over(上を)+cast(おおう)']),
+             (510, 'evaporate', '蒸発する、消えてなくなる', '蒸発した', '日なたで、水たまりはすぐに蒸発した。', 'The puddle evaporated quickly in the sun.',
+              ['名詞 evaporation は「蒸発」', '希望・自信が「消える」にも使う', '反対の流れは condense(凝結する)']),
+         ]),
+    dict(intro='性格を表す3語🙂\n今日は「臆病な」「社交的な」「うぬぼれた」です。', tags='#英検準1級 #英単語 #英会話',
+         items=[
+             (511, 'timid', '臆病な、内気な', '内気な', 'その内気な子は、母親のうしろに隠れた。', 'The timid child hid behind his mother.',
+              ['shy とほぼ同じで、少し「おどおど」した感じ', '名詞 timidity は「臆病」', 'timid about doing で「〜するのをこわがる」']),
+             (512, 'outgoing', '社交的な、外向的な', '社交的な', '姉は社交的で、すぐに友だちができる。', 'My sister is outgoing and makes friends easily.',
+              ['反対は shy / reserved', 'sociable とほぼ同じ', 'the outgoing president で「退任する社長」の意味も']),
+             (513, 'conceited', 'うぬぼれた', 'うぬぼれている', '彼は一度勝っただけで、うぬぼれている。', 'He is conceited after winning only once.',
+              ['名詞 conceit は「うぬぼれ」', 'arrogant(横柄な)と近い', '悪い意味でしか使わない']),
+         ]),
+    dict(intro='お金を管理する3語💰\n今日は「割り当てる」「請求書」「不足」です。', tags='#英検準1級 #TOEIC #ビジネス英語',
+         items=[
+             (514, 'allocate', '割り当てる、配分する', '割り当てた', '市は、新しい公園に予算を割り当てた。', 'The city allocated money for a new park.',
+              ['allocate A to B で「AをBに割り当てる」', '名詞 allocation は「配分」', 'assign は仕事・人を「割り当てる」']),
+             (515, 'invoice', '請求書、送り状', '請求書', '今日中に請求書を送ります。', "I'll send you the invoice by the end of today.",
+              ['bill とほぼ同じで、商取引で使う', 'TOEIC の頻出語', 'issue an invoice で「請求書を発行する」']),
+             (516, 'shortfall', '不足(額)', '不足', '今年は、予算に大きな不足がある。', 'There is a large shortfall in the budget this year.',
+              ['a shortfall in A で「Aの不足」', 'shortage は「物の不足」、shortfall は「目標に届かない額」', 'fall short of A は「Aに届かない」']),
+         ]),
+    dict(intro='手続きを進める3語📝\n今日は「未決の」「許可する」「修正」です。', tags='#英検準1級 #英単語 #長文読解',
+         items=[
+             (517, 'pending', '未決の、保留中の', '保留中だ', '私の申しこみは、まだ保留中だ。', 'My application is still pending.',
+              ['pending approval で「承認待ちの」', '前置詞で「〜まで」の意味も', 'ネットの支払い画面でもよく見る']),
+             (518, 'authorize', '許可する、権限を与える', '許可された', '数人の社員だけが、その部屋に入ることを許可されている。', 'Only a few employees are authorized to enter the room.',
+              ['be authorized to do で「〜する権限がある」', '名詞 authorization は「許可」', 'authority(権威、当局)と同じ仲間']),
+             (519, 'amendment', '修正、改正', '修正', '契約書に、小さな修正が加えられた。', 'A small amendment was made to the contract.',
+              ['動詞 amend は「修正する」', '憲法の「修正条項」にも使う', 'make an amendment to A で「Aを修正する」']),
+         ]),
+    dict(intro='旅に出る3語🧳\n今日は「乗り出す」「人里離れた」「設備」です。', tags='#英検準1級 #英単語 #瞬間英作文',
+         items=[
+             (520, 'embark', '乗り出す、乗船する', '乗り出した', '彼らは、世界一周の旅に乗り出した。', 'They embarked on a trip around the world.',
+              ['embark on A で「Aに乗り出す、Aを始める」', '反対は disembark(下船する)', '新しい仕事・計画を始めるときにも使う']),
+             (521, 'secluded', '人里離れた', '人里離れた', '私たちは、人里離れた浜辺で泳いだ。', 'We swam at a secluded beach.',
+              ['静かで人目につかない、よい意味で使うことが多い', '動詞 seclude は「引き離す」', 'remote は「遠く離れた」']),
+             (522, 'amenity', '(生活を快適にする)設備', '設備', 'そのホテルには、ジムなどの設備がある。', 'The hotel has amenities such as a gym.',
+              ['ふつう複数形 amenities で使う', 'ホテルの「アメニティ」は日本語にも', '施設の広告(TOEIC)でよく出る']),
+         ]),
+    dict(intro='ルールを破る3語⚠️\n今日は「違反」「逆らう」「悪意のある」です。', tags='#英検準1級 #英単語 #ニュース英語',
+         items=[
+             (523, 'breach', '違反、破ること', '違反', 'それは、明らかな契約違反だ。', 'That is a clear breach of contract.',
+              ['a breach of A で「Aの違反」', 'a data breach で「情報漏えい」', 'break と同じ語源']),
+             (524, 'defy', '逆らう、無視する', '逆らった', '彼は、親に逆らって家を出た。', 'He defied his parents and left home.',
+              ['形容詞 defiant は「反抗的な」', 'defy description で「言葉で言い表せない」', 'disobey とほぼ同じ']),
+             (525, 'malicious', '悪意のある', '悪意のある', '悪意のあるメールは、開かないで。', "Don't open malicious emails.",
+              ['名詞 malice は「悪意」', 'mal- は「悪い」(malfunction など)', 'malicious software を略して malware']),
+         ]),
+    dict(intro='不安と希望の3語🌅\n今日は「ひどく恐れる」「不安」「気分を明るくする」です。', tags='#英検準1級 #英単語 #長文読解',
+         items=[
+             (526, 'dread', 'ひどく恐れる', 'ひどく嫌だ', '月曜の朝が、ひどく嫌だ。', 'I dread Monday mornings.',
+              ['dread doing で「〜するのがこわい」', 'fear より「起こる前からびくびく」', '形容詞 dreadful は「ひどい」']),
+             (527, 'apprehension', '不安、懸念', '不安', '彼女は、少し不安を感じながら面接に向かった。', 'She went to the interview with some apprehension.',
+              ['形容詞 apprehensive は「不安な」', 'anxiety とほぼ同じ', '「逮捕」「理解」の意味もある']),
+             (528, 'uplifting', '気分を明るくする', '気分を明るくする', 'その映画は、気分を明るくしてくれる。', 'The movie is uplifting.',
+              ['動詞 uplift は「高揚させる」', 'an uplifting story で「元気が出る話」', 'encouraging(はげみになる)と近い']),
+         ]),
+]
+
+
 if __name__ == "__main__":
     import sys
     import quizify_words as qw
