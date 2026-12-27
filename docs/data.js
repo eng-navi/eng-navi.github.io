@@ -5547,5 +5547,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 291,
+    "text": "Contrary to my expectations, the horror movie turned out to be pretty funny.",
+    "target": "Contrary to my expectations",
+    "glossary": [
+      "contrary to my expectations：予想に反して",
+      "horror movie：ホラー映画",
+      "turn out to be X：結局Xだとわかる"
+    ],
+    "translation": "予想に反して、そのホラー映画はかなり笑える作品だった。",
+    "explanation": "contrary to my expectations は「予想に反して」という意味です。\ncontrary to X で「Xに反して、Xとは逆に」となります。\n思っていたことと結果が逆だったときに、文の頭に置いて使います。\ncontrary to popular belief(よく言われていることとは逆に)も一緒に覚えておくと便利です。",
+    "audio": "audio/q291.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
