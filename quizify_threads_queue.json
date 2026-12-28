@@ -2966,5 +2966,374 @@
    "scrutiny",
    "loathe"
   ]
+ },
+ {
+  "key": "v6_list5_black_145",
+  "at": "2027-01-18 07:00",
+  "kind": "list5_black",
+  "idx": 145,
+  "words": [
+   "raid",
+   "inefficient",
+   "reconstruct",
+   "perspective",
+   "alternate"
+  ]
+ },
+ {
+  "key": "v6_list5_white_75",
+  "at": "2027-01-18 12:00",
+  "kind": "list5_white",
+  "idx": 75,
+  "words": [
+   "a mobile phone",
+   "the digital age",
+   "extreme weather",
+   "an active volcano",
+   "a political party"
+  ],
+  "title": 0
+ },
+ {
+  "key": "v6_list5_listening_75",
+  "at": "2027-01-18 18:30",
+  "kind": "list5_listening",
+  "idx": 75,
+  "words": [
+   "a staff meeting",
+   "a job offer",
+   "the agenda",
+   "make a reservation",
+   "be out of order"
+  ]
+ },
+ {
+  "key": "v6_list5_black_146",
+  "at": "2027-01-18 21:00",
+  "kind": "list5_black",
+  "idx": 146,
+  "words": [
+   "prime",
+   "objective",
+   "dictate",
+   "captive",
+   "defendant"
+  ]
+ },
+ {
+  "key": "v6_list5_black_147",
+  "at": "2027-01-19 07:00",
+  "kind": "list5_black",
+  "idx": 147,
+  "words": [
+   "foe",
+   "crooked",
+   "archive",
+   "insistent",
+   "outsmart"
+  ]
+ },
+ {
+  "key": "v6_list5_white_76",
+  "at": "2027-01-19 12:00",
+  "kind": "list5_white",
+  "idx": 76,
+  "words": [
+   "the current situation",
+   "brain cells",
+   "cognitive ability",
+   "have a negative image of A",
+   "an ordinary person"
+  ],
+  "title": 1
+ },
+ {
+  "key": "v6_list5_listening_76",
+  "at": "2027-01-19 18:30",
+  "kind": "list5_listening",
+  "idx": 76,
+  "words": [
+   "a fitting room",
+   "a delivery truck",
+   "the reception area",
+   "a printing error",
+   "a membership card"
+  ]
+ },
+ {
+  "key": "v6_list5_black_148",
+  "at": "2027-01-19 21:00",
+  "kind": "list5_black",
+  "idx": 148,
+  "words": [
+   "casualty",
+   "void",
+   "phobia",
+   "orphan",
+   "autograph"
+  ]
+ },
+ {
+  "key": "v6_list5_black_149",
+  "at": "2027-01-20 07:00",
+  "kind": "list5_black",
+  "idx": 149,
+  "words": [
+   "gratuity",
+   "outcast",
+   "stagger",
+   "hysterical",
+   "chatter"
+  ]
+ },
+ {
+  "key": "v6_list5_white_77",
+  "at": "2027-01-20 12:00",
+  "kind": "list5_white",
+  "idx": 77,
+  "words": [
+   "the tourism industry",
+   "international trade",
+   "publish a novel",
+   "the entire class",
+   "various kinds of A"
+  ],
+  "title": 2
+ },
+ {
+  "key": "v6_list5_listening_77",
+  "at": "2027-01-20 18:30",
+  "kind": "list5_listening",
+  "idx": 77,
+  "words": [
+   "a loyalty program",
+   "a refund policy",
+   "a mailing list",
+   "a new hire",
+   "a retirement party"
+  ]
+ },
+ {
+  "key": "v6_list5_black_150",
+  "at": "2027-01-20 21:00",
+  "kind": "list5_black",
+  "idx": 150,
+  "words": [
+   "dodge",
+   "integral",
+   "dismal",
+   "exile",
+   "clerical"
+  ]
+ },
+ {
+  "key": "v6_list5_black_151",
+  "at": "2027-01-21 07:00",
+  "kind": "list5_black",
+  "idx": 151,
+  "words": [
+   "charitable",
+   "materialistic",
+   "touchy",
+   "apprentice",
+   "scrub"
+  ]
+ },
+ {
+  "key": "v6_list5_white_78",
+  "at": "2027-01-21 12:00",
+  "kind": "list5_white",
+  "idx": 78,
+  "words": [
+   "be designed to do",
+   "mark the beginning of A",
+   "a complete stranger",
+   "place value on A",
+   "function as A"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_78",
+  "at": "2027-01-21 18:30",
+  "kind": "list5_listening",
+  "idx": 78,
+  "words": [
+   "a sales target",
+   "a production schedule",
+   "a safety inspection",
+   "a cleaning crew",
+   "a city tour"
+  ]
+ },
+ {
+  "key": "v6_list5_black_152",
+  "at": "2027-01-21 21:00",
+  "kind": "list5_black",
+  "idx": 152,
+  "words": [
+   "underlying",
+   "treacherous",
+   "instill",
+   "entangle",
+   "habitat"
+  ]
+ },
+ {
+  "key": "v6_list5_black_153",
+  "at": "2027-01-22 07:00",
+  "kind": "list5_black",
+  "idx": 153,
+  "words": [
+   "emission",
+   "drought",
+   "inquiry",
+   "endangered",
+   "combat"
+  ]
+ },
+ {
+  "key": "v6_list5_white_79",
+  "at": "2027-01-22 12:00",
+  "kind": "list5_white",
+  "idx": 79,
+  "words": [
+   "a construction site",
+   "sentence structure",
+   "be linked to A",
+   "a complex problem",
+   "an official language"
+  ],
+  "title": 3
+ },
+ {
+  "key": "v6_list5_listening_79",
+  "at": "2027-01-22 18:30",
+  "kind": "list5_listening",
+  "idx": 79,
+  "words": [
+   "an admission fee",
+   "a ticket counter",
+   "the departure time",
+   "track a package",
+   "a team leader"
+  ]
+ },
+ {
+  "key": "v6_list5_black_154",
+  "at": "2027-01-22 21:00",
+  "kind": "list5_black",
+  "idx": 154,
+  "words": [
+   "resistant",
+   "conservation",
+   "infectious",
+   "controversial",
+   "furnished"
+  ]
+ },
+ {
+  "key": "v6_list5_black_155",
+  "at": "2027-01-23 07:00",
+  "kind": "list5_black",
+  "idx": 155,
+  "words": [
+   "privatize",
+   "discouraging",
+   "uproot",
+   "dent",
+   "idealistic"
+  ]
+ },
+ {
+  "key": "v6_list5_white_80",
+  "at": "2027-01-23 12:00",
+  "kind": "list5_white",
+  "idx": 80,
+  "words": [
+   "a chemical reaction",
+   "eventually",
+   "determine the cause of A",
+   "contain a lot of A",
+   "a sharp decline in A"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_80",
+  "at": "2027-01-23 18:30",
+  "kind": "list5_listening",
+  "idx": 80,
+  "words": [
+   "the human resources department",
+   "the accounting department",
+   "give a presentation",
+   "a company picnic",
+   "an online order"
+  ]
+ },
+ {
+  "key": "v6_list5_black_156",
+  "at": "2027-01-23 21:00",
+  "kind": "list5_black",
+  "idx": 156,
+  "words": [
+   "submission",
+   "testament",
+   "chronological",
+   "afflict",
+   "traitor"
+  ]
+ },
+ {
+  "key": "v6_list5_black_157",
+  "at": "2027-01-24 07:00",
+  "kind": "list5_black",
+  "idx": 157,
+  "words": [
+   "indisputable",
+   "preoccupied",
+   "ironic",
+   "ingenuity",
+   "censor"
+  ]
+ },
+ {
+  "key": "v6_list5_white_81",
+  "at": "2027-01-24 12:00",
+  "kind": "list5_white",
+  "idx": 81,
+  "words": [
+   "economic growth",
+   "a role model",
+   "a set phrase",
+   "the United Nations",
+   "a hot topic"
+  ],
+  "title": 4
+ },
+ {
+  "key": "v6_list5_listening_81",
+  "at": "2027-01-24 18:30",
+  "kind": "list5_listening",
+  "idx": 81,
+  "words": [
+   "business hours",
+   "a temporary worker",
+   "a waiting room",
+   "a hardware store",
+   "a medical checkup"
+  ]
+ },
+ {
+  "key": "v6_list5_black_158",
+  "at": "2027-01-24 21:00",
+  "kind": "list5_black",
+  "idx": 158,
+  "words": [
+   "burglary",
+   "prominence",
+   "devour",
+   "unorthodox",
+   "miscellaneous"
+  ]
  }
 ]

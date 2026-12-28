@@ -193,7 +193,7 @@ def extra_posts(item):
     if kind == "reel5":
         return reel5_post(item)
     if kind.startswith("list5_"):
-        return list5_posts(kind[6:], idx, item.get("words"))
+        return list5_posts(kind[6:], idx, item.get("words"), item.get("title"))
     if kind == "quote":
         return quote_post(idx)
     if kind == "phrase":
@@ -210,6 +210,13 @@ def extra_posts(item):
 
 # ---- 5選(2026/11/3〜):eng_navi で伸びている型を、試験・レベル別の中身で ----
 EMO = ["🔥", "💡", "📌", "✨", "🎯", "🧠", "📚", "⚡", "🌟", "✅"]
+# 白で、熟語ではなく「名詞+名詞」などの連語が中心の回のタイトル(予約に "title": 番号 を書く)
+COLLO_TITLES = [
+    ('英作文・長文で使える 連語5選', '単語は、組み合わせで覚えると忘れにくい📗'),
+    ('ニュース・長文によく出る 連語5選', '英検2級・共通テストの長文で見かける形📰'),
+    ('セットで覚える 英単語5選', '1語ずつより、かたまりで覚えよう✍️'),
+]
+
 LIST_TITLES = {
     "black": [("英検準1級によく出る単語5選", "知ってたら一気に読める、準1級の頻出語📕"),
               ("「知ってるけど言えない」準1級の単語5選", "読めても、英作文で出てこない単語たち🧠"),
@@ -292,14 +299,15 @@ def word_items(src):
     return [dict(word=w, mean=m_, en=e_, ja=j) for w, m_, e_, j in json.loads(WORDS.read_text())[src]]
 
 
-def list5_posts(src, idx, words=None):
+def list5_posts(src, idx, words=None, title_idx=None):
     if words:  # 予約に単語が書いてある回(くり返しなし)
         book = {x["word"].lower(): x for x in pool(src) + word_items(src)}
         items = [book[w.lower()] for w in words]
     else:
         p = pool(src)
         items = [p[(idx * 5 + i) % len(p)] for i in range(5)]
-    title, hook = LIST_TITLES[src][idx % len(LIST_TITLES[src])]
+    title, hook = (COLLO_TITLES[title_idx % len(COLLO_TITLES)] if title_idx is not None  # 予約で "title" を指定した回(白の連語など)
+                   else LIST_TITLES[src][idx % len(LIST_TITLES[src])])
     emo = EMO[idx % 5: idx % 5 + 5]
     head = f"{hook}\n\n【{title}】\n\n" + "\n".join(f"{emo[i]} {it['word']} = {it['mean'][:20]}" for i, it in enumerate(items))
     used, blocks = set(), []
