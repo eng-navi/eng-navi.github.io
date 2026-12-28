@@ -36,7 +36,7 @@ F_SMALL = qb.font("MPLUSRounded1c-Light.ttf", 32)
 F_CTA = qb.font("MPLUSRounded1c-Light.ttf", 58)
 F_CTA2 = qb.font("MPLUSRounded1c-Light.ttf", 44)
 
-# 間(秒)。リールと同じ+聞き流し用に英語をもう一度
+# 間(秒)。リールと同じ+聞き流し用に英語をもう一度(別の人の声で)
 GAP = {"word": qb.WORD_MEAN, "mean": qb.MEAN_JA, "ja": qb.JA_EN, "en": 1.0, "en2": 1.6}
 
 INTRO = ("英検準1級の単語を、瞬間英作文で聞き流し。"
@@ -65,6 +65,34 @@ CTA_END = ("おつかれさまでした。"
 
 def items_all():
     return [i for r in qb.REELS for i in r["items"]]
+
+
+# 英語の例文の2回目は別の人(2026-12-28 ユーザー):1回目=Lily(イギリス英語・女性)、2回目=Liam(アメリカ英語・男性)
+EN2_VOICE, EN2_SPEED = "TX3LPaxmHKxFdv7VOQHJ", 1.0
+DRAFT = "--draft" in sys.argv  # 2回目の声を無料の Kokoro(am_michael)で作る。本番は ElevenLabs(全252文で約9,200字)
+qb.LEVEL[EN2_VOICE] = qb.LEVEL[qb.EN_VOICE]
+
+
+def en2(text):
+    if not DRAFT:
+        return qb.tts(EN2_VOICE, text, EN2_SPEED)
+    import hashlib
+    import grammar_reel as gr
+    vid = "kokoro-am_michael"
+    qb.LEVEL[vid] = qb.LEVEL[qb.EN_VOICE]
+    cache, keep = ROOT / "cache" / "draft_tts", qb.CACHE
+    cache.mkdir(parents=True, exist_ok=True)
+    path = cache / f"{vid}_{hashlib.sha1(f'{text}|1.0'.encode()).hexdigest()[:12]}.mp3"
+    if not path.exists():
+        wav = path.with_suffix(".wav")
+        gr._kokoro("m", text, wav)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), str(path)], check=True)
+        wav.unlink()
+    qb.CACHE = cache
+    try:
+        return qb.tts(vid, text, 1.0)
+    finally:
+        qb.CACHE = keep
 
 
 def ja(text):
@@ -97,6 +125,7 @@ def word_frame(item, stage, k, total):
         for i, line in enumerate(qb.wrap_ja(d, ja_ex, F_JA, W - 300, 3)):
             qb.spaced(d, (124, 740 + i * 70), line, F_JA, MINT, 3)
     if stage in ("en", "en2"):
+        d.text((W - 120, 822), "イギリス英語" if stage == "en" else "アメリカ英語", font=F_SMALL, fill=GRAY, anchor="rs")
         for i, line in enumerate(qb.wrap(d, en_ex, F_EN, W - 260)):
             d.text((120, 900 + i * 80), line, font=F_EN, fill=WHITE, anchor="ls")
     return im
@@ -126,8 +155,7 @@ def plan(items, ctas):
         if k % 25 == 1:
             chapters.append((len(seq), f"{k}〜{min(k + 24, total)}語目 {item[1]} など|英検準1級の単語"))
         _, word, _, said, ja_ex, en_ex = item[:6]
-        e = en(en_ex)
-        for stage, clip in (("word", en(word)), ("mean", ja(said)), ("ja", ja(ja_ex)), ("en", e), ("en2", e)):
+        for stage, clip in (("word", en(word)), ("mean", ja(said)), ("ja", ja(ja_ex)), ("en", en(en_ex)), ("en2", en2(en_ex))):
             seq.append((word_frame(item, stage, k, total), clip, GAP[stage]))
         if k in ctas:
             say, head, lines = ctas[k]
@@ -193,7 +221,7 @@ if __name__ == "__main__":
     if cmd == "test":
         items = its[:6]
         seq, ch = plan(items, {4: CTA_MID1})
-        starts = render(seq, OUT / "black_long_test.mp4")
+        starts = render(seq, OUT / ("black_long_test_draft.mp4" if DRAFT else "black_long_test.mp4"))
         # 2つ目の案内の画面も1枚確かめる
         cta_frame(CTA_MID2[1], CTA_MID2[2]).save(OUT / "black_long_test_cta2.png")
         word_frame(items[0], "en2", 1, len(its)).save(OUT / "black_long_test_word.png")
