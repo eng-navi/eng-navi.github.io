@@ -516,6 +516,59 @@ REELS += [
 ]
 
 
+REELS += [
+    dict(intro='スマホ時代の2つ📱\n今日は「携帯電話」「デジタル時代」です。', tags='#英検3級 #英単語 #英会話',
+         items=[
+             (331, 'a mobile phone', '携帯電話', '携帯電話', '映画館では、携帯電話の電源を切ってください。', 'Please turn off your mobile phone in the theater.',
+              ['イギリス英語では mobile、アメリカ英語では cell phone', 'mobile は「動かせる、移動できる」', '名詞 mobility は「移動のしやすさ」']),
+             (332, 'the digital age', 'デジタル時代', 'デジタル時代', 'デジタル時代には、スマホで本が読める。', 'In the digital age, we can read books on our phones.',
+              ['age は「年齢」のほかに「時代」', 'the Stone Age で「石器時代」', '長文のテーマでよく出る']),
+         ]),
+    dict(intro='自然の力の2つ🌋\n今日は「異常気象」「活火山」です。', tags='#英検2級 #英単語 #大学受験',
+         items=[
+             (333, 'extreme weather', '異常気象', '異常気象', '異常気象が、だんだん増えている。', 'Extreme weather is becoming more common.',
+              ['extreme は「極端な」', '副詞 extremely は「とても、極端に」', '環境問題の長文で頻出']),
+             (334, 'an active volcano', '活火山', '活火山', '日本には、たくさんの活火山がある。', 'Japan has many active volcanoes.',
+              ['active は「活動中の、活発な」', '複数形は volcanoes', 'take an active part in A で「Aに積極的に参加する」']),
+         ]),
+    dict(intro='ニュースを読む2つ📰\n今日は「政党」「現状」です。', tags='#英検2級 #英単語 #時事英語',
+         items=[
+             (335, 'a political party', '政党', '政党', '彼女は、ある政党に入った。', 'She joined a political party.',
+              ['political は「政治の」', 'politics は「政治」、politician は「政治家」', 'party は「パーティー」のほかに「政党」']),
+             (336, 'the current situation', '現状', '現状', 'まずは、現状を知る必要がある。', 'First, we need to understand the current situation.',
+              ['current は「今の、現在の」', 'current events で「時事問題」', '名詞 current は「流れ、海流」']),
+         ]),
+    dict(intro='脳と体の2つ🧠\n今日は「脳細胞」「認知能力」です。', tags='#大学受験 #英語長文 #英単語',
+         items=[
+             (337, 'brain cells', '脳細胞', '脳細胞', '睡眠は、脳細胞を守るのに役立つ。', 'Sleep helps protect brain cells.',
+              ['cell は「細胞」', 'cell は「独房、小部屋」の意味もある', '形容詞 cellular は「細胞の」']),
+             (338, 'cognitive ability', '認知能力', '認知能力', '読書は、認知能力を高めることがある。', 'Reading can improve cognitive ability.',
+              ['cognitive は「認知の、物事を理解する」', 'ability は「能力」(the ability to do)', '心理学・脳の長文で頻出']),
+         ]),
+    dict(intro='見方を変える2つ👀\n今日は「悪いイメージをもつ」「ふつうの人」です。', tags='#英検準2級 #英熟語 #英作文',
+         items=[
+             (339, 'have a negative image of A', 'Aに悪いイメージをもつ', '悪いイメージをもっている', '多くの人は、クモに悪いイメージをもっている。', 'Many people have a negative image of spiders.',
+              ['negative は「否定的な」、反対は positive', 'image の発音は「イミッジ」', 'image of A の of を落とさない']),
+             (340, 'an ordinary person', 'ふつうの人', 'ふつうの人', '有名になる前、彼はただのふつうの人だった。', 'He was just an ordinary person before he became famous.',
+              ['ordinary は「ふつうの、平凡な」', '反対は extraordinary(並外れた)', 'ordinary people で「一般の人々」']),
+         ]),
+    dict(intro='仕事と経済の2つ💼\n今日は「観光業」「国際貿易」です。', tags='#英検2級 #英単語 #共通テスト',
+         items=[
+             (341, 'the tourism industry', '観光業', '観光業', '沖縄では、観光業がのびている。', 'The tourism industry is growing in Okinawa.',
+              ['industry は「産業、業界」', 'the car industry で「自動車産業」', 'tourism は「観光(業)」、tourist は「観光客」']),
+             (342, 'international trade', '国際貿易', '国際貿易', '国際貿易は、多くの国をつなぐ。', 'International trade connects many countries.',
+              ['trade は「貿易、取引」', '動詞で trade A for B「AをBと交換する」', 'trade-off で「あちらを立てればこちらが立たず」']),
+         ]),
+    dict(intro='本と教室の2つ📖\n今日は「小説を出版する」「クラス全員」です。', tags='#英検準2級 #英単語 #英語学習',
+         items=[
+             (343, 'publish a novel', '小説を出版する', '小説を出版した', '彼女は20歳で、初めての小説を出版した。', 'She published her first novel at twenty.',
+              ['publish は「出版する、発表する」', 'novel は名詞「小説」、形容詞で「斬新な」', 'publisher は「出版社」']),
+             (344, 'the entire class', 'クラス全員', 'クラス全員', '彼の冗談に、クラス全員が笑った。', 'The entire class laughed at his joke.',
+              ['entire は「全体の、全部の」', 'the whole class とほぼ同じ', '副詞 entirely は「完全に」']),
+         ]),
+]
+
+
 if __name__ == "__main__":
     import sys
     import quizify_words as qw

@@ -1898,27 +1898,6 @@
    "source": null
   },
   {
-   "word": "dilemma",
-   "no": 442,
-   "status": "投稿済み",
-   "date": "2026-12-27",
-   "source": null
-  },
-  {
-   "word": "overstate",
-   "no": 443,
-   "status": "投稿済み",
-   "date": "2026-12-27",
-   "source": null
-  },
-  {
-   "word": "irritate",
-   "no": 444,
-   "status": "投稿済み",
-   "date": "2026-12-27",
-   "source": null
-  },
-  {
    "word": "violation",
    "no": 409,
    "status": "投稿済み",
@@ -1937,27 +1916,6 @@
    "no": 411,
    "status": "投稿済み",
    "date": "2026-12-16",
-   "source": null
-  },
-  {
-   "word": "alliance",
-   "no": 445,
-   "status": "投稿済み",
-   "date": "2026-12-28",
-   "source": null
-  },
-  {
-   "word": "compliment",
-   "no": 446,
-   "status": "投稿済み",
-   "date": "2026-12-28",
-   "source": null
-  },
-  {
-   "word": "narrowly",
-   "no": 447,
-   "status": "投稿済み",
-   "date": "2026-12-28",
    "source": null
   },
   {
@@ -2591,6 +2549,27 @@
    "source": null
   },
   {
+   "word": "dilemma",
+   "no": 442,
+   "status": "投稿済み",
+   "date": "2026-12-27",
+   "source": null
+  },
+  {
+   "word": "overstate",
+   "no": 443,
+   "status": "投稿済み",
+   "date": "2026-12-27",
+   "source": null
+  },
+  {
+   "word": "irritate",
+   "no": 444,
+   "status": "投稿済み",
+   "date": "2026-12-27",
+   "source": null
+  },
+  {
    "word": "humidity",
    "no": 508,
    "status": "予定",
@@ -2735,6 +2714,174 @@
    "no": 528,
    "status": "予定",
    "date": "2026-12-27",
+   "source": null
+  },
+  {
+   "word": "alliance",
+   "no": 445,
+   "status": "投稿済み",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "compliment",
+   "no": 446,
+   "status": "投稿済み",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "narrowly",
+   "no": 447,
+   "status": "投稿済み",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "contagious",
+   "no": 529,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "afflict",
+   "no": 530,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "plague",
+   "no": 531,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "recruitment",
+   "no": 532,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "clerical",
+   "no": 533,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "apprentice",
+   "no": 534,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "burglary",
+   "no": 535,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "vandalize",
+   "no": 536,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "casualty",
+   "no": 537,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "dejected",
+   "no": 538,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "bewilder",
+   "no": 539,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "startle",
+   "no": 540,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "artifact",
+   "no": 541,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "inscription",
+   "no": 542,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "folklore",
+   "no": 543,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "drought",
+   "no": 544,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "irrigate",
+   "no": 545,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "famine",
+   "no": 546,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "paraphrase",
+   "no": 547,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "chatter",
+   "no": 548,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "verbal",
+   "no": 549,
+   "status": "予定",
+   "date": "2026-12-28",
    "source": null
   }
  ],
@@ -3979,20 +4126,6 @@
    "source": null
   },
   {
-   "word": "a colleague of mine",
-   "no": 275,
-   "status": "投稿済み",
-   "date": "2026-12-28",
-   "source": null
-  },
-  {
-   "word": "be content with A",
-   "no": 276,
-   "status": "投稿済み",
-   "date": "2026-12-28",
-   "source": null
-  },
-  {
    "word": "take pains to do",
    "no": 277,
    "status": "予定",
@@ -4522,6 +4655,118 @@
    "no": 330,
    "status": "予定",
    "date": "2026-12-27",
+   "source": null
+  },
+  {
+   "word": "a colleague of mine",
+   "no": 275,
+   "status": "投稿済み",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "be content with A",
+   "no": 276,
+   "status": "投稿済み",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "a mobile phone",
+   "no": 331,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "the digital age",
+   "no": 332,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "extreme weather",
+   "no": 333,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "an active volcano",
+   "no": 334,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "a political party",
+   "no": 335,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "the current situation",
+   "no": 336,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "brain cells",
+   "no": 337,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "cognitive ability",
+   "no": 338,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "have a negative image of A",
+   "no": 339,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "an ordinary person",
+   "no": 340,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "the tourism industry",
+   "no": 341,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "international trade",
+   "no": 342,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "publish a novel",
+   "no": 343,
+   "status": "予定",
+   "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "the entire class",
+   "no": 344,
+   "status": "予定",
+   "date": "2026-12-28",
    "source": null
   }
  ]

@@ -665,6 +665,73 @@ REELS += [
 ]
 
 
+REELS += [
+    dict(intro='病気と闘う3語🏥\n今日は「うつりやすい」「苦しめる」「疫病」です。', tags='#英検準1級 #英単語 #瞬間英作文',
+         items=[
+             (529, 'contagious', '(病気が)うつりやすい', 'うつりやすい', 'このかぜは、とてもうつりやすい。', 'This cold is very contagious.',
+              ['infectious とほぼ同じ', '笑い・あくびが「うつる」にも使う(contagious laughter)', '名詞 contagion は「感染」']),
+             (530, 'afflict', '苦しめる、悩ます', '苦しめられた', 'その村は、長い間干ばつに苦しめられた。', 'The village was afflicted by drought for years.',
+              ['be afflicted with A で「Aに苦しむ」', '名詞 affliction は「苦痛、悩み」', 'trouble より硬い言い方']),
+             (531, 'plague', '疫病、悩ます', '悩まされている', 'その会社は、問題続きに悩まされている。', 'The company has been plagued by problems.',
+              ['名詞で「疫病、ペスト」', '動詞で「(次々と)悩ます」', 'be plagued by A の受け身でよく出る']),
+         ]),
+    dict(intro='働きはじめの3語🏢\n今日は「採用」「事務の」「見習い」です。', tags='#英検準1級 #TOEIC #ビジネス英語',
+         items=[
+             (532, 'recruitment', '採用、新人募集', '採用', '春は、新しい社員の採用の季節だ。', 'Spring is the season for staff recruitment.',
+              ['動詞 recruit は「採用する、募集する」', 'a recruitment fair で「就職説明会」', 'hire も「雇う」']),
+             (533, 'clerical', '事務の', '事務の', '彼は、事務の仕事をしている。', 'He does clerical work.',
+              ['名詞 clerk は「事務員、店員」', 'a clerical error で「事務上のミス」', 'TOEIC の求人広告でよく出る']),
+             (534, 'apprentice', '見習い、弟子', '見習い', '彼女は、パン屋の見習いとして働きはじめた。', 'She started working as an apprentice at a bakery.',
+              ['名詞 apprenticeship は「見習い期間」', 'a trainee とほぼ同じ', '職人の世界の話でよく出る']),
+         ]),
+    dict(intro='町で起きた事件の3語🚨\n今日は「強盗」「こわす」「死傷者」です。', tags='#英検準1級 #英単語 #ニュース英語',
+         items=[
+             (535, 'burglary', '(家への)強盗、空き巣', '空き巣', '昨夜、近所で空き巣があった。', 'There was a burglary in my neighborhood last night.',
+              ['人は burglar(空き巣、強盗)', 'robbery は「人から奪う強盗」', '動詞は burglarize / burgle']),
+             (536, 'vandalize', '(わざと)こわす、荒らす', '落書きされた', '駅のベンチが、落書きされた。', 'The benches at the station were vandalized.',
+              ['名詞 vandalism は「器物損壊」', '人は vandal', '落書き(graffiti)の話でよく出る']),
+             (537, 'casualty', '死傷者、犠牲者', '死傷者', 'さいわい、その事故で死傷者は出なかった。', 'Luckily, there were no casualties in the accident.',
+              ['ふつう複数形 casualties で使う', '死者だけでなく、けが人もふくむ', 'casual(気軽な)とは別の意味']),
+         ]),
+    dict(intro='心がゆれる3語😔\n今日は「落ちこんだ」「当惑させる」「びっくりさせる」です。', tags='#英検準1級 #英単語 #長文読解',
+         items=[
+             (538, 'dejected', '落ちこんだ、しょげた', '落ちこんでいた', '試合に負けて、彼は落ちこんでいた。', 'He looked dejected after losing the game.',
+              ['depressed / discouraged と近い', '見た目に出る落ちこみによく使う', 'de-(下へ)+ject(投げる)']),
+             (539, 'bewilder', '当惑させる、まごつかせる', '戸惑った', '地図が複雑で、私は戸惑った。', 'I was bewildered by the complicated map.',
+              ['be bewildered by A で「Aに戸惑う」', 'confuse より強い', '形容詞 bewildering は「わけがわからない」']),
+             (540, 'startle', 'びっくりさせる', 'びっくりした', '大きな音に、猫はびっくりした。', 'The loud noise startled the cat.',
+              ['surprise より「どきっとさせる」', 'be startled by A で「Aにびっくりする」', '形容詞 startling は「驚くべき」']),
+         ]),
+    dict(intro='昔をたどる3語🏺\n今日は「工芸品」「碑文」「民間伝承」です。', tags='#英検準1級 #英単語 #世界史',
+         items=[
+             (541, 'artifact', '(古代の)工芸品、遺物', '遺物', 'その博物館には、古代の遺物が並んでいる。', 'The museum displays ancient artifacts.',
+              ['イギリス英語では artefact', 'art(技術)+fact(作られた)', '考古学の長文で頻出']),
+             (542, 'inscription', '刻まれた文字、碑文', '文字が刻まれている', 'その石には、古い文字が刻まれている。', 'The stone has an old inscription on it.',
+              ['動詞 inscribe は「刻む、書きこむ」', '本の献呈の言葉にも使う', 'script(書かれたもの)の仲間']),
+             (543, 'folklore', '民間伝承、言い伝え', '言い伝え', 'その湖には、竜の言い伝えがある。', 'There is folklore about a dragon in the lake.',
+              ['数えられない名詞', 'folk は「人々、民衆の」', 'a folk tale で「民話」']),
+         ]),
+    dict(intro='水と食べ物の3語🌾\n今日は「干ばつ」「水を引く」「飢饉」です。', tags='#英検準1級 #英単語 #環境問題',
+         items=[
+             (544, 'drought', '干ばつ', '干ばつ', '今年の夏は、ひどい干ばつだった。', 'There was a severe drought this summer.',
+              ['発音は「ドラウト」', 'a severe drought で「ひどい干ばつ」', 'dry と同じ語源']),
+             (545, 'irrigate', '(土地に)水を引く', '水を引いた', '農家は、川から畑に水を引いた。', 'The farmers irrigated their fields with river water.',
+              ['名詞 irrigation は「かんがい」', '農業・歴史の長文でよく出る', '医療では「(傷を)洗う」の意味も']),
+             (546, 'famine', '飢饉', '飢饉', 'その国は、ひどい飢饉に苦しんだ。', 'The country suffered a terrible famine.',
+              ['食べ物が国中で足りない状態', 'hunger は「空腹、飢え」', 'drought が原因になることが多い']),
+         ]),
+    dict(intro='話し方の3語🗣️\n今日は「言いかえる」「おしゃべりする」「言葉による」です。', tags='#英検準1級 #英単語 #英会話',
+         items=[
+             (547, 'paraphrase', '言いかえる', '言いかえて', 'むずかしい文を、やさしい言葉で言いかえて。', 'Please paraphrase the difficult sentence in simple words.',
+              ['para-(そばに)+phrase(言い方)', '要約(summarize)とはちがう', '英検の要約問題・TOEIC の言いかえで大事']),
+             (548, 'chatter', 'ぺちゃくちゃしゃべる', 'しゃべっていた', '子どもたちは、ずっとしゃべっていた。', 'The children were chattering all the time.',
+              ['名詞で「おしゃべり」', '鳥の「さえずり」にも使う', 'chat よりにぎやかな感じ']),
+             (549, 'verbal', '言葉による、口頭の', '口頭の', '口頭の約束だけでは、不安だ。', 'A verbal promise alone is not enough.',
+              ['nonverbal で「言葉を使わない」', 'a verbal agreement で「口約束」', 'verb(動詞)と同じ語源']),
+         ]),
+]
+
+
 if __name__ == "__main__":
     import sys
     import quizify_words as qw

@@ -736,6 +736,73 @@ REELS += [
 ]
 
 
+REELS += [
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「だれが進める?の質問」と「歯医者の留守電」です。', tags='#TOEICリスニング #TOEIC対策 #英語耳',
+         items=[
+             (313, None, 'Who is leading the meeting this afternoon?', '今日の午後の会議は、だれが進めますか。', '今日の午後の会議は、どこで開きますか。', 'A',
+              ['Who ~?：だれが〜', 'lead a meeting：会議を進める', 'this afternoon：今日の午後']),
+             (314, None, 'Thank you for calling Green Valley Dental. Our office is closed for the holidays until January fifth. If you need to change an appointment, please leave a message after the tone.',
+              'グリーンバレー歯科にお電話ありがとうございます。当院は1月15日まで休診です。予約の変更は、発信音のあとにメッセージを残してください。',
+              'グリーンバレー歯科にお電話ありがとうございます。当院は1月5日まで休診です。予約の変更は、発信音のあとにメッセージを残してください。', 'B',
+              ['be closed for the holidays：休暇で休み', 'fifth：5日(fifteenth=15日 とまぎらわしい)', 'after the tone：発信音のあとに']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「手伝ってもらえますか?」と「閉店後のお店さがし」です。', tags='#TOEIC #リスニング #スキマ時間',
+         items=[
+             (315, None, 'Could you help me carry these chairs?', 'このいすを並べるのを、手伝ってもらえますか。', 'このいすを運ぶのを、手伝ってもらえますか。', 'B',
+              ['Could you help me do?：〜するのを手伝ってもらえますか', 'carry：運ぶ', 'chair：いす']),
+             (316, None, "Woman: Is the bakery on Main Street still open? Man: No, it closed at six. But the supermarket next to the station is open until ten.",
+              '女性:メイン通りのパン屋、まだ開いてる?男性:いや、6時に閉まったよ。でも駅の隣のスーパーは10時まで開いてるよ。',
+              '女性:メイン通りのパン屋、まだ開いてる?男性:いや、6時に閉まったよ。でも駅の隣のスーパーは9時まで開いてるよ。', 'A',
+              ['still open：まだ開いている', 'next to A：Aの隣の', 'until ten：10時まで']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「もう終わった?の質問」と「搭乗ゲートの変更」です。', tags='#TOEICリスニング #ビジネス英語 #TOEIC600点',
+         items=[
+             (317, None, 'Have you finished the sales report yet?', 'もう売上報告書は終わりましたか。', 'もう売上報告書は送りましたか。', 'A',
+              ['Have you ~ yet?：もう〜しましたか', 'finish：終える', 'sales report：売上報告書']),
+             (318, None, 'Good morning, passengers. Flight 208 to Sydney will now board at Gate 12 instead of Gate 20. We apologize for the change.',
+              '乗客のみなさま、おはようございます。シドニー行き208便は、12番ゲートではなく20番ゲートからのご搭乗となります。変更をおわびいたします。',
+              '乗客のみなさま、おはようございます。シドニー行き208便は、20番ゲートではなく12番ゲートからのご搭乗となります。変更をおわびいたします。', 'B',
+              ['board：搭乗する', 'instead of A：Aの代わりに', 'passenger：乗客']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「なぜ?の質問」と「レストランの予約」です。', tags='#TOEIC #リスニング対策 #英語学習',
+         items=[
+             (319, None, 'Why is the elevator out of order?', 'エレベーターは、いつ直りますか。', 'エレベーターは、なぜ故障しているのですか。', 'B',
+              ['Why ~?：なぜ〜', 'out of order：故障中', 'When ~?：いつ〜(とまぎらわしい)']),
+             (320, None, "Man: I'd like to book a table for four at seven tonight. Woman: I'm sorry, we're full at seven. We have a table at eight thirty. Man: That's fine.",
+              '男性:今夜7時に4人で予約したいのですが。女性:申し訳ありません、7時は満席です。8時半ならお席があります。男性:それで大丈夫です。',
+              '男性:今夜7時に4人で予約したいのですが。女性:申し訳ありません、7時は満席です。6時半ならお席があります。男性:それで大丈夫です。', 'A',
+              ['book a table：席を予約する', 'be full：満席だ', "That's fine.：それで大丈夫です"]),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「どこにとめた?の質問」と「料理教室の説明」です。', tags='#TOEICリスニング #英語耳 #スキマ時間',
+         items=[
+             (321, None, 'Where did you park your car?', '車を、どこにとめましたか。', '車を、どこで買いましたか。', 'A',
+              ['Where did you ~?：どこで〜しましたか', 'park：(車を)とめる', 'parking lot：駐車場']),
+             (322, None, "Welcome to today's cooking class. First, wash your hands. Then, take an apron from the box by the door. We'll start with the soup.",
+              '今日の料理教室へようこそ。まず手を洗ってください。それから、ドアのそばの箱からエプロンを取ってください。サラダから始めます。',
+              '今日の料理教室へようこそ。まず手を洗ってください。それから、ドアのそばの箱からエプロンを取ってください。スープから始めます。', 'B',
+              ['First, ~ Then, ~：まず〜、それから〜', 'apron：エプロン', 'start with A：Aから始める']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「AかBか?の質問」と「プリンターの故障」です。', tags='#TOEIC #リスニング #TOEIC対策',
+         items=[
+             (323, None, 'Would you like coffee or tea?', 'コーヒーと紅茶、どちらが安いですか。', 'コーヒーと紅茶、どちらがいいですか。', 'B',
+              ['Would you like ~?：〜はいかがですか', 'A or B：AかBか', 'tea：紅茶']),
+             (324, None, "Woman: The printer on the third floor isn't working. Man: Use the one on the second floor. It was fixed yesterday. Woman: Great, thanks.",
+              '女性:3階のプリンターが動かないんです。男性:2階のを使って。昨日直ったから。女性:よかった、ありがとう。',
+              '女性:3階のプリンターが動かないんです。男性:4階のを使って。昨日直ったから。女性:よかった、ありがとう。', 'A',
+              ["isn't working：動かない", 'the one：(同じ種類の)もの', 'be fixed：直される']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「いつ開く?の質問」と「旅行会社からの電話」です。', tags='#TOEICリスニング #TOEIC #英語学習',
+         items=[
+             (325, None, 'When does the store open on Sundays?', '日曜日は、お店は何時に開きますか。', '日曜日は、お店は何時に閉まりますか。', 'A',
+              ['When ~?：いつ〜', 'open：開く', 'on Sundays：(毎週)日曜日に']),
+             (326, None, 'Hello, this is Mike from Blue Sky Travel. Your tickets to Rome are ready. You can pick them up at our office any time before Friday.',
+              'もしもし、ブルースカイ旅行のマイクです。ローマ行きのチケットのご用意ができました。月曜日までに、いつでも事務所に取りに来てください。',
+              'もしもし、ブルースカイ旅行のマイクです。ローマ行きのチケットのご用意ができました。金曜日までに、いつでも事務所に取りに来てください。', 'B',
+              ['be ready：用意ができている', 'pick up A：Aを受け取る', 'any time：いつでも']),
+         ]),
+]
+
+
 if __name__ == "__main__":
     import sys
     mr.load_env()
