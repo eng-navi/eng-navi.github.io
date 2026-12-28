@@ -5623,5 +5623,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 295,
+    "category": "数・比較",
+    "question": "( ) participants must wear a name tag during the conference.",
+    "options": [
+      "All",
+      "Every"
+    ],
+    "answer": 1,
+    "translation": "会議のあいだ、参加者は全員名札をつけなければならない。",
+    "explanation": "空所のうしろの participants は複数形です。\nEvery のうしろは単数名詞(every participant)なので、複数形とは合いません。\nAll なら複数名詞をそのまま続けられます。\n\nしたがって、①All が正解。",
+    "audio": "audio/q295.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
