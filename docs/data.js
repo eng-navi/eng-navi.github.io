@@ -5642,5 +5642,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 296,
+    "category": "不定詞",
+    "question": "This soup is ( ) hot to eat right now.",
+    "options": [
+      "too",
+      "so"
+    ],
+    "answer": 1,
+    "translation": "このスープは熱すぎて、今は食べられない。",
+    "explanation": "うしろに to eat があるのがヒントです。\n〈too + 形容詞 + to do〉で「…すぎて〜できない」となります。\nso を使うなら so hot that I can't eat it のように that 節が必要です。\n\nしたがって、①too が正解。",
+    "audio": "audio/q296.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
