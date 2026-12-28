@@ -5604,5 +5604,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 294,
+    "text": "My cake collapsed in the oven, so I had to start over from scratch.",
+    "target": "start over from scratch",
+    "glossary": [
+      "collapse：つぶれる、くずれる",
+      "start over：やり直す",
+      "from scratch：ゼロから、一から"
+    ],
+    "translation": "ケーキがオーブンの中でつぶれてしまったので、一から作り直すはめになった。",
+    "explanation": "start over from scratch は「一からやり直す」という意味です。\nscratch はもともと競走のスタートラインに引いた線のこと。\nそこから from scratch で「何もないところから」となります。\n料理・仕事・勉強など、積み上げたものが台なしになって最初から、という場面で使います。",
+    "audio": "audio/q294.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
