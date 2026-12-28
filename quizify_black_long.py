@@ -152,8 +152,9 @@ def plan(items, ctas):
     seq, chapters = [], []
     seq.append((text_frame("英検準1級の単語 × 瞬間英作文", f"聞き流しで {total}語"), ja(INTRO), 1.2))
     for k, item in enumerate(items, 1):
-        if k % 25 == 1:
-            chapters.append((len(seq), f"{k}〜{min(k + 24, total)}語目 {item[1]} など|英検準1級の単語"))
+        if k % 25 == 1 and total - k >= 10:  # 端数が10語未満なら前のチャプターにまとめる
+            end = total if total - (k + 24) < 10 else k + 24
+            chapters.append((len(seq), f"{k}〜{end}語目 {item[1]} など|英検準1級の単語"))
         _, word, _, said, ja_ex, en_ex = item[:6]
         for stage, clip in (("word", en(word)), ("mean", ja(said)), ("ja", ja(ja_ex)), ("en", en(en_ex)), ("en2", en2(en_ex))):
             seq.append((word_frame(item, stage, k, total), clip, GAP[stage]))
@@ -212,6 +213,47 @@ def voice_json():
     return path
 
 
+BOOK_URL = "https://link.amazon/B01LkBcbV"  # 出る順で最短合格!英検準1級単熟語EX 第2版(books.json の eiken_p1_tanjukugo)
+TITLE = "英検準1級の単語 瞬間英作文 252語|例文を英語で言う練習・聞き流しでも復習できる"
+
+
+def write_txt(starts, chapters, minutes):
+    """説明欄(タイトル・概要・橋渡しの案内・チャプター・タグ・固定コメント)。お得情報は確認できたものだけ(12/28 は未確認なので入れない)。"""
+    import yt_cta
+    sp = yt_cta.items()["speak"]
+    desc = f"""英検準1級の単語を、瞬間英作文で{len(items_all())}語。聞き流しでも復習できる約{minutes}分です。
+復習用の問題・音声は無料のサイトにまとめています👉 {yt_cta.SITE}
+
+英単語 → 意味 → 日本語の例文のあと、少し間があります。英語で言ってみてから、答えを聞いてください。
+英語の例文は2回。1回目はイギリス英語、2回目はアメリカ英語で読みます🎧
+
+単語は、聞いて覚えただけだと、会話ではなかなか口から出てきません💡
+まずは1冊で、派生語や似た語との違いまで整理しておくと、本番で迷わなくなります。
+📗 出る順で最短合格!英検準1級単熟語EX 第2版
+{BOOK_URL}
+
+覚えた単語は、次は声に出して使う練習を。AIを相手に、今日の例文をそのまま話してみてください。
+🗣️ スピーク(AI英会話アプリ)
+{sp["a8url"]}
+使ってみた感想はこちら👉 {sp["review"]}
+
+※一部のリンクは広告(PR)です
+
+▼チャプター
+{chapters_txt(starts, chapters)}
+
+#英検準1級 #瞬間英作文 #英単語
+"""
+    tags = "英検準1級 単語,英検準1級 単語 聞き流し,瞬間英作文,瞬間英作文 聞き流し,英検準1級 語彙,英単語 例文,英検準1級 単熟語,英語 聞き流し"
+    pin = ("📌 復習用に、問題と音声を無料のサイトにまとめています。\n" + yt_cta.SITE +
+           "\n単語集・話す練習のおすすめは説明欄にあります。")
+    out = OUT / "black_long.txt"
+    out.write_text(f"【タイトル】\n{TITLE}\n\n【説明欄】\n{desc}\n【タグ】\n{tags}\n\n【固定コメント】\n{pin}\n")
+    import yt_thumb
+    yt_thumb.make("英検準1級", "瞬間英作文 聞き流し", str(len(items_all())), "語", yt_thumb.pick("black_long"), OUT / "black_long_thumb.jpg")
+    print(f"✓ {out.relative_to(ROOT)}・black_long_thumb.jpg")
+
+
 if __name__ == "__main__":
     cmd = (sys.argv[1:] or ["test"])[0]
     if cmd == "voice":
@@ -231,3 +273,4 @@ if __name__ == "__main__":
         seq, ch = plan(its, {n // 3: CTA_MID1, n * 2 // 3: CTA_MID2})
         starts = render(seq, OUT / "black_long.mp4")
         print(chapters_txt(starts, ch))
+        write_txt(starts, ch, round(starts[-1] / 60))
