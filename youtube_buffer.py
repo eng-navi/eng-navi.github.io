@@ -11,7 +11,9 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
+from datetime import datetime, timedelta, timezone
 
 API = "https://api.buffer.com"
 TIKTOK = "6b026f288541f09ecb5e0c42"  # TikTok @quizify_english(名前は quizify だが、中身は eng_navi の動画。緑→ピンク→青のグリッドを守る)
@@ -116,29 +118,105 @@ def make_description(caption, topic=None, n=0):
 SHORTS_TOPICS = {"grammar", "idiom", "toeic"}
 
 
+# 無料の Buffer は YouTube 1チャンネルにつき1日1本(2026-12-23〜。太平洋時間の0時=日本時間17:00 に戻る)。
+# 同じ YouTube チャンネルを複数の無料 Buffer につなぎ、空いている鍵から順に送る(2026-12-28)。
+# 鍵を足すときはここに名前を足し、post.yml の YouTube に送る手順の env にも足す。YouTube がつながっていない鍵は自動で飛ばす。
+YT_KEYS = ["BUFFER_API_KEY", "BUFFER_TIKTOK2_API_KEY", "BUFFER_TIKTOK_API_KEY"]
+_yt = None
+
+
+def yt_channels():
+    """[(鍵の名前, 鍵, 組織ID, YouTube のチャンネルID)]。YouTube がつながっている Buffer だけ。"""
+    global _yt
+    if _yt is None:
+        _yt = []
+        for env in YT_KEYS:
+            key = os.environ.get(env)
+            if not key:
+                continue
+            try:
+                org = gql("{ account { organizations { id } } }", {}, key)["data"]["account"]["organizations"][0]["id"]
+                chs = gql("query($o: OrganizationId!) { channels(input:{organizationId:$o}) { id service } }", {"o": org}, key)["data"]["channels"]
+                for c in chs:
+                    if c["service"] == "youtube":
+                        _yt.append((env, key, org, c["id"]))
+            except Exception as e:
+                print(f"YouTube: {env} のチャンネルを読めません: {e}")
+    return _yt
+
+
+def day_start():
+    """Buffer の「1日」の始まり(UTC 8:00=日本時間 17:00)。12/23〜27 の成功・失敗の時刻から。"""
+    now = datetime.now(timezone.utc)
+    b = now.replace(hour=8, minute=0, second=0, microsecond=0)
+    return b if now >= b else b - timedelta(days=1)
+
+
+def used_today(key, org, ch):
+    """この Buffer のチャンネルが今日(Buffer の1日)もう出したか。"""
+    q = """query($o: OrganizationId!, $c: ChannelId!){ posts(first:5, input:{organizationId:$o,
+      filter:{channelIds:[$c], status:[sent, sending]}, sort:[{field:createdAt,direction:desc}]}){ edges{ node{ createdAt sentAt } } } }"""
+    edges = gql(q, {"o": org, "c": ch}, key)["data"]["posts"]["edges"]
+    b = day_start()
+    return any(datetime.fromisoformat((e["node"]["sentAt"] or e["node"]["createdAt"]).replace("Z", "+00:00")) >= b for e in edges)
+
+
+def free_channels():
+    out = []
+    for c in yt_channels():
+        try:
+            if not used_today(*c[1:]):
+                out.append(c)
+        except Exception as e:
+            print(f"YouTube: {c[0]} の今日の投稿数を読めません: {e}")
+    return out
+
+
+def wait_status(key, pid, limit=120):
+    """shareNow のあと、送れたか(sent)・上限などで止まったか(error)を確かめる。"""
+    q = "query($id: PostId!){ post(input:{id:$id}){ status error{ message } } }"
+    for _ in range(limit // 5):
+        p = (gql(q, {"id": pid}, key).get("data") or {}).get("post") or {}
+        if p.get("status") in ("sent", "error"):
+            return p["status"], (p.get("error") or {}).get("message", "")
+        time.sleep(5)
+    return p.get("status", "?"), ""
+
+
 def send(video_url, caption, title=None, privacy="public", due=None, topic=None, n=0):
+    """空いている Buffer から YouTube に送る。本当に出たときだけ post id を返す(上限で止まったら次の鍵へ)。"""
     if topic and topic not in SHORTS_TOPICS:
         print(f"YouTube: {topic} はショートに出さない設定なので送りません(出しすぎ防止)")
         return None
-    if not os.environ.get("BUFFER_API_KEY"):
-        print("YouTube: BUFFER_API_KEY がないので送りません")
+    chans = free_channels() if not due else yt_channels()[:1]
+    if not chans:
+        print(f"YouTube: 今日の枠を使い切りました(Buffer {len(yt_channels())} つ × 1日1本)。送りません")
         return None
-    try:
-        desc = make_description(caption, topic, n)
-        res = gql(MUTATION, {"input": {
-            "channelId": CHANNEL, "text": desc, "schedulingType": "automatic",
-            **({"mode": "customScheduled", "dueAt": due} if due else {"mode": "shareNow"}),
-            "assets": [{"video": {"url": video_url}}],
-            "metadata": {"youtube": {"title": make_title(title or caption, topic, n), "categoryId": "27",
-                                     "privacy": privacy, "madeForKids": False, "notifySubscribers": True}},
-        }})
-        out = (res.get("data") or {}).get("createPost") or {}
-        if out.get("post"):
-            print(f"✓ YouTube(Buffer)に送りました {out['post']['id']}")
-            return out["post"]["id"]
-        print(f"YouTube(Buffer)の送信に失敗: {out.get('message') or res.get('errors')}")
-    except Exception as e:  # インスタの投稿は止めない
-        print(f"YouTube(Buffer)の送信に失敗: {e}")
+    desc = make_description(caption, topic, n)
+    for env, key, org, ch in chans:
+        try:
+            res = gql(MUTATION, {"input": {
+                "channelId": ch, "text": desc, "schedulingType": "automatic",
+                **({"mode": "customScheduled", "dueAt": due} if due else {"mode": "shareNow"}),
+                "assets": [{"video": {"url": video_url}}],
+                "metadata": {"youtube": {"title": make_title(title or caption, topic, n), "categoryId": "27",
+                                         "privacy": privacy, "madeForKids": False, "notifySubscribers": True}},
+            }}, key)
+            out = (res.get("data") or {}).get("createPost") or {}
+            if not out.get("post"):
+                print(f"YouTube(Buffer・{env})の送信に失敗: {out.get('message') or res.get('errors')}")
+                continue
+            pid = out["post"]["id"]
+            if due:
+                return pid
+            st, msg = wait_status(key, pid)
+            if st == "error":
+                print(f"YouTube(Buffer・{env})で止まりました: {msg[:80]} → 次の鍵へ")
+                continue
+            print(f"✓ YouTube(Buffer・{env})に送りました {pid}({st})")
+            return pid
+        except Exception as e:  # インスタの投稿は止めない
+            print(f"YouTube(Buffer・{env})の送信に失敗: {e}")
     return None
 
 

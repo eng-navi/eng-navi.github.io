@@ -21,16 +21,20 @@ jobs:
       - run: python3 schedule.py run
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_TIKTOK_API_KEY: ${{ secrets.BUFFER_TIKTOK_API_KEY }}
+          BUFFER_TIKTOK2_API_KEY: ${{ secrets.BUFFER_TIKTOK2_API_KEY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           SITE_URL: https://eng-navi.github.io
-      - name: YouTube 穴埋め(eng_navi の昔の回を1日2本)
+      - name: YouTube 穴埋め(eng_navi の昔の回・Buffer の枠が余った日だけ)
         if: always()
         run: |
           git pull -q --rebase --autostash || true
           python3 yt_backlog.py run
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_TIKTOK_API_KEY: ${{ secrets.BUFFER_TIKTOK_API_KEY }}
+          BUFFER_TIKTOK2_API_KEY: ${{ secrets.BUFFER_TIKTOK2_API_KEY }}
           SITE_URL: https://eng-navi.github.io
       - name: TikTok(eng_navi を番号順に)
         if: always()

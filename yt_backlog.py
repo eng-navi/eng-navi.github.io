@@ -4,7 +4,9 @@
     python3 yt_backlog.py status
 
 - 新しい回(インスタに出たもの)は post.py がその場で YouTube にも送る。ここは #1 からの昔の回だけ
-- 1日の YouTube ショートは eng_navi の新しい分3本(8:00/13:00/19:00)+ここの2本=5本(2026-12-17。出しすぎない)
+- 1日の YouTube ショートは eng_navi の新しい分3本(8:00/13:00/19:00)が優先。無料の Buffer は1つにつき1日1本なので、
+  ここは YouTube をつないだ Buffer が4つ以上あって枠が余った日だけ出る(youtube_buffer.free_channels)
+- 記録するのは本当に出た回だけ(12/23〜28 は上限で失敗した 60〜70 も記録していた → 59 に戻した)
 """
 import json
 import os
@@ -18,7 +20,7 @@ import youtube_buffer
 
 ROOT = Path(__file__).parent
 STATE = ROOT / "yt_backlog_posted.json"
-SLOTS = ["10:30", "16:30"]
+SLOTS = ["16:30", "16:45"]  # 新しい回(8:00/13:00/19:00)のあと・Buffer の1日が戻る 17:00 の前。枠が余ったときだけ出る(2026-12-28)
 FIRST_NEW = 185  # これ以降は post.py が送っている
 
 
