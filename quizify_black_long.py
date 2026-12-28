@@ -1,0 +1,205 @@
+"""クイズファイ黒(英検準1級の単語・瞬間英作文)の YouTube 長い動画「聞き流し」(横長 1920×1080)。
+
+1語ごとに 英単語 → 意味 → 日本語の例文 → (考える間) → 英語の例文 → もう一度 英語の例文。
+声はリールのキャッシュ(英語=Lily/ElevenLabs、日本語=Nanami/edge-tts 無料)を使い回すので、クレジットはほぼ0。
+途中2回+最後に「橋渡し」の案内(覚えた単語 → 次の段階 → 教材 → お得情報)。案内の声も Nanami。
+
+  .venv-tts/bin/python quizify_black_long.py test    → out/yt_explain/black_long_test.mp4(数語+案内2つ)
+  .venv-tts/bin/python quizify_black_long.py build   → out/yt_explain/black_long.mp4(全語・約60分)
+
+画像は場面ごとに1枚だけ描き、ffmpeg の concat で長さを指定してつなぐ(60分でも速い)。
+"""
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+from PIL import Image, ImageDraw
+
+import quizify_black as qb
+
+ROOT = Path(__file__).parent
+OUT = ROOT / "out" / "yt_explain"
+W, H = 1920, 1080
+SR = qb.SR
+BG, MINT, WHITE, GRAY = qb.BG, qb.MINT, qb.WHITE, (120, 120, 120)
+
+F_NO = qb.font("EBGaramond-Italic%5Bwght%5D.ttf", 64, [400])
+F_HEAD = qb.font("MPLUSRounded1c-Light.ttf", 40)
+F_WORD = qb.font("OpenSans%5Bwdth,wght%5D.ttf", 104, [700, 100])
+F_MEAN = qb.font("MPLUSRounded1c-Light.ttf", 52)
+F_JA = qb.font("MPLUSRounded1c-Light.ttf", 50)
+F_EN = qb.font("OpenSans%5Bwdth,wght%5D.ttf", 60, [700, 100])
+F_SMALL = qb.font("MPLUSRounded1c-Light.ttf", 32)
+F_CTA = qb.font("MPLUSRounded1c-Light.ttf", 58)
+F_CTA2 = qb.font("MPLUSRounded1c-Light.ttf", 44)
+
+# 間(秒)。リールと同じ+聞き流し用に英語をもう一度
+GAP = {"word": qb.WORD_MEAN, "mean": qb.MEAN_JA, "ja": qb.JA_EN, "en": 1.0, "en2": 1.6}
+
+INTRO = ("英検準1級の単語を、瞬間英作文で聞き流し。"
+         "英単語、意味、日本語の例文のあと、すこし間があります。英語で言ってみてから、答えを聞いてね。")
+
+# 案内(声, 画面の見出し, 画面の行)。商品名は声では本筋だけ。値段・割引は deal_check.py で確かめたものだけ足す
+CTA_MID1 = ("ここまでで、英語の例文、いくつ言えましたか。"
+            "単語は、覚えただけだと、会話ではなかなか出てきません。"
+            "次の段階は、自分の言葉として、口から出す練習です。"
+            "AIを相手に話せるスピークなら、いま覚えた単語で、そのまま話す練習ができます。"
+            "くわしくは、説明欄にまとめています。",
+            "覚えた単語を、口から出す",
+            ["① 聞いて覚える(この動画)", "② 自分で使って話す → AI英会話スピーク", "くわしくは説明欄に ↓"])
+CTA_MID2 = ("ここで出てきた単語は、英検準1級の長文や、単語の問題に、よく出るものばかりです。"
+            "派生語や、似た語との違いまで、一冊でまとめて押さえたい人は、単語集で整理しておくと、本番で迷いません。"
+            "おすすめは、説明欄に置いています。",
+            "一冊で、まとめて整理する",
+            ["派生語・似た語との違いまで", "英検準1級の単語集 → 説明欄に ↓"])
+CTA_END = ("おつかれさまでした。"
+           "聞いて覚えた単語は、使うと、ぐっと忘れにくくなります。"
+           "まずは単語集で整理して、次はスピークで声に出して話してみてください。"
+           "どちらも、説明欄にまとめています。",
+           "次の一歩",
+           ["① 単語集で整理する", "② 声に出して話す → スピーク", "説明欄にまとめています ↓"])
+
+
+def items_all():
+    return [i for r in qb.REELS for i in r["items"]]
+
+
+def ja(text):
+    return qb.tts(qb.JA_VOICE, text, qb.JA_SPEED)
+
+
+def en(text):
+    return qb.tts(qb.EN_VOICE, text, qb.EN_SPEED)
+
+
+def base(head="瞬間英作文 聞き流し|英検準1級", pr=False):
+    im = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(im)
+    qb.spaced(d, (120, 110), head, F_HEAD, MINT, 4)
+    if pr:
+        d.text((W - 120, 110), "PR", font=F_SMALL, fill=GRAY, anchor="rs")
+    return im, d
+
+
+def word_frame(item, stage, k, total):
+    no, word, mean, _, ja_ex, en_ex = item[:6]
+    im, d = base()
+    d.text((W - 120, 110), f"{k} / {total}", font=F_SMALL, fill=GRAY, anchor="rs")
+    d.text((120, 300), str(no), font=F_NO, fill=MINT, anchor="ls")
+    d.text((120, 450), word, font=F_WORD, fill=WHITE, anchor="ls")
+    if stage != "word":
+        qb.spaced(d, (124, 560), mean, F_MEAN, MINT, 3)
+    if stage in ("ja", "en", "en2"):
+        d.line([(120, 640), (W - 120, 640)], fill=(60, 60, 60), width=2)
+        for i, line in enumerate(qb.wrap_ja(d, ja_ex, F_JA, W - 300, 3)):
+            qb.spaced(d, (124, 740 + i * 70), line, F_JA, MINT, 3)
+    if stage in ("en", "en2"):
+        for i, line in enumerate(qb.wrap(d, en_ex, F_EN, W - 260)):
+            d.text((120, 900 + i * 80), line, font=F_EN, fill=WHITE, anchor="ls")
+    return im
+
+
+def cta_frame(head, lines):
+    im, d = base(pr=True)
+    qb.spaced(d, (120, 470), head, F_CTA, WHITE, 4)
+    for i, line in enumerate(lines):
+        qb.spaced(d, (124, 610 + i * 90), line, F_CTA2, MINT if i < len(lines) - 1 else GRAY, 3)
+    return im
+
+
+def text_frame(title, sub):
+    im, d = base()
+    qb.spaced(d, (120, 480), title, F_CTA, WHITE, 4)
+    qb.spaced(d, (124, 580), sub, F_CTA2, MINT, 3)
+    return im
+
+
+def plan(items, ctas):
+    """[(画像, 声の配列, 後ろの間)] と チャプター。ctas={何語目のあと: CTA}"""
+    total = len(items)
+    seq, chapters = [], []
+    seq.append((text_frame("英検準1級の単語 × 瞬間英作文", f"聞き流しで {total}語"), ja(INTRO), 1.2))
+    for k, item in enumerate(items, 1):
+        if k % 25 == 1:
+            chapters.append((len(seq), f"{k}〜{min(k + 24, total)}語目 {item[1]} など|英検準1級の単語"))
+        _, word, _, said, ja_ex, en_ex = item[:6]
+        e = en(en_ex)
+        for stage, clip in (("word", en(word)), ("mean", ja(said)), ("ja", ja(ja_ex)), ("en", e), ("en2", e)):
+            seq.append((word_frame(item, stage, k, total), clip, GAP[stage]))
+        if k in ctas:
+            say, head, lines = ctas[k]
+            chapters.append((len(seq), "次の一歩(おすすめ教材)"))
+            seq.append((cta_frame(head, lines), ja(say), 1.2))
+    chapters.append((len(seq), "まとめ・次の一歩"))
+    say, head, lines = CTA_END
+    seq.append((cta_frame(head, lines), ja(say), 1.5))
+    return seq, chapters
+
+
+def render(seq, out):
+    OUT.mkdir(parents=True, exist_ok=True)
+    tmp = Path(tempfile.mkdtemp())
+    audio, lst, t, starts = [np.zeros(int(SR * 0.5), np.float32)], [], 0.5, []
+    for n, (im, clip, gap) in enumerate(seq):
+        png = tmp / f"{n:05d}.png"
+        im.save(png)
+        dur = len(clip) / SR + gap
+        if n == 0:
+            dur += 0.5
+        starts.append(t - (0.5 if n == 0 else 0))
+        audio += [clip, np.zeros(int(SR * gap), np.float32)]
+        lst.append(f"file '{png}'\nduration {dur:.3f}")
+        t += len(clip) / SR + gap
+    lst.append(f"file '{tmp / f'{len(seq) - 1:05d}.png'}'")
+    (tmp / "list.txt").write_text("\n".join(lst) + "\n")
+    a = np.concatenate(audio)
+    sf.write(tmp / "a.wav", a, SR)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"),
+                    "-i", str(tmp / "a.wav"), "-r", "30", "-c:v", "libx264", "-tune", "stillimage", "-pix_fmt", "yuv420p",
+                    "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
+    print(f"✓ {out.relative_to(ROOT)}({len(a) / SR / 60:.1f}分・peak {float(np.max(np.abs(a))):.2f})")
+    return starts
+
+
+def chapters_txt(starts, chapters):
+    def ts(s):
+        s = int(s)
+        return f"{s // 3600}:{s % 3600 // 60:02d}:{s % 60:02d}" if s >= 3600 else f"{s // 60:02d}:{s % 60:02d}"
+    return "\n".join(["00:00 はじめに"] + [f"{ts(starts[i])} {name}" for i, name in chapters])
+
+
+def voice_json():
+    """日本語の案内(はじめ・途中・最後)を読みチェック用に書き出す。単語・例文の声は投稿済みリールと同じ。"""
+    import hashlib, json
+    out = []
+    for text in [INTRO, CTA_MID1[0], CTA_MID2[0], CTA_END[0]]:
+        ja(text)
+        mp3 = qb.CACHE / f"{qb.JA_VOICE}_{hashlib.sha1(f'{text}|{qb.JA_SPEED}'.encode()).hexdigest()[:12]}.mp3"
+        out.append({"kind": "ja", "text": text, "mp3": str(mp3)})
+    path = OUT / "black_long.voice.json"
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    return path
+
+
+if __name__ == "__main__":
+    cmd = (sys.argv[1:] or ["test"])[0]
+    if cmd == "voice":
+        print(voice_json())
+        sys.exit()
+    its = items_all()
+    if cmd == "test":
+        items = its[:6]
+        seq, ch = plan(items, {4: CTA_MID1})
+        starts = render(seq, OUT / "black_long_test.mp4")
+        # 2つ目の案内の画面も1枚確かめる
+        cta_frame(CTA_MID2[1], CTA_MID2[2]).save(OUT / "black_long_test_cta2.png")
+        word_frame(items[0], "en2", 1, len(its)).save(OUT / "black_long_test_word.png")
+        print(chapters_txt(starts, ch))
+    elif cmd == "build":
+        n = len(its)
+        seq, ch = plan(its, {n // 3: CTA_MID1, n * 2 // 3: CTA_MID2})
+        starts = render(seq, OUT / "black_long.mp4")
+        print(chapters_txt(starts, ch))
