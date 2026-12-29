@@ -3335,5 +3335,369 @@
    "unorthodox",
    "miscellaneous"
   ]
+ },
+ {
+  "key": "v6_list5_black_159",
+  "at": "2027-01-25 07:00",
+  "kind": "list5_black",
+  "idx": 159,
+  "words": [
+   "barricade",
+   "dock",
+   "adaptation",
+   "faculty",
+   "diploma"
+  ]
+ },
+ {
+  "key": "v6_list5_white_82",
+  "at": "2027-01-25 12:00",
+  "kind": "list5_white",
+  "idx": 82,
+  "words": [
+   "moral support",
+   "the actual cost",
+   "whereas SV",
+   "reduce A by B",
+   "argue that SV"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_82",
+  "at": "2027-01-25 18:30",
+  "kind": "list5_listening",
+  "idx": 82,
+  "words": [
+   "be stuck in traffic",
+   "a sales associate",
+   "complimentary",
+   "inclement weather",
+   "use caution"
+  ]
+ },
+ {
+  "key": "v6_list5_black_160",
+  "at": "2027-01-25 21:00",
+  "kind": "list5_black",
+  "idx": 160,
+  "words": [
+   "botanical",
+   "axis",
+   "envelop",
+   "compression",
+   "buzz"
+  ]
+ },
+ {
+  "key": "v6_list5_black_161",
+  "at": "2027-01-26 07:00",
+  "kind": "list5_black",
+  "idx": 161,
+  "words": [
+   "tickle",
+   "fusion",
+   "humidity",
+   "pious",
+   "growl"
+  ]
+ },
+ {
+  "key": "v6_list5_white_83",
+  "at": "2027-01-26 12:00",
+  "kind": "list5_white",
+  "idx": 83,
+  "words": [
+   "claim that SV",
+   "improve one's skills",
+   "limit A to B",
+   "mention A to B",
+   "the global economy"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_83",
+  "at": "2027-01-26 18:30",
+  "kind": "list5_listening",
+  "idx": 83,
+  "words": [
+   "identification",
+   "amend A",
+   "a banquet",
+   "malfunction",
+   "a medical facility"
+  ]
+ },
+ {
+  "key": "v6_list5_black_162",
+  "at": "2027-01-26 21:00",
+  "kind": "list5_black",
+  "idx": 162,
+  "words": [
+   "perch",
+   "array",
+   "likeness",
+   "observance",
+   "illiterate"
+  ]
+ },
+ {
+  "key": "v6_list5_black_163",
+  "at": "2027-01-27 07:00",
+  "kind": "list5_black",
+  "idx": 163,
+  "words": [
+   "kinship",
+   "knot",
+   "overcast",
+   "endow",
+   "uplifting"
+  ]
+ },
+ {
+  "key": "v6_list5_white_84",
+  "at": "2027-01-27 12:00",
+  "kind": "list5_white",
+  "idx": 84,
+  "words": [
+   "the concept of A",
+   "a mobile device",
+   "a large audience",
+   "a new technique",
+   "our ancestors"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_84",
+  "at": "2027-01-27 18:30",
+  "kind": "list5_listening",
+  "idx": 84,
+  "words": [
+   "a curator",
+   "obtain tickets",
+   "a corporate executive",
+   "a mechanical issue",
+   "a law firm"
+  ]
+ },
+ {
+  "key": "v6_list5_black_164",
+  "at": "2027-01-27 21:00",
+  "kind": "list5_black",
+  "idx": 164,
+  "words": [
+   "synchronize",
+   "sizzle",
+   "timid",
+   "authorize",
+   "mock"
+  ]
+ },
+ {
+  "key": "v6_list5_black_165",
+  "at": "2027-01-28 07:00",
+  "kind": "list5_black",
+  "idx": 165,
+  "words": [
+   "preconceived",
+   "gush",
+   "plague",
+   "sob",
+   "malicious"
+  ]
+ },
+ {
+  "key": "v6_list5_white_85",
+  "at": "2027-01-28 12:00",
+  "kind": "list5_white",
+  "idx": 85,
+  "words": [
+   "the previous day",
+   "a school project",
+   "relax after work",
+   "a section of A",
+   "culture shock"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_85",
+  "at": "2027-01-28 18:30",
+  "kind": "list5_listening",
+  "idx": 85,
+  "words": [
+   "complete a form",
+   "a promotional sale",
+   "apparel",
+   "faulty",
+   "collect data"
+  ]
+ },
+ {
+  "key": "v6_list5_black_166",
+  "at": "2027-01-28 21:00",
+  "kind": "list5_black",
+  "idx": 166,
+  "words": [
+   "profess",
+   "incomprehensible",
+   "reap",
+   "allocate",
+   "wag"
+  ]
+ },
+ {
+  "key": "v6_list5_black_167",
+  "at": "2027-01-29 07:00",
+  "kind": "list5_black",
+  "idx": 167,
+  "words": [
+   "remorseful",
+   "amenity",
+   "evaporate",
+   "apprehension",
+   "excerpt"
+  ]
+ },
+ {
+  "key": "v6_list5_white_86",
+  "at": "2027-01-29 12:00",
+  "kind": "list5_white",
+  "idx": 86,
+  "words": [
+   "leave A blank",
+   "be forced to do",
+   "exist in A",
+   "language skills",
+   "in theory"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_86",
+  "at": "2027-01-29 18:30",
+  "kind": "list5_listening",
+  "idx": 86,
+  "words": [
+   "a newsletter",
+   "a product demonstration",
+   "give it a try",
+   "adjust one's schedule",
+   "contact information"
+  ]
+ },
+ {
+  "key": "v6_list5_black_168",
+  "at": "2027-01-29 21:00",
+  "kind": "list5_black",
+  "idx": 168,
+  "words": [
+   "mourn",
+   "fury",
+   "abort",
+   "pretext",
+   "recurrent"
+  ]
+ },
+ {
+  "key": "v6_list5_black_169",
+  "at": "2027-01-30 07:00",
+  "kind": "list5_black",
+  "idx": 169,
+  "words": [
+   "folklore",
+   "installment",
+   "amendment",
+   "conceited",
+   "supernatural"
+  ]
+ },
+ {
+  "key": "v6_list5_white_87",
+  "at": "2027-01-30 12:00",
+  "kind": "list5_white",
+  "idx": 87,
+  "words": [
+   "an item on the list",
+   "be specific about A",
+   "a plastic bottle",
+   "a medium size",
+   "the main character"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_87",
+  "at": "2027-01-30 18:30",
+  "kind": "list5_listening",
+  "idx": 87,
+  "words": [
+   "a film crew",
+   "protective gear",
+   "arrange a viewing",
+   "technical difficulties",
+   "sophisticated"
+  ]
+ },
+ {
+  "key": "v6_list5_black_170",
+  "at": "2027-01-30 21:00",
+  "kind": "list5_black",
+  "idx": 170,
+  "words": [
+   "deception",
+   "inherent",
+   "ballot",
+   "plea",
+   "secluded"
+  ]
+ },
+ {
+  "key": "v6_list5_black_171",
+  "at": "2027-01-31 07:00",
+  "kind": "list5_black",
+  "idx": 171,
+  "words": [
+   "herald",
+   "paranoid",
+   "shortfall",
+   "fanatical",
+   "defy"
+  ]
+ },
+ {
+  "key": "v6_list5_white_88",
+  "at": "2027-01-31 12:00",
+  "kind": "list5_white",
+  "idx": 88,
+  "words": [
+   "a cold wind",
+   "be in one's genes",
+   "the Industrial Revolution",
+   "a universal language",
+   "a false alarm"
+  ]
+ },
+ {
+  "key": "v6_list5_listening_88",
+  "at": "2027-01-31 18:30",
+  "kind": "list5_listening",
+  "idx": 88,
+  "words": [
+   "a voucher",
+   "a questionnaire",
+   "extend one's stay",
+   "a supervisor",
+   "be positively reviewed"
+  ]
+ },
+ {
+  "key": "v6_list5_black_172",
+  "at": "2027-01-31 21:00",
+  "kind": "list5_black",
+  "idx": 172,
+  "words": [
+   "debatable",
+   "crumble",
+   "pending",
+   "embark",
+   "overpower"
+  ]
  }
 ]
