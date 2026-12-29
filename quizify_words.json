@@ -2883,6 +2883,153 @@
    "status": "予定",
    "date": "2026-12-28",
    "source": null
+  },
+  {
+   "word": "sue",
+   "no": 550,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "defendant",
+   "no": 551,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "plea",
+   "no": 552,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "graze",
+   "no": 553,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "habitat",
+   "no": 554,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "migration",
+   "no": 555,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "loathe",
+   "no": 556,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "remorseful",
+   "no": 557,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "preoccupied",
+   "no": 558,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "fabricate",
+   "no": 559,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "deception",
+   "no": 560,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "pretext",
+   "no": 561,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "sibling",
+   "no": 562,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "orphan",
+   "no": 563,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "kinship",
+   "no": 564,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "memoir",
+   "no": 565,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "excerpt",
+   "no": 566,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "cite",
+   "no": 567,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "shatter",
+   "no": 568,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "crumble",
+   "no": 569,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "dent",
+   "no": 570,
+   "status": "予定",
+   "date": "2026-12-29",
+   "source": null
   }
  ],
  "white": [
@@ -4126,20 +4273,6 @@
    "source": null
   },
   {
-   "word": "take pains to do",
-   "no": 277,
-   "status": "投稿済み",
-   "date": "2026-12-29",
-   "source": null
-  },
-  {
-   "word": "have no option but to do",
-   "no": 278,
-   "status": "投稿済み",
-   "date": "2026-12-29",
-   "source": null
-  },
-  {
    "word": "commit a crime",
    "no": 279,
    "status": "予定",
@@ -4767,6 +4900,20 @@
    "no": 344,
    "status": "予定",
    "date": "2026-12-28",
+   "source": null
+  },
+  {
+   "word": "take pains to do",
+   "no": 277,
+   "status": "投稿済み",
+   "date": "2026-12-29",
+   "source": null
+  },
+  {
+   "word": "have no option but to do",
+   "no": 278,
+   "status": "投稿済み",
+   "date": "2026-12-29",
    "source": null
   }
  ]

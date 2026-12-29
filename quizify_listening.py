@@ -803,6 +803,74 @@ REELS += [
 ]
 
 
+
+REELS += [
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「どのくらいの頻度?の質問」と「図書館の閉館案内」です。', tags='#TOEICリスニング #英語耳 #TOEIC対策',
+         items=[
+             (327, None, 'How often do you visit your parents?', '両親のところには、どのくらいの頻度で行きますか。', '両親のところには、いつ行きますか。', 'A',
+              ['How often ~?：どのくらいの頻度で〜', 'visit：訪ねる', 'When ~?：いつ〜(とまぎらわしい)']),
+             (328, None, 'Attention, library visitors. The library will close in fifteen minutes. Please bring any books you want to borrow to the front desk now.',
+              '図書館をご利用のみなさまにお知らせします。図書館はあと50分で閉館します。借りたい本は、今すぐ受付にお持ちください。',
+              '図書館をご利用のみなさまにお知らせします。図書館はあと15分で閉館します。借りたい本は、今すぐ受付にお持ちください。', 'B',
+              ['Attention, ~：〜にお知らせします', 'in fifteen minutes：15分後に(fifty=50 とまぎらわしい)', 'front desk：受付']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「だれの?の質問」と「ホテルのチェックイン」です。', tags='#TOEIC #リスニング #スキマ時間',
+         items=[
+             (329, None, 'Whose jacket is this?', 'このジャケットは、いくらですか。', 'これは、だれのジャケットですか。', 'B',
+              ['Whose A ~?：だれのA', 'jacket：ジャケット', "Who's(=Who is)と発音が同じ"]),
+             (330, None, "Man: Hi, I have a reservation under the name Brown. Woman: Yes, Mr. Brown. You're in room four-oh-five on the fourth floor. Breakfast is served from seven.",
+              '男性:ブラウンの名前で予約しています。女性:はい、ブラウン様。4階の405号室です。朝食は7時からです。',
+              '男性:ブラウンの名前で予約しています。女性:はい、ブラウン様。4階の405号室です。朝食は6時からです。', 'A',
+              ['have a reservation：予約している', 'under the name A：Aの名前で', 'be served：(食事が)出される']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「〜したほうがいいのでは?」と「今日の天気予報」です。', tags='#TOEICリスニング #TOEIC600点 #英語学習',
+         items=[
+             (331, None, "Shouldn't we leave now to catch the train?", '電車に間に合うように、もう出たほうがいいのでは。', '電車に間に合うように、もう少し待ったほうがいいのでは。', 'A',
+              ["Shouldn't we ~?：〜したほうがいいのでは", 'catch the train：電車に間に合う', 'leave：出発する']),
+             (332, None, "Here is today's weather. It will be sunny this morning, but heavy rain is expected in the evening. Take an umbrella if you go out tonight.",
+              '今日の天気です。午前中は晴れますが、夕方からは強い風が予想されます。今夜出かけるなら、かさを持っていってください。',
+              '今日の天気です。午前中は晴れますが、夕方からは強い雨が予想されます。今夜出かけるなら、かさを持っていってください。', 'B',
+              ['be expected：予想される', 'heavy rain：強い雨', 'this morning：今朝、午前中']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「どのくらいかかる?の質問」と「配達の遅れの留守電」です。', tags='#TOEIC #リスニング対策 #ビジネス英語',
+         items=[
+             (333, None, 'How long will the repairs take?', '修理には、いくらかかりますか。', '修理には、どのくらい時間がかかりますか。', 'B',
+              ['How long ~ take?：どのくらい時間がかかる', 'repair：修理', 'How much ~?：いくら(とまぎらわしい)']),
+             (334, None, "Hi, this is Lisa from Fast Delivery. Your package was supposed to arrive today, but it will be delayed until Thursday. We're sorry for the trouble.",
+              'もしもし、ファスト配送のリサです。お荷物は本日届く予定でしたが、木曜日まで遅れます。ご迷惑をおかけしてすみません。',
+              'もしもし、ファスト配送のリサです。お荷物は本日届く予定でしたが、火曜日まで遅れます。ご迷惑をおかけしてすみません。', 'A',
+              ['be supposed to do：〜するはずだ', 'be delayed：遅れる', 'Thursday：木曜日(Tuesday とまぎらわしい)']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「〜してもらえますか?」と「事務所の引っこし」です。', tags='#TOEICリスニング #ビジネス英語 #英語耳',
+         items=[
+             (335, None, 'Would you mind closing the window?', '窓を閉めてもらえますか。', '窓を開けてもらえますか。', 'A',
+              ['Would you mind doing?：〜してもらえますか', 'close：閉める', 'open：開ける']),
+             (336, None, 'Attention, all staff. Our office will move to the new building next month. Please pack your desks by Friday, the twentieth.',
+              '社員のみなさんにお知らせです。来週、事務所は新しいビルに移ります。20日の金曜日までに、机の荷物をまとめてください。',
+              '社員のみなさんにお知らせです。来月、事務所は新しいビルに移ります。20日の金曜日までに、机の荷物をまとめてください。', 'B',
+              ['all staff：社員のみなさん', 'move to A：Aに移る', 'next month：来月(next week とまぎらわしい)']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「どのバス?の質問」と「ジムの入会」です。', tags='#TOEIC #リスニング #TOEIC対策',
+         items=[
+             (337, None, 'Which bus goes to the airport?', 'どのバスが、空港に行きますか。', 'どのバスが、駅に行きますか。', 'A',
+              ['Which A ~?：どのA', 'go to the airport：空港に行く', 'bus stop：バス停']),
+             (338, None, "Woman: I'd like to join the gym. Man: Sure. It's forty dollars a month. If you sign up today, the first month is free.",
+              '女性:ジムに入会したいのですが。男性:かしこまりました。月14ドルです。今日お申しこみなら、最初の1か月は無料です。',
+              '女性:ジムに入会したいのですが。男性:かしこまりました。月40ドルです。今日お申しこみなら、最初の1か月は無料です。', 'B',
+              ['join：入会する', 'forty：40(fourteen=14 とまぎらわしい)', 'sign up：申しこむ']),
+         ]),
+    dict(intro='🎧 1回で聞き取れるか、試してみよう。\n今日は「何時に?の質問」と「電車の遅れの案内」です。', tags='#TOEICリスニング #TOEIC #スキマ時間',
+         items=[
+             (339, None, 'What time does the concert start?', 'コンサートは、何時に終わりますか。', 'コンサートは、何時に始まりますか。', 'B',
+              ['What time ~?：何時に〜', 'start：始まる', 'end：終わる']),
+             (340, None, "We're sorry to announce that the nine ten train to Riverside is running about twenty minutes late because of strong winds.",
+              '申し訳ございませんが、9時10分発リバーサイド行きの電車は、強風のため約20分遅れています。',
+              '申し訳ございませんが、9時10分発リバーサイド行きの電車は、大雪のため約20分遅れています。', 'A',
+              ["We're sorry to announce that ~：申し訳ございませんが〜", 'run late：遅れている', 'because of A：Aのため']),
+         ]),
+]
+
+
 if __name__ == "__main__":
     import sys
     mr.load_env()

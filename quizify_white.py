@@ -569,6 +569,60 @@ REELS += [
 ]
 
 
+
+REELS += [
+    dict(intro='地球と技術の2つ🌏\n今日は「地球環境」「現代の科学技術」です。', tags='#英検準2級 #英単語 #英作文',
+         items=[
+             (345, 'the global environment', '地球環境', '地球環境', '私たちは、地球環境を守るべきだ。', 'We should protect the global environment.',
+              ['environment は「環境」、形容詞は environmental', 'global は「地球全体の、世界的な」', '英作文のテーマで頻出']),
+             (346, 'modern technology', '現代の科学技術', '科学技術', '現代の科学技術のおかげで、遠くの人とも話せる。', 'Thanks to modern technology, we can talk with people far away.',
+              ['technology は数えない使い方が多い', '形容詞 technological は「技術の」', 'modern は「現代の」']),
+         ]),
+    dict(intro='お金の2つ💰\n今日は「高い収入」「経済的な支援」です。', tags='#英検2級 #英単語 #大学受験',
+         items=[
+             (347, 'a high income', '高い収入', '高い収入', '彼は、高い収入を得ている。', 'He earns a high income.',
+              ['income は high / low で表す(many / much は使わない)', 'income tax で「所得税」', 'earn an income で「収入を得る」']),
+             (348, 'financial support', '経済的な支援', '経済的な支援', '彼女は、両親から経済的な支援を受けた。', 'She received financial support from her parents.',
+              ['financial は「お金の、財政の」', '名詞 finance は「財政」', 'financial aid で「(学費などの)援助」']),
+         ]),
+    dict(intro='文化と礼儀の2つ🎎\n今日は「伝統文化」「敬意を示す」です。', tags='#英検3級 #英熟語 #英会話',
+         items=[
+             (349, 'traditional culture', '伝統文化', '伝統文化', '京都では、伝統文化にふれられる。', 'You can experience traditional culture in Kyoto.',
+              ['culture は「文化」、形容詞は cultural', 'traditional は「伝統的な」', '英検の英作文でよく使う']),
+             (350, 'show respect for A', 'Aに敬意を示す', '敬意を示す', 'お年寄りに、敬意を示すことは大切だ。', 'It is important to show respect for older people.',
+              ['respect は動詞でも名詞でも使う', '名詞のときは for A を落とさない', 'in this respect で「この点で」']),
+         ]),
+    dict(intro='頭を使う2つ🧩\n今日は「複雑なしくみ」「教え方」です。', tags='#英検準2級 #英単語 #英語学習',
+         items=[
+             (351, 'a complex system', '複雑なしくみ', '複雑なしくみ', '人の脳は、とても複雑なしくみだ。', 'The human brain is a very complex system.',
+              ['complex は「複雑な」(complicated とほぼ同じ)', '名詞で「複合施設」(a sports complex)', '名詞 complexity は「複雑さ」']),
+             (352, 'a teaching method', '教え方', '教え方', 'その先生の教え方は、とてもわかりやすい。', "That teacher's teaching method is very easy to understand.",
+              ['method は「方法」(way より硬い)', 'a scientific method で「科学的な方法」', '長文で「手段・方法」の言いかえに出る']),
+         ]),
+    dict(intro='理科の2つ🧪\n今日は「化学反応」「遺伝子」です。', tags='#大学受験 #英語長文 #英単語',
+         items=[
+             (353, 'a chemical reaction', '化学反応', '化学反応', '酢と重曹をまぜると、化学反応が起きる。', 'Mixing vinegar and baking soda causes a chemical reaction.',
+              ['chemical は形容詞「化学の」、名詞で「化学物質」', 'chemistry は「化学」', 'reaction は react(反応する)の名詞']),
+             (354, 'genes', '遺伝子', '遺伝子', '目の色は、遺伝子で決まる。', 'Eye color is determined by genes.',
+              ['gene は「遺伝子」、形容詞は genetic', 'genetic engineering で「遺伝子工学」', 'jeans(ジーンズ)と発音が同じ']),
+         ]),
+    dict(intro='ニュースで聞く2つ🏛️\n今日は「公式発表」「政府の政策」です。', tags='#英検2級 #英単語 #共通テスト',
+         items=[
+             (355, 'an official announcement', '公式発表', '公式発表', 'その会社は、来週公式発表をする。', 'The company will make an official announcement next week.',
+              ['official は「公式の」、名詞で「役人」', 'make an announcement で「発表する」', 'office(役所)と同じ仲間']),
+             (356, 'government policy', '政府の政策', '政府の政策', '政府の政策が、物価に影響した。', 'Government policy affected prices.',
+              ['policy は「政策、方針」', 'company policy で「会社の方針」', 'politics(政治)とは別の語']),
+         ]),
+    dict(intro='時代の変化の2つ📉\n今日は「10年前」「人口の減少」です。', tags='#英検準2級 #英単語 #時事英語',
+         items=[
+             (357, 'a decade ago', '10年前', '10年前', '10年前、この辺りは畑だった。', 'A decade ago, this area was farmland.',
+              ['decade は「10年間」', 'for decades で「何十年も」', 'century(100年)とセットで覚える']),
+             (358, 'a decline in population', '人口の減少', '人口の減少', '多くの町で、人口の減少が進んでいる。', 'Many towns are seeing a decline in population.',
+              ['decline は名詞「減少」、動詞「減る、断る」', 'decline an offer で「申し出を断る」', 'a decline in A の in を落とさない']),
+         ]),
+]
+
+
 if __name__ == "__main__":
     import sys
     import quizify_words as qw

@@ -732,6 +732,74 @@ REELS += [
 ]
 
 
+
+REELS += [
+    dict(intro='裁判の3語⚖️\n今日は「訴える」「被告」「嘆願」です。', tags='#英検準1級 #英単語 #ニュース英語',
+         items=[
+             (550, 'sue', '訴える', '訴えた', '彼は、その会社を訴えた。', 'He sued the company.',
+              ['sue A for B で「BのことでAを訴える」', '名詞 lawsuit は「訴訟」', '発音は「スー」']),
+             (551, 'defendant', '被告', '被告', '被告は、何も話さなかった。', 'The defendant said nothing.',
+              ['反対は plaintiff(原告)', '動詞 defend は「守る、弁護する」', '裁判のニュースでよく出る']),
+             (552, 'plea', '嘆願、訴え', '願い', '住民の願いは、聞き入れられなかった。', "The residents' plea was ignored.",
+              ['動詞 plead は「嘆願する」', 'plead guilty で「罪を認める」', 'a plea for help で「助けを求める声」']),
+         ]),
+    dict(intro='生き物のくらしの3語🐄\n今日は「草を食べる」「生息地」「渡り」です。', tags='#英検準1級 #英単語 #環境問題',
+         items=[
+             (553, 'graze', '(家畜が)草を食べる', '草を食べている', '牛が、丘で草を食べている。', 'Cows are grazing on the hill.',
+              ['grass(草)と同じ語源', '「すりむく」の意味もある(graze my knee)', '農業・自然の長文でよく出る']),
+             (554, 'habitat', '生息地、すみか', 'すみか', '森は、多くの鳥のすみかだ。', 'The forest is a habitat for many birds.',
+              ['habit(習慣)とつづりが似ている', 'natural habitat で「自然の生息地」', '環境問題の長文で頻出']),
+             (555, 'migration', '移住、(鳥などの)渡り', '渡り', '秋になると、鳥の渡りが始まる。', 'Bird migration begins in autumn.',
+              ['動詞 migrate は「移住する、渡る」', 'immigration は「(外から入る)移住」', '生物・社会の長文でよく出る']),
+         ]),
+    dict(intro='心の中の3語😶\n今日は「ひどく嫌う」「深く後悔している」「気を取られて」です。', tags='#英検準1級 #英単語 #瞬間英作文',
+         items=[
+             (556, 'loathe', 'ひどく嫌う', '大嫌いだ', '私は、満員電車が大嫌いだ。', 'I loathe crowded trains.',
+              ['hate より強い', 'loathe doing で「〜するのが大嫌い」', '形容詞 loathsome は「いやでたまらない」']),
+             (557, 'remorseful', '深く後悔している', '深く後悔していた', '彼は、うそをついたことを深く後悔していた。', 'He was remorseful about telling a lie.',
+              ['名詞 remorse は「後悔、良心の呵責」', 'regretful より「罪の意識」が強い', 'feel remorse for A で「Aを悔やむ」']),
+             (558, 'preoccupied', '気を取られて、夢中で', '気を取られていた', '彼女は、試験のことで気を取られていた。', 'She was preoccupied with her exam.',
+              ['be preoccupied with A の形でよく出る', '名詞 preoccupation は「心配事、夢中」', 'pre-(先に)+occupy(占める)']),
+         ]),
+    dict(intro='うそと言い訳の3語🤥\n今日は「でっちあげる」「ごまかし」「口実」です。', tags='#英検準1級 #英単語 #長文読解',
+         items=[
+             (559, 'fabricate', '(話を)でっちあげる', 'でっちあげた', '彼は、遅刻の言い訳をでっちあげた。', 'He fabricated an excuse for being late.',
+              ['名詞 fabrication は「でっちあげ」', '「組み立てる、製造する」の意味もある', 'make up とほぼ同じ']),
+             (560, 'deception', 'だますこと、ごまかし', 'ごまかし', 'その広告には、ごまかしがあった。', 'There was deception in the advertisement.',
+              ['動詞 deceive は「だます」', '形容詞 deceptive は「見かけによらない」', 'trick より硬い言い方']),
+             (561, 'pretext', '口実', '口実', '彼は、頭痛を口実に早く帰った。', 'He left early on the pretext of a headache.',
+              ['on the pretext of A で「Aを口実に」', 'excuse とほぼ同じ', 'pre-(前に)+text(織る)']),
+         ]),
+    dict(intro='家族の3語👨‍👩‍👧\n今日は「きょうだい」「孤児」「親近感」です。', tags='#英検準1級 #英単語 #英会話',
+         items=[
+             (562, 'sibling', 'きょうだい', 'きょうだい', '私には、きょうだいが3人いる。', 'I have three siblings.',
+              ['兄弟・姉妹の両方をふくむ', 'sibling rivalry で「きょうだいの張り合い」', 'brothers and sisters の言いかえに便利']),
+             (563, 'orphan', '孤児', '孤児', 'その少年は、幼いころに孤児になった。', 'The boy became an orphan at an early age.',
+              ['名詞 orphanage は「児童養護施設」', 'be orphaned で「孤児になる」', '物語・伝記の長文でよく出る']),
+             (564, 'kinship', '親族関係、親近感', '親近感', '同じ町の出身で、彼に親近感を覚えた。', 'I felt a kinship with him because we came from the same town.',
+              ['kin は「親族」', 'feel a kinship with A で「Aに親しみを感じる」', '血のつながりがなくても使える']),
+         ]),
+    dict(intro='本と文章の3語📚\n今日は「回顧録」「抜粋」「引用する」です。', tags='#英検準1級 #英単語 #英語長文',
+         items=[
+             (565, 'memoir', '回顧録', '回顧録', 'その元選手は、回顧録を書いた。', 'The former player wrote a memoir.',
+              ['memoirs と複数形でも使う', 'memory(記憶)と同じ語源', 'autobiography(自伝)と近い']),
+             (566, 'excerpt', '抜粋', '一部', '先生は、その本の一部を読み上げた。', 'The teacher read an excerpt from the book.',
+              ['an excerpt from A で「Aからの抜粋」', '動詞で「抜粋する」', '長文の出典の表示にも出る']),
+             (567, 'cite', '引用する、例に挙げる', '引用した', '彼は、スピーチで有名な言葉を引用した。', 'He cited a famous saying in his speech.',
+              ['名詞 citation は「引用」', 'quote とほぼ同じ', 'site・sight と発音が同じ']),
+         ]),
+    dict(intro='こわれる3語💥\n今日は「粉々になる」「くずれる」「へこみ」です。', tags='#英検準1級 #英単語 #TOEIC',
+         items=[
+             (568, 'shatter', '粉々になる、粉々にする', '粉々になった', 'コップが、床に落ちて粉々になった。', 'The glass shattered on the floor.',
+              ['夢・希望が「打ち砕かれる」にも使う', 'break より「粉々に」', 'shattered で「くたくたの」(イギリス英語)']),
+             (569, 'crumble', 'ぼろぼろにくずれる', 'くずれかけている', 'その古い壁は、くずれかけている。', 'The old wall is crumbling.',
+              ['crumb は「パンくず」', '計画・関係が「崩れる」にも使う', 'collapse(倒壊する)と近い']),
+             (570, 'dent', 'へこみ、へこませる', 'へこみ', '車のドアに、小さなへこみがある。', 'There is a small dent in the car door.',
+              ['動詞で「へこませる」', 'make a dent in A で「Aを少し減らす」', '保険・修理の会話で出る']),
+         ]),
+]
+
+
 if __name__ == "__main__":
     import sys
     import quizify_words as qw
