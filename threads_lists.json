@@ -13465,5 +13465,1001 @@
       "note": "よくある言い回しを、英文ごと覚えられる。問題300問つき",
       "url": "https://link.amazon/B0eHBRPkB"
     }
+  },
+  {
+    "id": 285,
+    "title": "「頼みごと」の英語5選",
+    "hook": "ちょっとお願いしたいとき、英語で言える?🙏",
+    "items": [
+      [
+        "Could you spare a minute?",
+        "少し時間ある?",
+        "Could you spare a minute? I need your advice.",
+        "少し時間ある?相談したくて",
+        "⏱️"
+      ],
+      [
+        "Would it be possible to ~?",
+        "〜できますか(ていねい)",
+        "Would it be possible to leave early today?",
+        "今日は早めに帰ってもいいですか",
+        "🙇"
+      ],
+      [
+        "I hate to ask, but ~",
+        "頼みにくいんだけど",
+        "I hate to ask, but could you lend me 500 yen?",
+        "頼みにくいんだけど、500円貸してもらえる?",
+        "😣"
+      ],
+      [
+        "Could I borrow ~?",
+        "〜を借りてもいい?",
+        "Could I borrow your charger?",
+        "充電器、借りてもいい?",
+        "🔌"
+      ],
+      [
+        "Can you cover for me?",
+        "代わりにお願いできる?",
+        "I have a dentist appointment. Can you cover for me?",
+        "歯医者の予約があって。代わりにお願いできる?",
+        "🔄"
+      ]
+    ],
+    "closing": "I hate to ask, but は「悪いんだけど」。頼む前のクッション😣",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 286,
+    "title": "TOEICで出る「点検・メンテナンス」英語5選",
+    "hook": "ビルのお知らせで出る単語🛠️",
+    "items": [
+      [
+        "inspection",
+        "点検",
+        "The annual safety inspection is on Friday.",
+        "年に一度の安全点検は金曜日",
+        "🔍"
+      ],
+      [
+        "shut off",
+        "(電気・水道を)止める",
+        "The water will be shut off from 9 to 11.",
+        "9時から11時まで断水します",
+        "🚰"
+      ],
+      [
+        "restore",
+        "復旧させる",
+        "Power was restored within an hour.",
+        "電気は1時間以内に復旧した",
+        "🔌"
+      ],
+      [
+        "out of service",
+        "使用停止中",
+        "Elevator B is out of service today.",
+        "エレベーターBは本日使用停止",
+        "🛗"
+      ],
+      [
+        "technician",
+        "技術者",
+        "A technician will check the air conditioner.",
+        "技術者がエアコンを点検します",
+        "👷"
+      ]
+    ],
+    "closing": "shut off と restore はセットで出やすい。お知らせの時間に注目⏰",
+    "book": {
+      "name": "TOEIC L&Rテスト 聞いて覚える頻出英語フレーズ キクフレ",
+      "note": "TOEICによく出る会社・生活の英語を、音声つきで",
+      "url": "https://link.amazon/B09qOB6Ou"
+    }
+  },
+  {
+    "id": 287,
+    "title": "「一理あるね」の英語5選",
+    "hook": "相手の意見を認めるときのひとこと💡",
+    "items": [
+      [
+        "Good point.",
+        "いいところつくね",
+        "We should book early. — Good point.",
+        "早めに予約しないと。— たしかに",
+        "💡"
+      ],
+      [
+        "You've got a point.",
+        "一理あるね",
+        "You've got a point. Let's take the bus.",
+        "一理あるね。バスにしよう",
+        "☝️"
+      ],
+      [
+        "I see where you're coming from.",
+        "言いたいことはわかる",
+        "I see where you're coming from, but I disagree.",
+        "言いたいことはわかるけど、私は反対",
+        "🧭"
+      ],
+      [
+        "Point taken.",
+        "わかった、気をつける",
+        "Don't be late again. — Point taken.",
+        "もう遅刻しないでね。— わかった",
+        "✅"
+      ],
+      [
+        "That's one way to look at it.",
+        "そういう見方もあるね",
+        "Losing is a chance to learn? That's one way to look at it.",
+        "負けは学ぶチャンス?そういう見方もあるね",
+        "👓"
+      ]
+    ],
+    "closing": "where you're coming from は「あなたがどこから来たか」→ 考えの出どころ🧭",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 288,
+    "title": "「いっぱいいっぱい」の英語5選",
+    "hook": "やることが多すぎる日の、正直なひとこと😵",
+    "items": [
+      [
+        "I have too much on my plate.",
+        "やることが多すぎる",
+        "Sorry, I have too much on my plate this week.",
+        "ごめん、今週はやることが多すぎて",
+        "🍽️"
+      ],
+      [
+        "I'm spread too thin.",
+        "手を広げすぎてる",
+        "Two jobs and school? I'm spread too thin.",
+        "仕事2つと学校?手を広げすぎた",
+        "🧈"
+      ],
+      [
+        "I'm fried.",
+        "頭がまわらない",
+        "Five meetings today. I'm fried.",
+        "今日は会議5つ。頭がまわらない",
+        "🍳"
+      ],
+      [
+        "I need a breather.",
+        "ひと息つきたい",
+        "Let's stop here. I need a breather.",
+        "ここでストップ。ひと息つきたい",
+        "😮‍💨"
+      ],
+      [
+        "at the end of my rope",
+        "もうお手上げ",
+        "The printer broke again. I'm at the end of my rope.",
+        "またプリンターが壊れた。もうお手上げ",
+        "🪢"
+      ]
+    ],
+    "closing": "on my plate は「お皿の上」→ 抱えている用事のこと🍽️",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 289,
+    "title": "知ってる単語の意外な意味⑨",
+    "hook": "見たことある単語。でも、この意味は?👀",
+    "items": [
+      [
+        "safe",
+        "金庫",
+        "Keep your passport in the hotel safe.",
+        "パスポートはホテルの金庫に",
+        "🔐"
+      ],
+      [
+        "yield",
+        "(結果を)生む",
+        "The new method yielded good results.",
+        "新しい方法はよい結果を生んだ",
+        "🌾"
+      ],
+      [
+        "bank",
+        "土手、川岸",
+        "We had lunch on the river bank.",
+        "川の土手でお昼を食べた",
+        "🏞️"
+      ],
+      [
+        "story",
+        "(建物の)階",
+        "It's a three-story house.",
+        "3階建ての家だ",
+        "🏠"
+      ],
+      [
+        "train",
+        "訓練する",
+        "She trains new staff.",
+        "彼女は新人を研修している",
+        "🏋️"
+      ]
+    ],
+    "closing": "知っている単語ほど、ちがう意味を見落としやすい👀",
+    "book": {
+      "name": "大学入試英単語 OVERSIGHT",
+      "note": "「見たことはあるのに訳せない」単語をクイズ形式で",
+      "url": "https://link.amazon/B0H2BMN624"
+    },
+    "reveal": true
+  },
+  {
+    "id": 290,
+    "title": "「うわさ話」の英語5選",
+    "hook": "ここだけの話、英語でどう言う?🗣️",
+    "items": [
+      [
+        "Did you hear?",
+        "聞いた?",
+        "Did you hear? Ken is moving to Osaka.",
+        "聞いた?ケンが大阪に引っ越すって",
+        "👂"
+      ],
+      [
+        "Rumor has it ~",
+        "うわさでは〜らしい",
+        "Rumor has it the café is closing.",
+        "うわさでは、あのカフェ閉店するらしい",
+        "🗣️"
+      ],
+      [
+        "word gets around",
+        "うわさは広まる",
+        "Word gets around fast in this office.",
+        "この職場、うわさが広まるのが早い",
+        "💨"
+      ],
+      [
+        "gossip",
+        "うわさ話をする",
+        "Let's not gossip about her.",
+        "彼女のうわさ話はやめよう",
+        "💬"
+      ],
+      [
+        "take it with a grain of salt",
+        "話半分に聞く",
+        "It's just a rumor. Take it with a grain of salt.",
+        "ただのうわさ。話半分にね",
+        "🧂"
+      ]
+    ],
+    "closing": "with a grain of salt は「塩ひとつまみ」をそえて、うのみにしないこと🧂",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 291,
+    "title": "「手伝おうか?」の英語5選",
+    "hook": "困っている人に、さっと声をかけたいとき🤝",
+    "items": [
+      [
+        "Let me help you with that.",
+        "それ、手伝うよ",
+        "That box looks heavy. Let me help you with that.",
+        "その箱重そう。手伝うよ",
+        "📦"
+      ],
+      [
+        "Want me to ~?",
+        "〜しようか?",
+        "Want me to carry your bag?",
+        "バッグ持とうか?",
+        "👜"
+      ],
+      [
+        "Allow me.",
+        "私がやります",
+        "Allow me. I'll open the door.",
+        "私が開けますね",
+        "🚪"
+      ],
+      [
+        "Can I do anything?",
+        "何かできることある?",
+        "You look busy. Can I do anything?",
+        "忙しそうだね。何かできることある?",
+        "🙋"
+      ],
+      [
+        "Here, I'll get it.",
+        "あ、取るよ",
+        "You dropped your pen. Here, I'll get it.",
+        "ペン落としたよ。あ、取るね",
+        "✋"
+      ]
+    ],
+    "closing": "Allow me. は短いけど、ていねいで大人っぽい申し出🚪",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 292,
+    "title": "TOEICで出る「展示会・見本市」英語5選",
+    "hook": "Part 3・4 で出る、展示会の単語🏢",
+    "items": [
+      [
+        "trade show",
+        "見本市",
+        "We'll have a booth at the trade show.",
+        "見本市にブースを出す",
+        "🏢"
+      ],
+      [
+        "stop by",
+        "立ち寄る",
+        "Please stop by our booth.",
+        "ぜひブースにお立ち寄りください",
+        "🎪"
+      ],
+      [
+        "exhibitor",
+        "出展者",
+        "Exhibitors can set up from 8 a.m.",
+        "出展者は朝8時から準備できる",
+        "🧑‍💼"
+      ],
+      [
+        "booth",
+        "出展ブース",
+        "Our booth is near the main entrance.",
+        "当社のブースは正面入口の近く",
+        "📍"
+      ],
+      [
+        "showcase",
+        "披露する",
+        "We'll showcase our new tablet.",
+        "新しいタブレットを披露します",
+        "✨"
+      ]
+    ],
+    "closing": "exhibitor は出展する側。Part 3 の話し手がどちらか聞き分けよう🎪",
+    "book": {
+      "name": "TOEIC L&Rテスト 聞いて覚える頻出英語フレーズ キクフレ",
+      "note": "TOEICによく出る会社・生活の英語を、音声つきで",
+      "url": "https://link.amazon/B09qOB6Ou"
+    }
+  },
+  {
+    "id": 293,
+    "title": "「冬の朝」の英語5選",
+    "hook": "寒い朝、思わず言いたくなる英語❄️",
+    "items": [
+      [
+        "It's below zero.",
+        "氷点下だ",
+        "It's below zero this morning.",
+        "今朝は氷点下だ",
+        "🌡️"
+      ],
+      [
+        "I can't feel my fingers.",
+        "指の感覚がない",
+        "I forgot my gloves. I can't feel my fingers.",
+        "手袋を忘れた。指の感覚がない",
+        "🧤"
+      ],
+      [
+        "I can see my breath.",
+        "息が白い",
+        "It's so cold I can see my breath.",
+        "寒くて息が白い",
+        "🌫️"
+      ],
+      [
+        "frost",
+        "霜",
+        "There was frost on the car window.",
+        "車の窓に霜がついていた",
+        "❄️"
+      ],
+      [
+        "icy roads",
+        "凍った道",
+        "Drive slowly. The roads are icy.",
+        "ゆっくり運転してね。道が凍ってる",
+        "🚗"
+      ]
+    ],
+    "closing": "I can see my breath. は「自分の息が見える」→ 息が白い🌫️",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 294,
+    "title": "「偶然だね!」の英語5選",
+    "hook": "ばったり会ったときの英語👀",
+    "items": [
+      [
+        "What a coincidence!",
+        "なんて偶然!",
+        "You're here too? What a coincidence!",
+        "君もいたの?なんて偶然!",
+        "😲"
+      ],
+      [
+        "run into ~",
+        "〜にばったり会う",
+        "I ran into my teacher at the station.",
+        "駅で先生にばったり会った",
+        "🚉"
+      ],
+      [
+        "Small world!",
+        "世間はせまいね",
+        "You know my cousin? Small world!",
+        "いとこを知ってるの?世間はせまいね",
+        "🌏"
+      ],
+      [
+        "Fancy meeting you here.",
+        "こんなところで会うなんて",
+        "Fancy meeting you here! Shopping?",
+        "こんなところで会うなんて!買い物?",
+        "👋"
+      ],
+      [
+        "by chance",
+        "たまたま",
+        "I found this shop by chance.",
+        "この店はたまたま見つけた",
+        "🍀"
+      ]
+    ],
+    "closing": "Fancy meeting you here. は少しおどけた言い方👋",
+    "book": {
+      "name": "大学入試 飛躍のフレーズ IDIOMATIC 300",
+      "note": "よくある言い回しを、英文ごと覚えられる。問題300問つき",
+      "url": "https://link.amazon/B0eHBRPkB"
+    }
+  },
+  {
+    "id": 295,
+    "title": "学校英語 vs ネイティブ英語5選⑧",
+    "hook": "まちがいじゃない。でも、会話ではこっちが自然👇",
+    "items": [
+      [
+        "Same old, same old.",
+        "相変わらずだよ(Nothing special. のかわりに)",
+        "How's work? — Same old, same old.",
+        "仕事どう?— 相変わらずだよ",
+        "🔁"
+      ],
+      [
+        "Go for it.",
+        "やってみなよ(You should try it. のかわりに)",
+        "I want to run a marathon. — Go for it!",
+        "マラソン走りたい。— やってみなよ!",
+        "🏃"
+      ],
+      [
+        "I'm in.",
+        "乗った、参加する(I want to join. のかわりに)",
+        "Karaoke after dinner? — I'm in.",
+        "夕食のあとカラオケ?— 乗った",
+        "🎤"
+      ],
+      [
+        "No biggie.",
+        "たいしたことないよ(It's not a big problem. のかわりに)",
+        "Sorry I'm late. — No biggie.",
+        "遅れてごめん。— たいしたことないよ",
+        "👌"
+      ],
+      [
+        "For real?",
+        "マジで?(Really? のかわりに)",
+        "I passed the test! — For real?",
+        "テスト受かった!— マジで?",
+        "😳"
+      ]
+    ],
+    "closing": "Go for it. は背中を押す定番。短いほど会話っぽい🏃",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 296,
+    "title": "「だらだらしたい」の英語5選",
+    "hook": "何もしたくない日の英語🛋️",
+    "items": [
+      [
+        "veg out",
+        "だらだらする",
+        "I just want to veg out on the couch.",
+        "ソファでだらだらしたい",
+        "🛋️"
+      ],
+      [
+        "laze around",
+        "ぐうたら過ごす",
+        "I lazed around all morning.",
+        "午前中ずっとぐうたらしてた",
+        "🦥"
+      ],
+      [
+        "lounge around",
+        "のんびり過ごす",
+        "We lounged around in our pajamas.",
+        "パジャマのままのんびりした",
+        "🩳"
+      ],
+      [
+        "have a lazy day",
+        "のんびりした日を過ごす",
+        "It's raining. Let's have a lazy day.",
+        "雨だし、のんびりしよう",
+        "☔"
+      ],
+      [
+        "do nothing all day",
+        "一日何もしない",
+        "Sometimes I do nothing all day.",
+        "たまには一日何もしない",
+        "😌"
+      ]
+    ],
+    "closing": "veg out は vegetable(野菜)から。野菜みたいに動かない🥬",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 297,
+    "title": "「遅刻しそう!」の英語5選",
+    "hook": "時間ギリギリの朝、英語で言える?⏰",
+    "items": [
+      [
+        "I'll be a few minutes late.",
+        "数分遅れます",
+        "Sorry, I'll be a few minutes late.",
+        "すみません、数分遅れます",
+        "⏰"
+      ],
+      [
+        "cut it close",
+        "ぎりぎりになる",
+        "Leaving at 8:50? You're cutting it close.",
+        "8時50分に出るの?ぎりぎりだね",
+        "⌛"
+      ],
+      [
+        "rush out the door",
+        "あわてて家を出る",
+        "I rushed out the door without breakfast.",
+        "朝ごはんも食べずに家を飛び出した",
+        "🏃"
+      ],
+      [
+        "just in time",
+        "ぎりぎり間に合って",
+        "We got to the gate just in time.",
+        "ぎりぎりゲートに間に合った",
+        "🏁"
+      ],
+      [
+        "Save me a seat.",
+        "席とっておいて",
+        "I'm almost there. Save me a seat!",
+        "もうすぐ着く。席とっておいて!",
+        "💺"
+      ]
+    ],
+    "closing": "cut it close は「時間をぎりぎりまで削る」イメージ⌛",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 298,
+    "title": "TOEICで出る「苦情・おわび」英語5選",
+    "hook": "Part 3 のトラブル会話で出る単語📞",
+    "items": [
+      [
+        "defective",
+        "欠陥のある",
+        "The item was defective.",
+        "商品に欠陥があった",
+        "⚠️"
+      ],
+      [
+        "replacement",
+        "交換品",
+        "We'll send a replacement today.",
+        "本日交換品をお送りします",
+        "📦"
+      ],
+      [
+        "damaged in shipping",
+        "配送中に破損した",
+        "The vase was damaged in shipping.",
+        "花びんが配送中に割れていた",
+        "💥"
+      ],
+      [
+        "return policy",
+        "返品の決まり",
+        "Please check our return policy.",
+        "返品の決まりをご確認ください",
+        "📋"
+      ],
+      [
+        "compensate",
+        "埋め合わせる",
+        "We'll compensate you with a coupon.",
+        "おわびにクーポンをお送りします",
+        "🎟️"
+      ]
+    ],
+    "closing": "defective は Part 3 のトラブルの定番。replacement とセットで📦",
+    "book": {
+      "name": "TOEIC L&Rテスト 聞いて覚える頻出英語フレーズ キクフレ",
+      "note": "TOEICによく出る会社・生活の英語を、音声つきで",
+      "url": "https://link.amazon/B09qOB6Ou"
+    }
+  },
+  {
+    "id": 299,
+    "title": "「ありがとう」の言いかえ英語5選",
+    "hook": "Thank you. だけじゃない、気持ちが伝わる英語🙏",
+    "items": [
+      [
+        "I appreciate it.",
+        "感謝してる",
+        "Thanks for the ride. I appreciate it.",
+        "送ってくれてありがとう。感謝してる",
+        "🙏"
+      ],
+      [
+        "Much appreciated.",
+        "本当に助かります",
+        "You fixed my laptop? Much appreciated.",
+        "パソコン直してくれたの?本当に助かる",
+        "💐"
+      ],
+      [
+        "Thanks a million.",
+        "本当にありがとう",
+        "Thanks a million for your help.",
+        "手伝ってくれて本当にありがとう",
+        "✨"
+      ],
+      [
+        "Thanks for having me.",
+        "呼んでくれてありがとう",
+        "Great party! Thanks for having me.",
+        "楽しいパーティーだった!呼んでくれてありがとう",
+        "🏠"
+      ],
+      [
+        "I'm grateful for ~",
+        "〜に感謝している",
+        "I'm grateful for your support.",
+        "応援に感謝しています",
+        "💖"
+      ]
+    ],
+    "closing": "Thanks for having me. は、招かれた側が帰るときの定番🏠",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 300,
+    "title": "「約束する」の英語5選",
+    "hook": "「絶対だよ」を英語で🤙",
+    "items": [
+      [
+        "I promise.",
+        "約束する",
+        "I'll call you tonight. I promise.",
+        "今夜電話する。約束する",
+        "🤙"
+      ],
+      [
+        "You have my word.",
+        "約束します",
+        "I'll pay you back. You have my word.",
+        "必ず返す。約束します",
+        "🤝"
+      ],
+      [
+        "Cross my heart.",
+        "誓うよ",
+        "I didn't eat your cake. Cross my heart.",
+        "ケーキ食べてないよ。誓う",
+        "❤️"
+      ],
+      [
+        "keep one's promise",
+        "約束を守る",
+        "She always keeps her promises.",
+        "彼女はいつも約束を守る",
+        "✅"
+      ],
+      [
+        "break one's promise",
+        "約束を破る",
+        "Don't break your promise this time.",
+        "今度は約束を破らないでね",
+        "💔"
+      ]
+    ],
+    "closing": "Cross my heart. は胸に十字を切る仕草から❤️",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 301,
+    "title": "TOEIC 700点の壁 単語③",
+    "hook": "一瞬で意味が言えたら、700点レベル👀",
+    "items": [
+      [
+        "vacancy",
+        "空き(部屋・職)",
+        "Do you have any vacancies tonight?",
+        "今夜、空いている部屋はありますか",
+        "1️⃣"
+      ],
+      [
+        "consolidate",
+        "統合する",
+        "The two branches will be consolidated.",
+        "2つの支店は統合される",
+        "2️⃣"
+      ],
+      [
+        "prerequisite",
+        "前提条件",
+        "This course is a prerequisite for the advanced class.",
+        "この講座は上級クラスの前提条件",
+        "3️⃣"
+      ]
+    ],
+    "closing": "3つ全部わかった人は、コメントで教えてね💬",
+    "book": {
+      "name": "TOEIC L&Rテスト 聞いて覚える頻出英語フレーズ キクフレ",
+      "note": "TOEICによく出る会社・生活の英語を、音声つきで",
+      "url": "https://link.amazon/B09qOB6Ou"
+    },
+    "reveal": true
+  },
+  {
+    "id": 302,
+    "title": "「髪を切った」の英語5選",
+    "hook": "美容院のあと、言いたい・言われたい英語💇",
+    "items": [
+      [
+        "get a haircut",
+        "髪を切る",
+        "I got a haircut yesterday.",
+        "昨日髪を切った",
+        "✂️"
+      ],
+      [
+        "Did you do something different?",
+        "なんか変えた?",
+        "You look great. Did you do something different?",
+        "いい感じ。なんか変えた?",
+        "👀"
+      ],
+      [
+        "It suits you.",
+        "似合ってる",
+        "Short hair really suits you.",
+        "ショート、すごく似合ってる",
+        "😍"
+      ],
+      [
+        "grow out one's hair",
+        "髪をのばす",
+        "I'm growing out my hair.",
+        "今、髪をのばしているところ",
+        "💇"
+      ],
+      [
+        "dye one's hair",
+        "髪を染める",
+        "She dyed her hair brown.",
+        "彼女は髪を茶色に染めた",
+        "🎨"
+      ]
+    ],
+    "closing": "Did you do something different? は、気づいたよの合図👀",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 303,
+    "title": "「風邪ひいた」の英語5選",
+    "hook": "体調がイマイチな日の英語🤧",
+    "items": [
+      [
+        "come down with ~",
+        "(病気に)かかる",
+        "I think I'm coming down with a cold.",
+        "風邪のひきはじめかも",
+        "🤧"
+      ],
+      [
+        "a stuffy nose",
+        "鼻づまり",
+        "I can't sleep with a stuffy nose.",
+        "鼻がつまって眠れない",
+        "👃"
+      ],
+      [
+        "a runny nose",
+        "鼻水",
+        "I have a runny nose today.",
+        "今日は鼻水が出る",
+        "💧"
+      ],
+      [
+        "contagious",
+        "うつる",
+        "Stay home. Colds are contagious.",
+        "家にいて。風邪はうつるから",
+        "🦠"
+      ],
+      [
+        "on the mend",
+        "治りかけ",
+        "I'm on the mend, thanks.",
+        "もう治りかけ、ありがとう",
+        "🩹"
+      ]
+    ],
+    "closing": "come down with は「病気が降りてくる」→ かかりかけのとき🤧",
+    "book": {
+      "name": "英語の壁を乗り越えるセットフレーズ1000",
+      "note": "知ってる単語なのに意味が変わるフレーズを、穴埋めクイズで",
+      "url": "https://link.amazon/B0159dCGh"
+    }
+  },
+  {
+    "id": 304,
+    "title": "TOEICで出る「セミナー・講演」英語5選",
+    "hook": "Part 4 のアナウンスで出る単語🎤",
+    "items": [
+      [
+        "keynote speech",
+        "基調講演",
+        "The keynote speech starts at ten.",
+        "基調講演は10時から",
+        "🎤"
+      ],
+      [
+        "guest speaker",
+        "ゲスト講師",
+        "Our guest speaker is a famous chef.",
+        "ゲスト講師は有名なシェフです",
+        "🧑‍🍳"
+      ],
+      [
+        "Seating is limited.",
+        "席に限りがあります",
+        "Seating is limited, so arrive early.",
+        "席に限りがあるので、早めにお越しください",
+        "💺"
+      ],
+      [
+        "sign-up sheet",
+        "申込用紙",
+        "Put your name on the sign-up sheet.",
+        "申込用紙に名前を書いてください",
+        "📝"
+      ],
+      [
+        "Q&A",
+        "質疑応答",
+        "We'll have a Q&A after the talk.",
+        "講演のあと質疑応答がある",
+        "🙋"
+      ]
+    ],
+    "closing": "keynote は「いちばん大事な講演」。Part 4 の紹介アナウンスの定番🎤",
+    "book": {
+      "name": "TOEIC L&Rテスト 聞いて覚える頻出英語フレーズ キクフレ",
+      "note": "TOEICによく出る会社・生活の英語を、音声つきで",
+      "url": "https://link.amazon/B09qOB6Ou"
+    }
+  },
+  {
+    "id": 305,
+    "title": "「おごるよ」の英語5選",
+    "hook": "ごはんのあと、さらっと言いたい英語🍽️",
+    "items": [
+      [
+        "Let me get this.",
+        "ここは私が",
+        "Put your wallet away. Let me get this.",
+        "財布しまって。ここは私が",
+        "💳"
+      ],
+      [
+        "pick up the tab",
+        "勘定を持つ",
+        "My boss picked up the tab.",
+        "上司が払ってくれた",
+        "🧾"
+      ],
+      [
+        "I'll get the next one.",
+        "次は私が払う",
+        "Thanks! I'll get the next one.",
+        "ありがとう!次は私が払うね",
+        "🔁"
+      ],
+      [
+        "treat ~ to ...",
+        "〜に…をおごる",
+        "Let me treat you to dinner.",
+        "夕食をおごらせて",
+        "🍽️"
+      ],
+      [
+        "go Dutch",
+        "割り勘にする",
+        "Let's go Dutch this time.",
+        "今回は割り勘にしよう",
+        "➗"
+      ]
+    ],
+    "closing": "tab は「勘定書き」。pick up は「拾い上げる」→ 払う🧾",
+    "book": {
+      "name": "大学入試 飛躍のフレーズ IDIOMATIC 300",
+      "note": "よくある言い回しを、英文ごと覚えられる。問題300問つき",
+      "url": "https://link.amazon/B0eHBRPkB"
+    }
   }
 ]

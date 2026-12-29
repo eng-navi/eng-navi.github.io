@@ -117,6 +117,13 @@ STORIES = [
     ("go_with_the_flow", "go with the flow", "流れに任せる", "No plans. I'll go with the flow.", "予定なし。流れに任せる", "川の流れに乗るように"),
     ("out_of_the_blue", "out of the blue", "突然", "My old friend called me out of the blue.", "昔の友だちから突然電話がきた", "青空から急に雷が落ちるイメージ"),
     ("no_brainer", "a no-brainer", "考えるまでもない", "Free coffee? That's a no-brainer.", "無料のコーヒー?考えるまでもない", "脳(brain)を使わなくていい"),
+    ("hit_the_nail", "hit the nail on the head", "まさにその通り", "You hit the nail on the head.", "まさにそれ。言う通りだよ", "くぎの頭をぴたりと打つ"),
+    ("on_cloud_nine", "on cloud nine", "最高に幸せ", "She's been on cloud nine since she passed.", "合格してから、彼女はずっと幸せいっぱい", "空のいちばん高い雲の上"),
+    ("last_straw", "the last straw", "我慢の限界", "Another late train? That's the last straw.", "また電車が遅れた?もう我慢の限界", "最後のわら1本でラクダが倒れる"),
+    ("sit_tight", "sit tight", "じっと待つ", "Sit tight. I'll be right back.", "そのまま待ってて。すぐ戻る", "席にしっかり座って動かない"),
+    ("pull_my_leg", "pull my leg", "からかう", "You won a car? Are you pulling my leg?", "車が当たった?からかってるでしょ", "足を引っぱって転ばせるいたずら"),
+    ("square_one", "back to square one", "振り出しに戻る", "The file was deleted. Back to square one.", "ファイルが消えた。振り出しに戻った", "すごろくの最初のマスに戻る"),
+    ("same_boat", "in the same boat", "同じ立場", "Don't worry. We're all in the same boat.", "大丈夫。みんな同じ立場だよ", "同じボートに乗っている仲間"),
 ]
 
 
