@@ -5661,5 +5661,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 297,
+    "text": "My grandmother always turned a blind eye to us eating snacks before dinner.",
+    "target": "turned a blind eye to",
+    "glossary": [
+      "turn a blind eye to X：Xを見て見ぬふりをする",
+      "us eating：私たちが食べること(us は eating の意味上の主語)",
+      "snack：おやつ、お菓子"
+    ],
+    "translation": "祖母は、私たちが夕食前にお菓子を食べても、いつも見て見ぬふりをしてくれた。",
+    "explanation": "turn a blind eye to X は「Xを見て見ぬふりをする」という意味です。\nblind eye は「見えない目」。わざと見えない方の目を向ける、というイメージです。\n悪いことに気づいているのに、あえて注意しない場面で使います。\nここでは、やさしい祖母が大目に見てくれた、という温かい使い方です。",
+    "audio": "audio/q297.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
