@@ -5680,5 +5680,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 298,
+    "category": "動名詞",
+    "question": "You can save time by ( ) your tickets online.",
+    "options": [
+      "booking",
+      "book"
+    ],
+    "answer": 1,
+    "translation": "チケットをオンラインで予約すれば、時間を節約できる。",
+    "explanation": "by は前置詞です。\n前置詞のうしろに動詞を置くときは、動名詞(-ing)にします。\nby doing で「〜することによって」となります。\n\nしたがって、①booking が正解。",
+    "audio": "audio/q298.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
