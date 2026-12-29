@@ -5699,5 +5699,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 299,
+    "category": "動名詞",
+    "question": "This old castle is worth ( ) at least once.",
+    "options": [
+      "visiting",
+      "to visit"
+    ],
+    "answer": 1,
+    "translation": "この古いお城は、一度は訪れる価値がある。",
+    "explanation": "「〜する価値がある」は〈be worth + doing〉で表します。\nworth は前置詞のような働きをするので、うしろは動名詞です。\nまた、主語の castle が visiting の目的語にあたるので、it は置きません。\n\nしたがって、①visiting が正解。",
+    "audio": "audio/q299.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
