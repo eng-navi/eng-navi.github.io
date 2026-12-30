@@ -5737,5 +5737,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 301,
+    "category": "接続詞",
+    "question": "The committee has not decided ( ) to hold the event indoors or outdoors.",
+    "options": [
+      "whether",
+      "if"
+    ],
+    "answer": 1,
+    "translation": "委員会は、イベントを屋内で開くか屋外で開くか、まだ決めていない。",
+    "explanation": "空所のうしろが to hold … or outdoors の形になっています。\n〈whether to A or B〉で「AするかBするか」を表します。\nif は to 不定詞を直接続けられません。\n\nしたがって、①whether が正解。",
+    "audio": "audio/q301.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
