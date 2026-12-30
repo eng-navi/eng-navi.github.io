@@ -5718,5 +5718,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 300,
+    "text": "I couldn't resist the temptation to check my phone during the movie.",
+    "target": "couldn't resist the temptation to",
+    "glossary": [
+      "resist：がまんする、逆らう",
+      "temptation：誘惑",
+      "couldn't resist the temptation to do：〜したい誘惑に勝てなかった"
+    ],
+    "translation": "映画の途中で、どうしてもスマホを見たくなる誘惑に勝てなかった。",
+    "explanation": "couldn't resist the temptation to do は「〜したい誘惑に勝てなかった」という意味です。\nresist は「抵抗する」、temptation は「誘惑」。\nつまり「やってはいけないと分かっていたのに、ついやってしまった」というニュアンスです。\nお菓子・買い物・夜ふかしなど、身近な「つい」によく使います。",
+    "audio": "audio/q300.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
