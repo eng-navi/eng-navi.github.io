@@ -5756,5 +5756,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 302,
+    "category": "動名詞",
+    "question": "I'm looking forward to ( ) you at the New Year party.",
+    "options": [
+      "seeing",
+      "see"
+    ],
+    "answer": 1,
+    "translation": "新年会で会えるのを楽しみにしています。",
+    "explanation": "look forward to の to は前置詞です。\n前置詞のうしろなので、動詞は動名詞(-ing)にします。\nto のうしろだからといって原形にしないのがポイントです。\n\nしたがって、①seeing が正解。",
+    "audio": "audio/q302.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
