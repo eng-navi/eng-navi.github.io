@@ -5813,5 +5813,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 305,
+    "category": "不定詞",
+    "question": "I left home early so as ( ) miss the first train of the year.",
+    "options": [
+      "not to",
+      "to not"
+    ],
+    "answer": 1,
+    "translation": "今年最初の電車に乗り遅れないように、早めに家を出た。",
+    "explanation": "「〜しないように」は〈so as not to do〉で表します。\nnot は to 不定詞の前に置くのがルールです。\nin order not to do も同じ意味で使えます。\n\nしたがって、①not to が正解。",
+    "audio": "audio/q305.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
