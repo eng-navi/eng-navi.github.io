@@ -5794,5 +5794,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 304,
+    "category": "接続詞",
+    "question": "( ) using the copy machine, please follow the instructions on the screen.",
+    "options": [
+      "When",
+      "By"
+    ],
+    "answer": 1,
+    "translation": "コピー機を使うときは、画面の指示にしたがってください。",
+    "explanation": "When using … は When you are using … の you are が省略された形です。\n接続詞のうしろでは、主語と be 動詞を省いて doing を続けられます。\nBy using だと「使うことによって」となり、意味がつながりません。\n\nしたがって、①When が正解。",
+    "audio": "audio/q304.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
