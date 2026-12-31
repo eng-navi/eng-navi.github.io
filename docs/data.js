@@ -5775,5 +5775,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 303,
+    "text": "We met at a ski lodge ten years ago, and the rest is history.",
+    "target": "the rest is history",
+    "glossary": [
+      "ski lodge：スキー場の宿",
+      "the rest：残り、そのあとのこと",
+      "the rest is history：あとはご存じのとおり"
+    ],
+    "translation": "私たちは10年前にスキー場のロッジで出会った。そのあとのことは、ご存じのとおり。",
+    "explanation": "the rest is history は「あとはご存じのとおり」という意味です。\n直訳は「残りは歴史だ」。そのあとの流れはもうみんなが知っている、ということです。\n出会い・始まりの話をして、結末(結婚した・成功した など)を言わずにしめるときに使います。\nここでは、二人がその後どうなったかを、あえて言わないおしゃれな言い方です。",
+    "audio": "audio/q303.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
