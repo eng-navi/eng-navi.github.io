@@ -5832,5 +5832,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 306,
+    "text": "There's only so much you can do in one day, so don't be too hard on yourself.",
+    "target": "There's only so much you can do",
+    "glossary": [
+      "there's only so much S can do：Sにできることには限りがある",
+      "be hard on X：Xにきびしくする",
+      "yourself：自分自身"
+    ],
+    "translation": "1日にできることには限りがあるんだから、自分を責めすぎないで。",
+    "explanation": "There's only so much you can do は「できることには限りがある」という意味です。\nonly so much は「ある程度までしか」。たくさんに見えて、実は量が限られている、という言い方です。\n「全部できなくても仕方ない」となぐさめたり、自分に言い聞かせたりする場面でよく使います。\nうしろの don't be too hard on yourself(自分にきびしくしすぎないで)とセットで覚えると使いやすいです。",
+    "audio": "audio/q306.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
