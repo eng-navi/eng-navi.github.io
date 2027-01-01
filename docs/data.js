@@ -5851,5 +5851,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 307,
+    "category": "態",
+    "question": "All new employees ( ) a free health checkup every year.",
+    "options": [
+      "are offered",
+      "offer"
+    ],
+    "answer": 1,
+    "translation": "新入社員は全員、毎年無料の健康診断を受けられる。",
+    "explanation": "offer は〈offer 人 もの〉で「人にものを提供する」です。\n主語が「人(employees)」なので、提供される側=受動態にします。\n〈人 + are offered + もの〉の形です。\n\nしたがって、①are offered が正解。",
+    "audio": "audio/q307.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
