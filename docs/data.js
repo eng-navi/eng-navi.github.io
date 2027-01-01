@@ -5870,5 +5870,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 308,
+    "category": "動名詞",
+    "question": "Do you mind ( ) the window? It's a little hot in here.",
+    "options": [
+      "my opening",
+      "me to open"
+    ],
+    "answer": 1,
+    "translation": "窓を開けてもいいですか?ここ少し暑くて。",
+    "explanation": "mind のうしろは動名詞です(mind to do の形はない)。\n動名詞の前に所有格(my)を置くと、「私が」開けることを表せます。\nこれを動名詞の意味上の主語といいます。\n\nしたがって、①my opening が正解。",
+    "audio": "audio/q308.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
