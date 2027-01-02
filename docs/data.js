@@ -5908,5 +5908,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 310,
+    "category": "品詞",
+    "question": "The manager gave a clear ( ) of the new rules.",
+    "options": [
+      "explanation",
+      "explanatory"
+    ],
+    "answer": 1,
+    "translation": "マネージャーは新しいルールをわかりやすく説明した。",
+    "explanation": "〈a + 形容詞 + ( ) + of〉の形です。\n冠詞と形容詞のあとで、of の前に来るのは名詞です。\nexplanatory は「説明的な」という形容詞なので入りません。\n\nしたがって、①explanation が正解。",
+    "audio": "audio/q310.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
