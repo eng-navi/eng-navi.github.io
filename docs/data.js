@@ -5889,5 +5889,24 @@ window.QUIZZES = [
       "uk_f",
       "uk_m"
     ]
+  },
+  {
+    "no": 309,
+    "text": "Patience was in short supply after the three-hour delay at the airport.",
+    "target": "in short supply",
+    "glossary": [
+      "patience：忍耐、我慢",
+      "in short supply：不足して",
+      "delay：遅れ"
+    ],
+    "translation": "空港で3時間も遅れたあとでは、みんなすっかり我慢の限界だった。",
+    "explanation": "in short supply は「不足している、品薄の」という意味です。\nもともとは食料・部品などのモノが足りないときに使う言い方です。\nここでは patience(我慢)が「品切れ」になった、というユーモアのある使い方。\nつまり、みんなイライラしていた、ということです。",
+    "audio": "audio/q309.mp3",
+    "voices": [
+      "us_f",
+      "us_m",
+      "uk_f",
+      "uk_m"
+    ]
   }
 ];
